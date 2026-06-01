@@ -1,0 +1,78 @@
+{
+  "name": "UDA Pulse",
+  "version": "6.2.0",
+  "lastUpdated": "2026-06-01",
+  "tagline": "Track UDAs, Invoices & Tax for NHS Dentists",
+  "platforms": ["iOS", "Android"],
+  "pricing": {
+    "model": "freemium",
+    "currency": "GBP",
+    "freeFeatures": ["UDA tracking", "Private entry logging", "End of Day batch entry", "Voice logging", "Practice management", "Getting Started checklist"],
+    "premiumFeatures": ["Invoice generation", "Tax year export", "Business insights", "CPD tracking", "Credit notes", "CSV/XLSX export"]
+  },
+  "developer": {
+    "name": "Dr. Kartik Datla",
+    "website": "https://doctork.app",
+    "email": "drkdatla@gmail.com"
+  },
+  "features": [
+    "Track NHS UDA bands 1, 2, 3, and Urgent with pace projections",
+    "21 private treatment categories in 7 collapsible groups",
+    "Orthodontics and implant stage tracking",
+    "Tooth notation on entries and invoice line items",
+    "Practice plan tiers: Denplan, Practice Plan, Custom",
+    "Monthly invoice generation with HMRC-sequential numbering (PDF + XLSX)",
+    "Credit notes against sent/paid invoices (CN-001)",
+    "Tax year summary export (6 April to 5 April) for self-assessment",
+    "Invoice overdue detection and YTD running totals",
+    "Associate split percentage on invoices",
+    "Smart Siri conversational voice logging (iOS)",
+    "Android voice overlay with deep linking",
+    "Cloud backup to iCloud (iOS) and Google Drive (Android)",
+    "Multi-practice support: NHS, Mixed, Private, Salaried, Locum",
+    "CPD tracking with verifiable/non-verifiable hours",
+    "Clawback risk alerts and UDA pace projections",
+    "Getting Started 5-step onboarding checklist",
+    "Full VoiceOver (iOS) and TalkBack (Android) accessibility",
+    "End of Day batch entry with already-logged context",
+    "Lab bill tracking and deductions",
+    "Expense and mileage logging",
+    "FP17 submission tracking",
+    "Home screen widgets (iOS)"
+  ],
+  "faq": [
+    {
+      "question": "What is UDA Pulse?",
+      "answer": "UDA Pulse is a mobile app for NHS and private dentists to track Units of Dental Activity, generate HMRC-compliant invoices, export tax year summaries, and manage practice plans."
+    },
+    {
+      "question": "Can I generate invoices?",
+      "answer": "Yes. UDA Pulse generates professional PDF and XLSX invoices with HMRC-sequential numbering, practice plan integration, lab deductions, and associate split percentages. You can also issue credit notes."
+    },
+    {
+      "question": "Does it support Siri?",
+      "answer": "Yes. Smart Siri lets you log treatments conversationally. Say 'two fillings and a crown for 500' and UDA Pulse parses it into separate entries."
+    },
+    {
+      "question": "How does tax year export work?",
+      "answer": "Export a complete summary for any UK tax year (6 April to 5 April) as PDF or XLSX. Includes NHS income, private income, sessions, expenses, mileage deductions, and invoice totals."
+    },
+    {
+      "question": "Is it accessible?",
+      "answer": "Yes. UDA Pulse has full VoiceOver (iOS) and TalkBack (Android) support with accessibility labels on all interactive elements."
+    },
+    {
+      "question": "Where is my data stored?",
+      "answer": "All data is stored locally on your device. Cloud backups go to your own iCloud (iOS) or Google Drive (Android) account. Only patient initials are stored, never full names."
+    }
+  ],
+  "links": {
+    "website": "https://udapulse.co.uk",
+    "appStore": "https://apps.apple.com/app/id6757474721",
+    "playStore": "https://play.google.com/store/apps/details?id=com.kartikdatla.udapulse",
+    "privacy": "https://udapulse.co.uk/privacy-policy",
+    "terms": "https://udapulse.co.uk/terms",
+    "guide": "https://udapulse.co.uk/guide",
+    "support": "mailto:drkdatla@gmail.com"
+  }
+}

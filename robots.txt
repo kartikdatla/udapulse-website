@@ -1,5 +1,8 @@
 User-agent: *
 Allow: /
+Allow: /ai/
+Allow: /api/
+Allow: /.well-known/
 
 Sitemap: https://udapulse.co.uk/sitemap.xml
 
