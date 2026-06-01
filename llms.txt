@@ -1,48 +1,52 @@
 # UDA Pulse
-> The free mobile-first UDA tracker for NHS dentists in England
+> A mobile app for NHS and private dentists to track Units of Dental Activity (UDAs), generate HMRC-compliant invoices, export tax year summaries, and manage practice plans.
 
-UDA Pulse is a React Native mobile app (iOS + Android) for NHS dental associates, locum dentists, salaried dentists, and mixed/private practitioners. It tracks Units of Dental Activity (UDAs) in real time, calculates tax, generates invoices, and helps prevent NHS clawback.
+## Features
+- Track NHS UDA bands (1, 2, 3, Urgent) with pace projections and clawback risk alerts
+- 21 private treatment categories in collapsible groups (Diagnostic, Preventive, Restorative, Surgical, Cosmetic, Specialist, Other)
+- Orthodontics and implant stage tracking
+- Practice plan tiers (Denplan, Practice Plan, Custom) with coverage toggles and associate fees
+- Monthly invoice generation (PDF + XLSX) with HMRC-sequential numbering (INV-001)
+- Credit notes against sent/paid invoices (CN-001)
+- Tax year summary export (6 April to 5 April) for self-assessment
+- Invoice overdue detection and YTD running totals
+- Tooth notation on entries and invoice line items
+- Smart Siri conversational voice logging (iOS) and voice overlay (Android)
+- Cloud backup with cross-platform restore and data validation
+- CPD tracking with verifiable/non-verifiable hours and certificates
+- Multi-practice support (NHS, Mixed, Private, Salaried, Locum)
+- Getting Started onboarding checklist for new users
+- Full VoiceOver (iOS) and TalkBack (Android) accessibility
+- End of Day batch entry with already-logged entries display
+- Home screen widgets (iOS + Android) in 4 sizes with custom colours
+- Tax calculator: income tax, NI Class 2/4, student loan, VAT threshold monitoring
+- Year-over-year comparison and multi-year trend charts
+- Industry benchmarks from NASDAL data
+- NHSBSA Compass report import (DCS127, DCS129, SD86c)
+- PMS CSV import (Dentally, EXACT, SFD)
+- Salaried and locum session logging
+- Offline-first with local data storage
+- Referral tracking category
+
+## Platforms
+- iOS (App Store)
+- Android (Google Play)
+
+## Website
+https://udapulse.co.uk
 
 ## Key Pages
-
 - Homepage: https://udapulse.co.uk — Landing page with features, FAQs, download links
-- User Guide: https://udapulse.co.uk/guide/ — How to track UDAs, clawback prevention, 2026/27 NHS contract guide, comparisons, FAQ, glossary
-- NHS Contract Guide: https://udapulse.co.uk/nhs-contract-guide/ — Comprehensive 2026/27 NHS dental contract reference with band values, contract reform changes, Compass reporting
+- User Guide: https://udapulse.co.uk/guide/ — How to track UDAs, clawback prevention, 2026/27 NHS contract guide
+- NHS Contract Guide: https://udapulse.co.uk/nhs-contract-guide/ — Comprehensive 2026/27 NHS dental contract reference
 - Privacy Policy: https://udapulse.co.uk/privacy-policy/ — UK GDPR compliant, all data stored locally
 - Terms of Service: https://udapulse.co.uk/terms/ — Terms and conditions including subscription terms
 
-## Core Features
-
-- Real-time UDA tracking with progress ring and pace alerts
-- Voice Quick Add — say "two Band 2s" to log hands-free (offline)
-- 20 private treatment categories with orthodontics and implant stage tracking
-- Practice plan integration (Denplan, Practice Plan) with tier-based fee tracking
-- Monthly invoice generation with PDF and XLSX export
-- Tax calculator: income tax, NI Class 2/4, student loan, VAT threshold monitoring
-- Multi-practice dashboard with per-practice targets and aggregate stats
-- Home screen widgets (iOS + Android) in 4 sizes
-- Cloud backup (iCloud on iOS, Google Drive on Android) with cross-platform migration
-- NHSBSA Compass report import (DCS127, DCS129, SD86c)
-- PMS CSV import (Dentally, EXACT, SFD)
-- Industry benchmarks from NASDAL data
-- CPD tracking toward GDC 100-hour requirement
-- Siri shortcuts and Google Assistant integration
-
 ## Technical Details
-
-- Version: 6.0.0
-- Platforms: iOS (App Store), Android (Google Play)
+- Version: 6.2.0
 - Data: Stored locally on device (SQLite), no server required
 - Privacy: UK GDPR compliant, no patient data collected
 - Pricing: Free core features, £4.99/month premium
 
-## Download
-
-- App Store: https://apps.apple.com/us/app/uda-pulse/id6757474721
-- Google Play: https://play.google.com/store/apps/details?id=com.kartikdatla.udapulse
-
-## Contact
-
-- Developer: Dr. Kartik Datla
-- Email: drkdatla@gmail.com
-- Website: https://udapulse.co.uk
+## Developer
+Dr. Kartik Datla
