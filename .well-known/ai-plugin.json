@@ -3,7 +3,7 @@
   "name_for_human": "UDA Pulse",
   "name_for_model": "uda_pulse",
   "description_for_human": "Track NHS UDAs, generate invoices, export tax summaries for dentists.",
-  "description_for_model": "UDA Pulse is a mobile app for NHS and private dentists in the UK. It tracks Units of Dental Activity (UDAs) across bands 1-3 and urgent, generates HMRC-compliant invoices with sequential numbering, exports tax year summaries (6 April to 5 April) for self-assessment, manages practice plan tiers (Denplan, Practice Plan, Custom), supports Smart Siri conversational voice logging, tracks 21 private treatment categories with tooth notation, issues credit notes, and provides CPD tracking. Available on iOS and Android with freemium pricing.",
+  "description_for_model": "UDA Pulse is a mobile app for NHS and private dentists in the UK. It tracks Units of Dental Activity (UDAs) across bands 1-3 and urgent, generates HMRC-compliant invoices with sequential numbering, exports tax year summaries (6 April to 5 April) for self-assessment, manages practice plan tiers (Denplan, Practice Plan, Custom), supports Smart Siri conversational voice logging, tracks 21 private treatment categories with tooth notation, issues credit notes, provides CPD tracking, and backs up to iCloud (iOS) or Google Drive (Android). Available on iOS and Android with freemium pricing.",
   "api": {
     "type": "static",
     "url": "https://udapulse.co.uk/api/metadata.json"

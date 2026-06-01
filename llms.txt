@@ -27,6 +27,7 @@
 - Salaried and locum session logging
 - Offline-first with local data storage
 - Referral tracking category
+- Sedation guidance and logging
 
 ## Platforms
 - iOS (App Store)
@@ -43,7 +44,7 @@ https://udapulse.co.uk
 - Terms of Service: https://udapulse.co.uk/terms/ — Terms and conditions including subscription terms
 
 ## Technical Details
-- Version: 6.2.0
+- Version: 6.2.1
 - Data: Stored locally on device (SQLite), no server required
 - Privacy: UK GDPR compliant, no patient data collected
 - Pricing: Free core features, £4.99/month premium

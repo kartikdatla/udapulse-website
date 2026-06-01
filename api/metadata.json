@@ -1,6 +1,6 @@
 {
   "name": "UDA Pulse",
-  "version": "6.2.0",
+  "version": "6.2.1",
   "lastUpdated": "2026-06-01",
   "tagline": "Track UDAs, Invoices & Tax for NHS Dentists",
   "platforms": ["iOS", "Android"],
@@ -38,7 +38,16 @@
     "Lab bill tracking and deductions",
     "Expense and mileage logging",
     "FP17 submission tracking",
-    "Home screen widgets (iOS)"
+    "Home screen widgets (iOS)",
+    "Referral tracking category",
+    "Sedation guidance and logging",
+    "Tax calculator with income tax, NI Class 2/4, student loan, VAT threshold",
+    "Year-over-year comparison and multi-year trend charts",
+    "Industry benchmarks from NASDAL data",
+    "NHSBSA Compass report import (DCS127, DCS129, SD86c)",
+    "PMS CSV import (Dentally, EXACT, SFD)",
+    "Salaried and locum session logging",
+    "Offline-first with local data storage"
   ],
   "faq": [
     {
