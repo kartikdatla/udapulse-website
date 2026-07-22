@@ -11,7 +11,11 @@
 - Tax year summary export (6 April to 5 April) for self-assessment
 - Invoice overdue detection and YTD running totals
 - Tooth notation on entries and invoice line items
-- Smart Siri conversational voice logging (iOS) and voice overlay (Android)
+- Multi-treatment voice logging: one sentence logs NHS bands and private treatments with £ prices together (up to 5 per clause, 15 per utterance)
+- Private voice dictation: price, part-payment ("patient paid £X"), and follow-up reminders ("remind me in N days/weeks"), fully on-device
+- Separate floating mic button for voice entry, independent from the Glyph insights button
+- Glyph: rule-based, on-device insights (pace, clawback risk, income trends) with swipe-to-pin and dismiss on insight cards — no cloud, no chat, no LLM
+- On-device-only log of unrecognised voice phrases for tuning accuracy, never synced, wiped on data reset
 - Cloud backup with cross-platform restore and data validation
 - CPD tracking with verifiable/non-verifiable hours and certificates
 - Multi-practice support (NHS, Mixed, Private, Salaried, Locum)
@@ -44,10 +48,11 @@ https://udapulse.co.uk
 - Terms of Service: https://udapulse.co.uk/terms/ — Terms and conditions including subscription terms
 
 ## Technical Details
-- Version: 6.2.1
+- Version: 8.1.1
 - Data: Stored locally on device (SQLite), no server required
-- Privacy: UK GDPR compliant, no patient data collected
-- Pricing: Free core features, £4.99/month premium
+- Privacy: UK GDPR compliant, no patient data collected, voice data never leaves the device, no cloud account required
+- Pricing: Free to start (all voice logging is free) — £4.99/month premium for multi-practice, business insights, benchmarks, automatic backup, and PMS import
+- Keywords: dental income tracker, tax forecaster, pay audit, dental associate
 
 ## Developer
 Dr. Kartik Datla
