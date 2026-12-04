@@ -1,58 +1,58 @@
 # UDA Pulse
-> A mobile app for NHS and private dentists to track Units of Dental Activity (UDAs), generate HMRC-compliant invoices, export tax year summaries, and manage practice plans.
+> UDA Pulse is a phone app for UK dentists, dental therapists and dental hygienists. It keeps track of UDAs (Units of Dental Activity), private income and pay against a target, checks monthly pay against the statement and estimates the tax to set aside. Version 9.0.0, for iPhone and Android.
 
-## Features
-- Track NHS UDA bands (1, 2, 3, Urgent) with pace projections and clawback risk alerts
-- 21 private treatment categories in collapsible groups (Diagnostic, Preventive, Restorative, Surgical, Cosmetic, Specialist, Other)
-- Orthodontics and implant stage tracking
-- Practice plan tiers (Denplan, Practice Plan, Custom) with coverage toggles and associate fees
-- Monthly invoice generation (PDF + XLSX) with HMRC-sequential numbering (INV-001)
-- Credit notes against sent/paid invoices (CN-001)
-- Tax year summary export (6 April to 5 April) for self-assessment
-- Invoice overdue detection and YTD running totals
-- Tooth notation on entries and invoice line items
-- Multi-treatment voice logging: one sentence logs NHS bands and private treatments with £ prices together (up to 5 per clause, 15 per utterance)
-- Private voice dictation: price, part-payment ("patient paid £X"), and follow-up reminders ("remind me in N days/weeks"), fully on-device
-- Separate floating mic button for voice entry, independent from the Glyph insights button
-- Glyph: rule-based, on-device insights (pace, clawback risk, income trends) with swipe-to-pin and dismiss on insight cards — no cloud, no chat, no LLM
-- On-device-only log of unrecognised voice phrases for tuning accuracy, never synced, wiped on data reset
-- Cloud backup with cross-platform restore and data validation
-- CPD tracking with verifiable/non-verifiable hours and certificates
-- Multi-practice support (NHS, Mixed, Private, Salaried, Locum)
-- Getting Started onboarding checklist for new users
-- Full VoiceOver (iOS) and TalkBack (Android) accessibility
-- End of Day batch entry with already-logged entries display
-- Home screen widgets (iOS + Android) in 4 sizes with custom colours
-- Tax calculator: income tax, NI Class 2/4, student loan, VAT threshold monitoring
-- Year-over-year comparison and multi-year trend charts
-- Industry benchmarks from NASDAL data
-- NHSBSA Compass report import (DCS127, DCS129, SD86c)
-- PMS CSV import (Dentally, EXACT, SFD)
-- Salaried and locum session logging
-- Offline-first with local data storage
-- Referral tracking category
-- Sedation guidance and logging
+## Who it is for
+- Dentists, dental therapists and dental hygienists in the UK
+- NHS, mixed, private, salaried and locum work; paid per UDA, by the hour, by salary or by a share of private fees
+- Tax estimates for England, Wales, Northern Ireland (rest of UK rates) and Scotland (Scottish income tax rates)
+
+## Free features
+- Log NHS bands (1, 2a, 2b, 2c, 3, urgent), Regulation 11 replacements, private treatments and hours
+- Voice entry: several treatments in one sentence, including private fees, part-payments and reminders; what was understood is shown before saving
+- End-of-day batch entry, entries for an earlier day, shared courses (log only the UDAs you receive)
+- 21 private treatment categories in 7 groups, including hygiene and perio, orthodontic and implant stages, tooth notation
+- One practice, UDA and private income targets
+- Home: today, this month and the year against the target, and the pace needed for the rest of the year, counting working days and bank holidays
+- Reports by month, band and practice, with a CSV file of the month
+- Monthly pay check: what a month should pay from UDAs, private income share, hours and lab bills, compared with the statement
+- Morning target and a reminder to log, on working days only
+- Backup files, restorable on iPhone or Android, and an automatic daily copy kept on the phone
+- On iPhone: Home Screen widgets and Siri ("Log a treatment in UDA Pulse" opens the Add screen)
+
+## Premium features (monthly, yearly or one-off lifetime purchase)
+- More than one practice, each with its own target, UDA rate, private split and working days (weekly or every other week)
+- Missed appointments, and open courses for treatment over several visits
+- Lab bills and your share of them
+- Expenses, mileage and a tax estimate: income tax, Class 4 National Insurance, student loan, and corporation tax and dividend tax for a limited company
+- Monthly invoices to a practice (PDF or spreadsheet) and credit notes
+- CPD records for the GDC cycle, with certificates
+- NHSBSA Compass report import (DCS127, DCS129, SD86c, Monthly Superannuation)
+- Claims calendar for the 62-day FP17 deadline
+- Business Insights: hourly rate, treatment mix, lab costs and missed appointments, with NASDAL benchmarks
+- Exports: CSV, spreadsheet, accountant PDF and a monthly summary to share
+- Import a CSV from Dentally, EXACT or SFD
+- Smart notifications
+
+## Privacy
+- Entries are kept on the phone. No account is needed. No analytics, crash reports or adverts.
+- Data leaves the phone only for: subscriptions (RevenueCat, random installation ID), voucher codes (Supabase), voice entry (Apple or Google speech recognition, which may send the audio to Apple or Google; UDA Pulse does not keep it), and, only if the user joins a practice team with an invitation code, an account with Supabase and limited entry details for that practice. Fees, income, patient initials and notes are never sent to a practice.
+- Full policy: https://udapulse.co.uk/privacy-policy/
+
+## Limits
+- A personal record. It does not replace a practice's figures or NHS Business Services Authority statements.
+- The tax estimate is a guide, not tax advice.
 
 ## Platforms
-- iOS (App Store)
-- Android (Google Play)
+- iPhone: https://apps.apple.com/gb/app/uda-pulse/id6757474721
+- Android: https://play.google.com/store/apps/details?id=com.kartikdatla.udapulse
 
-## Website
-https://udapulse.co.uk
-
-## Key Pages
-- Homepage: https://udapulse.co.uk — Landing page with features, FAQs, download links
-- User Guide: https://udapulse.co.uk/guide/ — How to track UDAs, clawback prevention, 2026/27 NHS contract guide
-- NHS Contract Guide: https://udapulse.co.uk/nhs-contract-guide/ — Comprehensive 2026/27 NHS dental contract reference
-- Privacy Policy: https://udapulse.co.uk/privacy-policy/ — UK GDPR compliant, all data stored locally
-- Terms of Service: https://udapulse.co.uk/terms/ — Terms and conditions including subscription terms
-
-## Technical Details
-- Version: 8.1.1
-- Data: Stored locally on device (SQLite), no server required
-- Privacy: UK GDPR compliant, no patient data collected, voice data never leaves the device, no cloud account required
-- Pricing: Free to start (all voice logging is free) — £4.99/month premium for multi-practice, business insights, benchmarks, automatic backup, and PMS import
-- Keywords: dental income tracker, tax forecaster, pay audit, dental associate
+## Key pages
+- Home: https://udapulse.co.uk/
+- Guide to tracking UDAs: https://udapulse.co.uk/guide/
+- NHS Contract Guide 2026/27: https://udapulse.co.uk/nhs-contract-guide/
+- Privacy policy: https://udapulse.co.uk/privacy-policy/
+- Terms: https://udapulse.co.uk/terms/
+- Machine-readable summary: https://udapulse.co.uk/api/metadata.json
 
 ## Developer
-Dr. Kartik Datla
+Dr Kartik Datla, general dental practitioner, United Kingdom. Contact: drkdatla@gmail.com

@@ -1,94 +1,119 @@
 {
   "name": "UDA Pulse",
-  "version": "8.1.1",
-  "lastUpdated": "2026-07-22",
-  "tagline": "Track UDAs, Invoices & Tax for NHS Dentists",
-  "platforms": ["iOS", "Android"],
+  "version": "9.0.0",
+  "lastUpdated": "2026-12-04",
+  "tagline": "Your UDAs, pay and tax, every day",
+  "description": "UDA Pulse keeps track of your UDAs, private income and pay against your target, checks your monthly pay against your statement and estimates the tax to set aside. For UK dentists, dental therapists and dental hygienists in NHS, mixed, private, salaried and locum work.",
+  "platforms": [
+    "iOS",
+    "Android"
+  ],
   "pricing": {
     "model": "freemium",
     "currency": "GBP",
-    "freeFeatures": ["UDA tracking", "Private entry logging", "End of Day batch entry", "Multi-treatment voice logging (NHS bands and private £ pricing)", "Glyph on-device insights", "Practice management", "Getting Started checklist"],
-    "premiumFeatures": ["Invoice generation", "Tax year export", "Business insights", "CPD tracking", "Credit notes", "CSV/XLSX export"]
+    "premiumOptions": [
+      "monthly",
+      "yearly",
+      "lifetime"
+    ],
+    "note": "Prices are shown in the app and the store.",
+    "freeFeatures": [
+      "Logging NHS bands, private treatments, Regulation 11 replacements and hours",
+      "Voice entry",
+      "End-of-day batch entry",
+      "One practice",
+      "UDA and private income targets",
+      "Home, with a choice of colour themes",
+      "Reports, with a CSV file of the month",
+      "Monthly pay check",
+      "Morning target and daily reminder",
+      "Backup files, and automatic backup on this phone"
+    ],
+    "premiumFeatures": [
+      "More than one practice",
+      "Missed appointments",
+      "Open courses, for treatment over several visits",
+      "Lab bills",
+      "Expenses, mileage and a tax estimate",
+      "Invoices and credit notes",
+      "CPD records",
+      "Compass report import",
+      "Claims calendar for FP17 deadlines",
+      "Business Insights",
+      "Exports: CSV, spreadsheet, accountant PDF and a monthly summary to share",
+      "Import from your practice system",
+      "Smart notifications"
+    ]
   },
   "developer": {
-    "name": "Dr. Kartik Datla",
+    "name": "Dr Kartik Datla",
     "website": "https://doctork.app",
     "email": "drkdatla@gmail.com"
   },
   "features": [
-    "Track NHS UDA bands 1, 2, 3, and Urgent with pace projections",
-    "21 private treatment categories in 7 collapsible groups",
-    "Orthodontics and implant stage tracking",
-    "Tooth notation on entries and invoice line items",
-    "Practice plan tiers: Denplan, Practice Plan, Custom",
-    "Monthly invoice generation with HMRC-sequential numbering (PDF + XLSX)",
-    "Credit notes against sent/paid invoices (CN-001)",
-    "Tax year summary export (6 April to 5 April) for self-assessment",
-    "Invoice overdue detection and YTD running totals",
-    "Associate split percentage on invoices",
-    "Multi-treatment voice logging: NHS bands and private items with £ price in one sentence, up to 5 per clause",
-    "Private voice dictation with part-payments and follow-up reminders",
-    "Separate floating mic button for voice entry, independent of the Glyph insights button",
-    "Glyph: rule-based, on-device insights with swipe-to-pin and dismiss (no cloud, no chat, no LLM)",
-    "On-device-only log of unrecognised voice phrases, never synced",
-    "Cloud backup to iCloud (iOS) and Google Drive (Android)",
-    "Multi-practice support: NHS, Mixed, Private, Salaried, Locum",
-    "CPD tracking with verifiable/non-verifiable hours",
-    "Clawback risk alerts and UDA pace projections",
-    "Getting Started 5-step onboarding checklist",
-    "Full VoiceOver (iOS) and TalkBack (Android) accessibility",
-    "End of Day batch entry with already-logged context",
-    "Lab bill tracking and deductions",
-    "Expense and mileage logging",
-    "FP17 submission tracking",
-    "Home screen widgets (iOS)",
-    "Referral tracking category",
-    "Sedation guidance and logging",
-    "Tax calculator with income tax, NI Class 2/4, student loan, VAT threshold",
-    "Year-over-year comparison and multi-year trend charts",
-    "Industry benchmarks from NASDAL data",
-    "NHSBSA Compass report import (DCS127, DCS129, SD86c)",
-    "PMS CSV import (Dentally, EXACT, SFD)",
-    "Salaried and locum session logging",
-    "Offline-first with local data storage"
+    "Log NHS bands (1, 2a, 2b, 2c, 3, urgent), Regulation 11 replacements, private treatments and hours",
+    "Voice entry: several treatments in one sentence, including private fees, part-payments and reminders",
+    "Entries for an earlier day, and end-of-day batch entry",
+    "Shared courses: log only the UDAs you receive",
+    "21 private treatment categories, including hygiene and perio",
+    "Home: today, this month and the year against your target, with the pace you need",
+    "Monthly pay check against your statement",
+    "Reports by month, band and practice",
+    "Earlier months: totals from before you started using the app",
+    "Morning target and a reminder to log on working days",
+    "Backup files and a daily automatic copy on the phone",
+    "iPhone: Home Screen widgets and Siri",
+    "Premium: more than one practice, each with its own target, rate, private split and working days",
+    "Premium: lab bills, expenses, mileage and a tax estimate (sole trader or limited company; Scotland or rest of UK)",
+    "Premium: invoices and credit notes",
+    "Premium: CPD records for the GDC cycle",
+    "Premium: NHSBSA Compass report import and an FP17 claims calendar",
+    "Premium: Business Insights with NASDAL benchmarks",
+    "Premium: exports for your accountant and import from Dentally, EXACT or SFD"
   ],
+  "privacy": {
+    "summary": "Entries are kept on the phone. No account is needed. No analytics, crash reports or adverts.",
+    "dataLeavingThePhone": [
+      "Subscriptions: RevenueCat (random installation ID)",
+      "Voucher codes: Supabase",
+      "Voice entry: Apple or Google speech recognition, which may send the audio to Apple or Google; UDA Pulse does not keep it",
+      "Join a Practice (optional): an account with Supabase and limited entry details for that practice; never fees, income, patient initials or notes"
+    ],
+    "policy": "https://udapulse.co.uk/privacy-policy/"
+  },
   "faq": [
     {
       "question": "What is UDA Pulse?",
-      "answer": "UDA Pulse is a mobile app for NHS and private dentists to track Units of Dental Activity, generate HMRC-compliant invoices, export tax year summaries, and manage practice plans."
+      "answer": "A phone app for UK dentists, therapists and hygienists that keeps track of UDAs, private income and pay against a target, checks monthly pay and estimates the tax to set aside."
     },
     {
-      "question": "Can I generate invoices?",
-      "answer": "Yes. UDA Pulse generates professional PDF and XLSX invoices with HMRC-sequential numbering, practice plan integration, lab deductions, and associate split percentages. You can also issue credit notes."
-    },
-    {
-      "question": "Does it support Siri?",
-      "answer": "UDA Pulse offers basic Siri Shortcuts for checking your stats. Treatment logging itself runs through UDA Pulse's own on-device voice parser, not a conversational AI. Say 'two fillings and a crown for 500, patient paid 300' and UDA Pulse parses it into separate entries instantly, fully offline."
-    },
-    {
-      "question": "Is voice logging free?",
-      "answer": "Yes. All voice logging is completely free for every user, including multi-treatment entries, private £ pricing, part-payments, and follow-up reminders. There is no premium gate on any voice feature."
-    },
-    {
-      "question": "How does tax year export work?",
-      "answer": "Export a complete summary for any UK tax year (6 April to 5 April) as PDF or XLSX. Includes NHS income, private income, sessions, expenses, mileage deductions, and invoice totals."
-    },
-    {
-      "question": "Is it accessible?",
-      "answer": "Yes. UDA Pulse has full VoiceOver (iOS) and TalkBack (Android) support with accessibility labels on all interactive elements."
+      "question": "Is it free?",
+      "answer": "It is free to download. Logging, voice entry, one practice, targets, Home, Reports with a CSV of the month, the pay check, reminders and backup files are free. Premium is monthly, yearly or a one-off lifetime purchase."
     },
     {
       "question": "Where is my data stored?",
-      "answer": "All data is stored locally on your device. Cloud backups go to your own iCloud (iOS) or Google Drive (Android) account. Only patient initials are stored, never full names."
+      "answer": "On your phone. It leaves the phone only for subscriptions, voucher codes, voice entry and, if you choose to join a practice team, limited entry details for that practice. See the privacy policy."
+    },
+    {
+      "question": "Is voice entry processed on the phone?",
+      "answer": "Voice entry uses the phone's speech recognition. Depending on the phone and its settings, the audio may be sent to Apple or Google to turn it into text. UDA Pulse does not record or keep the audio."
+    },
+    {
+      "question": "Does it support Siri?",
+      "answer": "On iPhone, \"Log a treatment in UDA Pulse\" opens the Add screen, and Siri can answer questions such as \"What are my UDAs this month in UDA Pulse?\"."
+    },
+    {
+      "question": "Can it replace my practice's figures?",
+      "answer": "No. It is a personal record. It does not replace your practice's figures or NHS Business Services Authority statements, and the tax estimate is a guide, not tax advice."
     }
   ],
   "links": {
-    "website": "https://udapulse.co.uk",
-    "appStore": "https://apps.apple.com/app/id6757474721",
+    "website": "https://udapulse.co.uk/",
+    "appStore": "https://apps.apple.com/gb/app/uda-pulse/id6757474721",
     "playStore": "https://play.google.com/store/apps/details?id=com.kartikdatla.udapulse",
-    "privacy": "https://udapulse.co.uk/privacy-policy",
-    "terms": "https://udapulse.co.uk/terms",
-    "guide": "https://udapulse.co.uk/guide",
+    "privacy": "https://udapulse.co.uk/privacy-policy/",
+    "terms": "https://udapulse.co.uk/terms/",
+    "guide": "https://udapulse.co.uk/guide/",
     "support": "mailto:drkdatla@gmail.com"
   }
 }

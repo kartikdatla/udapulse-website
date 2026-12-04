@@ -2,13 +2,12 @@
   "schema_version": "v1",
   "name_for_human": "UDA Pulse",
   "name_for_model": "uda_pulse",
-  "description_for_human": "Track NHS UDAs, generate invoices, export tax summaries for dentists.",
-  "description_for_model": "UDA Pulse is a mobile app for NHS and private dentists in the UK. It tracks Units of Dental Activity (UDAs) across bands 1-3 and urgent, generates HMRC-compliant invoices with sequential numbering, exports tax year summaries (6 April to 5 April) for self-assessment, manages practice plan tiers (Denplan, Practice Plan, Custom), supports free multi-treatment voice logging (NHS bands and private items with £ pricing, part-payments, and follow-up reminders in one sentence, fully on-device), provides on-device Glyph insights (pace, clawback risk, income trends) with swipe-to-pin/dismiss, tracks 21 private treatment categories with tooth notation, issues credit notes, provides CPD tracking, and backs up to iCloud (iOS) or Google Drive (Android). Available on iOS and Android with freemium pricing; voice logging and Glyph insights are free for every user.",
+  "description_for_human": "UDA, pay and tax tracker for UK dentists, therapists and hygienists.",
+  "description_for_model": "UDA Pulse is a phone app (iOS and Android) for UK dentists, dental therapists and dental hygienists in NHS, mixed, private, salaried and locum work. It logs NHS bands (Units of Dental Activity), Regulation 11 replacements, private treatments and hours, by tap or by voice; shows progress and pace against a target; checks monthly pay against the statement; and, with Premium, estimates tax (income tax, Class 4 NI, student loan, or corporation and dividend tax for a limited company; Scotland or rest of UK), makes invoices and credit notes, records CPD for the GDC cycle, imports NHSBSA Compass reports and practice-system CSV files (Dentally, EXACT, SFD) and tracks the 62-day FP17 deadline. Entries are kept on the phone; no account, analytics or adverts. Voice entry uses Apple or Google speech recognition. Free to download; Premium is monthly, yearly or lifetime. Full facts: https://udapulse.co.uk/api/metadata.json",
   "api": {
     "type": "static",
     "url": "https://udapulse.co.uk/api/metadata.json"
   },
-  "logo_url": "https://udapulse.co.uk/images/icon.png",
   "contact_email": "drkdatla@gmail.com",
-  "legal_info_url": "https://udapulse.co.uk/terms"
+  "legal_info_url": "https://udapulse.co.uk/terms/"
 }
