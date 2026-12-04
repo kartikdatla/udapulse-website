@@ -12,9 +12,7 @@
     "model": "freemium",
     "currency": "GBP",
     "premiumOptions": [
-      "monthly",
-      "yearly",
-      "lifetime"
+      "monthly"
     ],
     "note": "Prices are shown in the app and the store.",
     "freeFeatures": [
@@ -88,7 +86,7 @@
     },
     {
       "question": "Is it free?",
-      "answer": "It is free to download. Logging, voice entry, one practice, targets, Home, Reports with a CSV of the month, the pay check, reminders and backup files are free. Premium is monthly, yearly or a one-off lifetime purchase."
+      "answer": "It is free to download. Logging, voice entry, one practice, targets, Home, Reports with a CSV of the month, the pay check, reminders and backup files are free. Premium is a monthly subscription, at the price shown in the app."
     },
     {
       "question": "Where is my data stored?",

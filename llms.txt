@@ -19,7 +19,7 @@
 - Backup files, restorable on iPhone or Android, and an automatic daily copy kept on the phone
 - On iPhone: Home Screen widgets and Siri ("Log a treatment in UDA Pulse" opens the Add screen)
 
-## Premium features (monthly, yearly or one-off lifetime purchase)
+## Premium features (monthly subscription)
 - More than one practice, each with its own target, UDA rate, private split and working days (weekly or every other week)
 - Missed appointments, and open courses for treatment over several visits
 - Lab bills and your share of them

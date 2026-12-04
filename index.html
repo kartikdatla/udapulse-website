@@ -15,11 +15,17 @@
 <meta property="og:site_name" content="UDA Pulse">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://udapulse.co.uk/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="UDA Pulse: your UDAs, pay and tax, every day. Two app screens: Home and the monthly pay check.">
 
 <!-- Twitter Card -->
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="UDA Pulse — UDA Tracker, Pay and Tax for UK Dentists">
 <meta name="twitter:description" content="Track your UDAs, private income and pay against your target, check your monthly pay and see the tax to set aside. For UK dentists, therapists and hygienists.">
+<meta name="twitter:image" content="https://udapulse.co.uk/images/og-image.jpg">
+<meta name="twitter:image:alt" content="UDA Pulse: your UDAs, pay and tax, every day. Two app screens: Home and the monthly pay check.">
 
 <link rel="stylesheet" href="/css/style.css">
 
@@ -36,6 +42,19 @@
   "inLanguage": "en-GB",
   "downloadUrl": ["https://apps.apple.com/gb/app/uda-pulse/id6757474721", "https://play.google.com/store/apps/details?id=com.kartikdatla.udapulse"],
   "installUrl": ["https://apps.apple.com/gb/app/uda-pulse/id6757474721", "https://play.google.com/store/apps/details?id=com.kartikdatla.udapulse"],
+  "image": "https://udapulse.co.uk/images/og-image.jpg",
+  "screenshot": [
+    "https://udapulse.co.uk/images/screenshots/01-home.webp",
+    "https://udapulse.co.uk/images/screenshots/02-add.webp",
+    "https://udapulse.co.uk/images/screenshots/03-reports.webp",
+    "https://udapulse.co.uk/images/screenshots/04-paycheck.webp",
+    "https://udapulse.co.uk/images/screenshots/05-tax.webp",
+    "https://udapulse.co.uk/images/screenshots/06-private.webp",
+    "https://udapulse.co.uk/images/screenshots/07-insights.webp",
+    "https://udapulse.co.uk/images/screenshots/08-expenses.webp",
+    "https://udapulse.co.uk/images/screenshots/09-cpd.webp",
+    "https://udapulse.co.uk/images/screenshots/10-practices.webp"
+  ],
   "author": {
     "@type": "Person",
     "name": "Dr Kartik Datla",
@@ -51,7 +70,7 @@
     "@type": "Offer",
     "price": "0",
     "priceCurrency": "GBP",
-    "description": "Free to download. Premium is optional: monthly, yearly or a one-off lifetime purchase."
+    "description": "Free to download. Premium is an optional monthly subscription, at the price shown in the app."
   },
   "featureList": [
     "Log NHS bands, private treatments, Regulation 11 replacements and hours",
@@ -111,14 +130,14 @@
     {"@type": "Question", "name": "How do I track my UDAs?", "acceptedAnswer": {"@type": "Answer", "text": "Install UDA Pulse on iPhone or Android, answer a few set-up questions about how you work and your target, then log each course of treatment as you finish it, by tapping its band or by voice. Home shows today, this month and the year against your target, and the pace you need for the rest of the year."}},
     {"@type": "Question", "name": "What is a UDA?", "acceptedAnswer": {"@type": "Answer", "text": "A Unit of Dental Activity (UDA) is the measure the NHS in England uses to value a course of treatment. Band 1 is 1 UDA, Band 2a 3 UDAs, Band 2b 5 UDAs, Band 2c 7 UDAs and Band 3 12 UDAs. NHS dentists are usually contracted to deliver a set number of UDAs each year."}},
     {"@type": "Question", "name": "Who is UDA Pulse for?", "acceptedAnswer": {"@type": "Answer", "text": "Associate, salaried and locum dentists, dental therapists and dental hygienists in the UK, in NHS, mixed or private work. A practice can be paid per UDA, by the hour, by salary or by a share of private fees."}},
-    {"@type": "Question", "name": "How much does UDA Pulse cost?", "acceptedAnswer": {"@type": "Answer", "text": "UDA Pulse is free to download. Logging, voice entry, one practice, targets, Home, Reports with a CSV file of the month, the monthly pay check, reminders and backup files are free. Premium adds more than one practice, lab bills, expenses and the tax estimate, invoices, CPD records, Compass import, the FP17 claims calendar, Business Insights, exports and import from your practice system. Premium is monthly, yearly or a one-off lifetime purchase, at the price shown in the app."}},
+    {"@type": "Question", "name": "How much does UDA Pulse cost?", "acceptedAnswer": {"@type": "Answer", "text": "UDA Pulse is free to download. Logging, voice entry, one practice, targets, Home, Reports with a CSV file of the month, the monthly pay check, reminders and backup files are free. Premium adds more than one practice, lab bills, expenses and the tax estimate, invoices, CPD records, Compass import, the FP17 claims calendar, Business Insights, exports and import from your practice system. Premium is a monthly subscription, at the price shown in the app."}},
     {"@type": "Question", "name": "Where is my data kept?", "acceptedAnswer": {"@type": "Answer", "text": "Your entries are kept on your phone. You do not need an account, and there are no analytics or adverts. Data leaves the phone only for subscriptions (RevenueCat), voucher codes (Supabase), voice entry (Apple or Google speech recognition) and, only if you choose to join a practice team, the entry details listed in the privacy policy. Fees, income and patient initials are never sent to a practice."}},
     {"@type": "Question", "name": "Can I log treatments by voice?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, free for everyone. Say something like \"two band 2s, a band 1 and a crown at 650\" and UDA Pulse shows what it understood before you tap Save. Your phone's speech recognition turns the words into text, which may mean the audio is sent to Apple or Google. UDA Pulse does not keep the audio."}},
     {"@type": "Question", "name": "Can it check my monthly pay?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The pay check works out what a month should pay from your UDAs, your share of private income, hours and lab bills, then compares it with the figure on your statement. It is free."}},
     {"@type": "Question", "name": "Does UDA Pulse estimate my tax?", "acceptedAnswer": {"@type": "Answer", "text": "With Premium, the Tax Summary estimates income tax, Class 4 National Insurance, student loan repayments and, for a limited company, corporation tax and dividend tax, from what you have logged, less your expenses and mileage. It shows the amount to set aside so far and, after 8 weeks of entries, a full-year estimate. You can choose Scotland or the rest of the UK. It is a guide, not tax advice."}},
     {"@type": "Question", "name": "Can I import from Dentally, EXACT or SFD?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with Premium. Bring in a CSV file from Dentally, EXACT or SFD. You see how many entries and which dates before anything is added, and importing the same file twice adds nothing new."}},
     {"@type": "Question", "name": "Can I invoice my practice?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with Premium. UDA Pulse makes a monthly invoice per practice from what you logged, as a PDF or spreadsheet, with sequential numbers. You can mark invoices as sent or paid and issue credit notes against them."}},
-    {"@type": "Question", "name": "Does it work with Siri?", "acceptedAnswer": {"@type": "Answer", "text": "On iPhone, say \"Log a treatment in UDA Pulse\" to open the Add screen, or ask \"What are my UDAs this month in UDA Pulse?\" for this month's figure."}},
+    {"@type": "Question", "name": "Does it work with Siri?", "acceptedAnswer": {"@type": "Answer", "text": "On iPhone, say \"Log treatments in UDA Pulse\" and tell Siri what you did. Siri keeps the words until you next open the app, which shows what it understood, and nothing is saved until you tap Save. \"Log a treatment in UDA Pulse\" opens the Add screen, and you can ask \"What are my UDAs this month in UDA Pulse?\" for this month's figure."}},
     {"@type": "Question", "name": "How do I back up my data?", "acceptedAnswer": {"@type": "Answer", "text": "Save a backup file from Settings whenever you like and keep it in Files or email it to yourself. It restores on any iPhone or Android phone. The app also keeps a copy on your phone once a day, which helps after a mistake but is lost with the phone. All free."}}
   ]
 }
@@ -187,6 +206,26 @@
         </a>
       </div>
     </div>
+  </section>
+
+  <!-- Screenshots -->
+  <section id="screenshots" class="screenshots">
+    <div class="container-wide">
+      <h2 class="section-title">See the app</h2>
+      <p class="section-subtitle">Ten screens from UDA Pulse 9.0 on iPhone. Scroll sideways to see them all.</p>
+    </div>
+    <ul class="screenshot-strip" tabindex="0" aria-label="App screenshots">
+        <li><img src="/images/screenshots/01-home.webp" width="660" height="1434" loading="lazy" decoding="async" alt="See your UDAs against your target, every day"></li>
+        <li><img src="/images/screenshots/02-add.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Log NHS bands in one tap between patients"></li>
+        <li><img src="/images/screenshots/03-reports.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Reports by month, band and practice"></li>
+        <li><img src="/images/screenshots/04-paycheck.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Check your pay against your statement"></li>
+        <li><img src="/images/screenshots/05-tax.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Know how much tax to set aside"></li>
+        <li><img src="/images/screenshots/06-private.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Log private treatments with your own fees"></li>
+        <li><img src="/images/screenshots/07-insights.webp" width="660" height="1434" loading="lazy" decoding="async" alt="See where your income comes from"></li>
+        <li><img src="/images/screenshots/08-expenses.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Log expenses and mileage for your tax estimate"></li>
+        <li><img src="/images/screenshots/09-cpd.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Track CPD hours for your GDC cycle"></li>
+        <li><img src="/images/screenshots/10-practices.webp" width="660" height="1434" loading="lazy" decoding="async" alt="Each practice with its own rate and days"></li>
+    </ul>
   </section>
 
   <!-- Problem Statement -->
@@ -405,7 +444,7 @@
         </details>
         <details>
           <summary>How much does UDA Pulse cost?</summary>
-          <div class="faq-answer">UDA Pulse is free to download. Logging, voice entry, one practice, targets, Home, Reports with a CSV file of the month, the monthly pay check, reminders and backup files are free. Premium adds more than one practice, lab bills, expenses and the tax estimate, invoices, CPD records, Compass import, the FP17 claims calendar, Business Insights, exports and import from your practice system. Premium is monthly, yearly or a one-off lifetime purchase, at the price shown in the app.</div>
+          <div class="faq-answer">UDA Pulse is free to download. Logging, voice entry, one practice, targets, Home, Reports with a CSV file of the month, the monthly pay check, reminders and backup files are free. Premium adds more than one practice, lab bills, expenses and the tax estimate, invoices, CPD records, Compass import, the FP17 claims calendar, Business Insights, exports and import from your practice system. Premium is a monthly subscription, at the price shown in the app.</div>
         </details>
         <details>
           <summary>Where is my data kept?</summary>
@@ -433,7 +472,7 @@
         </details>
         <details>
           <summary>Does it work with Siri?</summary>
-          <div class="faq-answer">On iPhone, say "Log a treatment in UDA Pulse" to open the Add screen, or ask "What are my UDAs this month in UDA Pulse?" for this month's figure.</div>
+          <div class="faq-answer">On iPhone, say "Log treatments in UDA Pulse" and tell Siri what you did. Siri keeps the words until you next open the app, which shows what it understood, and nothing is saved until you tap Save. "Log a treatment in UDA Pulse" opens the Add screen, and you can ask "What are my UDAs this month in UDA Pulse?" for this month's figure.</div>
         </details>
         <details>
           <summary>How do I back up my data?</summary>
