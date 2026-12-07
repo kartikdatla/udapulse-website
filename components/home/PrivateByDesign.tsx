@@ -27,7 +27,7 @@ export function PrivateByDesign() {
             <p className="mt-8">
               <Link
                 href={S.policy.href}
-                className="inline-flex items-center gap-1.5 font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white"
+                className="inline-flex items-center gap-1.5 font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white focus-visible:outline-white"
               >
                 {S.policy.label}
                 <Chevron />
