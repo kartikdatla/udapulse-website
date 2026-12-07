@@ -1,8 +1,8 @@
+import type { MDXContent } from 'mdx/types';
 import type { Metadata } from 'next';
 import { PhoneClip } from '@/components/media/PhoneClip';
 import { ProductLayout } from '@/components/site/ProductLayout';
 import { getPage, getPages, pageMetadata } from '@/lib/content';
-import { loadBody } from '@/lib/mdx';
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -53,7 +53,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function FeaturePage({ params }: Props) {
   const { slug } = await params;
   const page = getPage('feature', slug);
-  const Body = await loadBody('feature', slug);
+  // Only this kind's MDX is in this route's bundle, so other pages' client components never ship here.
+  const Body: MDXContent = (await import(`@/content/feature/${slug}.mdx`)).default;
   const clip = HERO_CLIPS[slug];
   return (
     <ProductLayout

@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import { Calculator } from '@/components/calc/Calculator';
 import { ArticleLayout } from '@/components/page/ArticleLayout';
+import Body from '@/content/answer/uda-calculator.mdx';
 import { getPage, pageMetadata } from '@/lib/content';
-import { loadBody } from '@/lib/mdx';
 
 // The UDA calculator answer page, served at /uda/calculator/ (/uda/uda-calculator/ redirects here).
 // The calculator is placed here rather than in the MDX, so other content pages do not load its script.
@@ -12,9 +12,8 @@ export function generateMetadata(): Metadata {
   return pageMetadata(page());
 }
 
-export default async function CalculatorPage() {
+export default function CalculatorPage() {
   const { meta, path } = page();
-  const Body = await loadBody('answer', 'uda-calculator');
   return (
     <ArticleLayout meta={meta} path={path}>
       <Calculator />

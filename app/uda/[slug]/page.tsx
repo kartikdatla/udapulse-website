@@ -1,7 +1,7 @@
+import type { MDXContent } from 'mdx/types';
 import type { Metadata } from 'next';
 import { ArticleLayout } from '@/components/page/ArticleLayout';
 import { getPage, getPages, pageMetadata } from '@/lib/content';
-import { loadBody } from '@/lib/mdx';
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -23,7 +23,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function AnswerPage({ params }: Props) {
   const { slug } = await params;
   const page = getPage('answer', slug);
-  const Body = await loadBody('answer', slug);
+  // Only this kind's MDX is in this route's bundle, so other pages' client components never ship here.
+  const Body: MDXContent = (await import(`@/content/answer/${slug}.mdx`)).default;
   return (
     <ArticleLayout meta={page.meta} path={page.path}>
       <Body />

@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import { ArticleLayout } from '@/components/page/ArticleLayout';
+import Body from '@/content/core/download.mdx';
 import { getPage, pageMetadata } from '@/lib/content';
 import { facts } from '@/lib/facts';
-import { loadBody } from '@/lib/mdx';
 import { SITE, SITE_DESCRIPTION } from '@/lib/site';
 
 const page = () => getPage('core', 'download');
@@ -11,9 +11,8 @@ export function generateMetadata(): Metadata {
   return pageMetadata(page());
 }
 
-export default async function DownloadPage() {
+export default function DownloadPage() {
   const { meta, path } = page();
-  const Body = await loadBody('core', 'download');
   const app = {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
