@@ -11,9 +11,14 @@ import { homeJsonLd } from '@/content/home';
 import { jsonLdString } from '@/lib/jsonld';
 import { SITE, SITE_DESCRIPTION } from '@/lib/site';
 
+const HOME_META_DESCRIPTION =
+  'An iPhone app that tracks your NHS UDAs and private income against your target, day by day, and checks your monthly pay. Made by an NHS dentist.';
+
 export const metadata: Metadata = {
-  title: { absolute: 'UDA Pulse: UDA tracker for NHS dentists, therapists and hygienists' },
-  description: SITE_DESCRIPTION,
+  title: { absolute: 'UDA Pulse: UDA tracker for dentists, therapists, hygienists' },
+  // The two quotable sentences (SITE_DESCRIPTION) run past what a search result shows, so the meta
+  // description is shorter.
+  description: HOME_META_DESCRIPTION,
   alternates: { canonical: '/' },
   openGraph: {
     title: 'UDA Pulse: know where you stand on your UDAs, every day',
