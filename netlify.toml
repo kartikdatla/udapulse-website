@@ -1,6 +1,13 @@
+# The site is a static export (next.config.mjs: output 'export'): Netlify publishes out/ as plain files.
+# Redirects live in public/_redirects, which the build copies to out/_redirects.
 [build]
   command = "npm run build"
   publish = "out"
+
+[build.environment]
+  # Netlify would otherwise add its Next.js runtime because package.json lists next. A static export
+  # needs no server functions, so the runtime is skipped and out/ is published as it is.
+  NETLIFY_NEXT_PLUGIN_SKIP = "true"
 
 [[headers]]
   for = "/*"
@@ -9,17 +16,8 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
 
-[[redirects]]
-  from = "/uda-pulse/*"
-  to = "/:splat"
-  status = 301
-
-[[redirects]]
-  from = "/privacy"
-  to = "/privacy-policy/"
-  status = 301
-
-[[redirects]]
-  from = "/nhs-contract-guide.html"
-  to = "/nhs-contract-guide/"
-  status = 301
+# Script, style and font files under /_next/static/ have a content hash in their names, so they never change.
+[[headers]]
+  for = "/_next/static/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
