@@ -8,5 +8,7 @@ export default defineConfig({
   test: {
     include: ['tests/**/*.test.{ts,tsx}'],
     environment: 'node',
+    // The pace tests are copied from the app unchanged, and use Jest-style globals.
+    globals: true,
   },
 });
