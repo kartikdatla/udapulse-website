@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply font-sans text-ink antialiased;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #e8eef5 0%, #dfe7f1 100%) fixed;
+    background-color: #e8eef5;
+  }
+  a {
+    @apply text-accent underline-offset-2;
+  }
+  :focus-visible {
+    outline: 3px solid #2447c4;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .skip-link {
+    @apply sr-only;
+  }
+  .skip-link:focus {
+    @apply not-sr-only fixed left-4 top-4 z-50 rounded-lg bg-card px-4 py-2 font-semibold text-ink shadow;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
+}
