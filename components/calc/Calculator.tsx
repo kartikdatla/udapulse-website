@@ -324,7 +324,9 @@ function Result({ outcome, rate }: { outcome: ReturnType<typeof calculate> | nul
       <dl className="grid grid-cols-2 gap-4">
         <div>
           <dt className="text-sm text-ink2">UDAs a day needed</dt>
-          <dd className="mt-1 text-[2.25rem] font-light leading-none tracking-[-0.03em] tabular-nums">
+          <dd
+            className={`mt-1 font-light tabular-nums ${r.requiredPerDay === null ? 'text-xl leading-tight' : 'text-[2.25rem] leading-none tracking-[-0.03em]'}`}
+          >
             {r.requiredPerDay === null ? 'No working days left' : decimal(r.requiredPerDay)}
           </dd>
         </div>

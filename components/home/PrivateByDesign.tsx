@@ -4,7 +4,9 @@ import { PRIVACY_SECTION as S } from '@/content/home';
 
 const ICONS: Record<string, React.ReactNode> = {
   'No account': <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8c.8-3.4 3.6-5.5 7-5.5s6.2 2.1 7 5.5M4 4l16 16" />,
-  'No analytics or adverts': <path d="M4 20V10m5.3 10V4m5.4 16v-7M20 20V8M3 3l18 18" />,
+  'No analytics or adverts': (
+    <path d="M3 3l18 18M10.6 5.1A9.8 9.8 0 0 1 12 5c5 0 9 5 9 7a9.5 9.5 0 0 1-2.3 3.4M6.1 6.1C4 7.5 3 10.2 3 12c0 2 4 7 9 7a9 9 0 0 0 4.9-1.4M9.9 9.9a3 3 0 0 0 4.2 4.2" />
+  ),
   Voice: <path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Zm-6.5 9a6.5 6.5 0 0 0 13 0M12 18.5V21" />,
   'Practice teams': (
     <path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm-6 9c.6-3 3-5 6-5s5.4 2 6 5m1-9a3 3 0 1 0-1.2-5.75M17.5 15c1.9.5 3.2 2.3 3.5 5" />
