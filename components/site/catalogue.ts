@@ -2,7 +2,7 @@
 // content/feature or content/role. `plan` follows the app's tiers (facts.tiers).
 
 export const FEATURES = [
-  { slug: 'logging', name: 'Logging', plan: 'Free' },
+  { slug: 'logging', name: 'Logging', plan: 'Free, more with Premium' },
   { slug: 'pace-and-targets', name: 'Pace and targets', plan: 'Free' },
   { slug: 'pay-check', name: 'Pay check', plan: 'Free' },
   { slug: 'tax-estimate', name: 'Tax estimate', plan: 'Premium' },

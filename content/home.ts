@@ -160,7 +160,7 @@ export const FAQ_SECTION = {
     },
     {
       q: 'What is the urgent care fee in 2026/27?',
-      a: `From ${fact('contract.urgentRuleStart')}, an urgent course of treatment in England pays a flat ${fact('contract.urgentTotal')} instead of ${fact('contract.urgentUdasBefore2026')} UDAs. A practice with a required number of urgent courses gets ${fact('contract.urgentFixed')} for each one required and ${fact('contract.urgentActivity')} for each one delivered.`,
+      a: `From ${fact('contract.urgentRuleStart')}, an urgent course of treatment in England pays a flat ${fact('contract.urgentTotal')} instead of ${fact('contract.urgentUdasBefore2026')} UDAs. A practice with a required number of urgent courses gets ${fact('contract.urgentFixed')} for each one required and ${fact('contract.urgentActivity')} for each required one it delivers.`,
       link: answer('urgent-care-fee', 'How the urgent care fee works'),
     },
     {
@@ -170,12 +170,12 @@ export const FAQ_SECTION = {
     },
     {
       q: 'What happens if I miss my UDA target?',
-      a: `In England, a practice that delivers ${tolerance}% or more of its contracted UDAs carries the shortfall into the first 60 days of the next year. Below ${tolerance}%, the commissioner recovers the money for the whole shortfall, and your associate agreement says how much of that falls to you.`,
+      a: `In England, a practice that delivers ${tolerance}% or more of its contracted UDAs carries the shortfall into the first 60 days of the next year. Below ${tolerance}%, the commissioner recovers the money for the whole shortfall from the practice. Your agreement with the practice decides whether any of it is passed on to you.`,
       link: answer('missing-your-uda-target', 'Missing your UDA target'),
     },
     {
       q: 'How much is a UDA worth?',
-      a: "There is no single national figure, because each contract sets its own. Divide the practice's contract value by its UDA target for the nominal value, and check your associate agreement for what you are paid per UDA.",
+      a: "There is no single national figure, because each contract sets its own. Divide the practice's contract value by its UDA target for the nominal value, and check your agreement with the practice for what you are paid per UDA.",
       link: answer('how-much-is-a-uda-worth', 'Working out what a UDA is worth'),
     },
     {
