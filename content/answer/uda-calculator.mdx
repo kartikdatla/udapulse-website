@@ -7,7 +7,7 @@ answer: "Enter your annual UDA target, the UDAs you have done and your working d
 lastChecked: "2026-12-07"
 faq:
   - q: How is the projected year end worked out?
-    a: It assumes you carry on at your pace so far. It takes the UDAs you have done and adds the same again for each working day left, in proportion to the working days done.
+    a: It assumes you carry on at your pace so far. It takes the UDAs you have done and adds your average UDAs per working day so far for each working day left.
   - q: Why does it say it is too early to tell?
     a: "In the first {{pace.lowConfidenceDays}} working days a projection is mostly noise, so the calculator does not say whether you are on track."
   - q: Is anything I type saved or sent?
@@ -46,12 +46,14 @@ The result is one of these:
 
 With a clawback risk and your UDA rate filled in, the calculator shows the money at risk: the whole
 shortfall against your target, not just the part below <Fact k="pace.tolerancePct" />%, times your rate.
-Below <Fact k="pace.tolerancePct" />%, commissioners recover the money for the whole shortfall: see
-[what happens if you miss your UDA target](/uda/missing-your-uda-target/).
+Below <Fact k="pace.tolerancePct" />%, commissioners recover the money for the whole shortfall from the
+practice: see [what happens if you miss your UDA target](/uda/missing-your-uda-target/). For an associate,
+the agreement with the practice decides whether any of it is passed on, and some recover only the part
+below <Fact k="pace.tolerancePct" />%.
 
 ## Working days
 
-The contract year runs from 1 April to 31 March. Type your working days, or tick "Work it out from dates"
+The contract year runs from 1 April to 31 March. Type your working days, or choose "Work it out from dates"
 and choose the day you started and the days of the week you work: the calculator counts the days to
 today and to 31 March, with England and Wales bank holidays taken off. Working it out from dates takes off
 bank holidays only, so if you have holidays booked, type your working days instead.

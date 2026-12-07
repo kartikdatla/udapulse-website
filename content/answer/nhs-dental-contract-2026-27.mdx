@@ -3,13 +3,13 @@ kind: answer
 title: "NHS dental contract 2026/27: a guide for England"
 description: "A plain guide to England's 2026/27 NHS dental contract: UDA bands, the {{contract.urgentTotal}} urgent care fee, complex care pathways, denture repairs, the {{pace.tolerancePct}}% tolerance, FP17 claims and Compass reports, with sources."
 h1: NHS dental contract 2026/27 guide
-answer: "England's 2026/27 NHS dental contract still counts treatment in UDAs, from {{contract.bandUdas.1}} for Band 1 to {{contract.bandUdas.3}} for Band 3, and pays a fixed {{contract.urgentTotal}} for each urgent course from {{contract.urgentRuleStart}}. From {{contract.pathways.pathway_caries.start}} it added three complex care pathways with fixed fees, and {{contract.udas2026.denture_modification}} UDAs for a denture repair."
+answer: "England's 2026/27 NHS dental contract still counts treatment in UDAs, from {{contract.bandUdas.1}} for Band 1 to {{contract.bandUdas.3}} for Band 3, and pays a flat {{contract.urgentTotal}} for each urgent course from {{contract.urgentRuleStart}}. From {{contract.pathways.pathway_caries.start}} it added three complex care pathways with fixed fees, and {{contract.udas2026.denture_modification}} UDAs for a denture repair."
 lastChecked: "2026-12-07"
 faq:
   - q: Are UDAs being abolished in England?
     a: Not in 2026/27. England's contract still counts most treatment in UDAs, with fixed fees for urgent care and complex care pathways alongside them.
   - q: What is the urgent care fee for 2026/27?
-    a: "{{contract.urgentTotal}} for each urgent course from {{contract.urgentRuleStart}}: a fixed {{contract.urgentFixed}} and {{contract.urgentActivity}} for the activity."
+    a: "{{contract.urgentTotal}} for each urgent course from {{contract.urgentRuleStart}}. For each course in the required number, that is a fixed {{contract.urgentFixed}} and {{contract.urgentActivity}} for the activity."
   - q: How many UDAs is each band?
     a: "Band 1 is {{contract.bandUdas.1}} UDA, Band 2a is {{contract.bandUdas.2a}}, Band 2b is {{contract.bandUdas.2b}}, Band 2c is {{contract.bandUdas.2c}} and Band 3 is {{contract.bandUdas.3}}."
   - q: What happens if a contract delivers less than its target?
@@ -56,7 +56,7 @@ UDAs remain the way most NHS dental treatment in England is counted. Alongside t
   nowrap={[1]}
   head={["Change", "From"]}
   rows={[
-    [<>Urgent courses paid a fixed <Fact k="contract.urgentTotal" />, with a required number for contracts of 100 UDAs or more</>, <><Fact k="contract.urgentRuleStart" /></>],
+    [<>Urgent courses paid a flat <Fact k="contract.urgentTotal" />, with a required number for contracts of 100 UDAs or more</>, <><Fact k="contract.urgentRuleStart" /></>],
     ["Fissure sealants moved from Band 1 to Band 2", "1 April 2026"],
     [<>Standalone fluoride varnish for children by a dental nurse, <Fact k="contract.udas2026.fluoride_varnish" /> UDA</>, "1 April 2026"],
     ["Three complex care pathways with fixed fees", <><Fact k="contract.pathways.pathway_caries.start" /></>],
@@ -87,8 +87,8 @@ Band 2 was split into 2a, 2b and 2c on 25 November 2022. For worked answers, see
 <H2 id="urgent-care">Urgent care</H2>
 
 From <Fact k="contract.urgentRuleStart" />, an urgent course of treatment is worth
-<Fact k="contract.urgentTotal" />: a fixed <Fact k="contract.urgentFixed" /> and
-<Fact k="contract.urgentActivity" /> for the activity. Up to 31 March 2026 it was
+<Fact k="contract.urgentTotal" />: for each course in the required number, a fixed
+<Fact k="contract.urgentFixed" /> and <Fact k="contract.urgentActivity" /> for the activity. Up to 31 March 2026 it was
 <Fact k="contract.urgentUdasBefore2026" /> UDAs; now it counts as the urgent payment divided by the
 monetary value of a UDA in the contract, rounded up to 2 decimal places.
 
@@ -143,8 +143,9 @@ From <Fact k="contract.dentureRepairStart" />, a denture repair earns
 standalone course of <Fact k="contract.udas2026.denture_modification" /> UDAs: they are an add-on to a Band
 2 course or a complex care pathway.
 
-UDA Pulse records Regulation 11 replacements and repairs (denture repair, bridge repair, replacement or
-other) separately from your UDA total. See [what a Regulation 11 replacement is](/uda/regulation-11/).
+In UDA Pulse, log a denture repair that is claimed for its UDAs as "Denture Modification/Repair/Reline",
+which counts towards your total. Regulation 11 entries (denture repair, bridge repair, replacement or
+other) are kept separately from your UDA total. See [what a Regulation 11 replacement is](/uda/regulation-11/).
 
 <H2 id="delivery">Delivering the contract: tolerance and over-delivery</H2>
 
