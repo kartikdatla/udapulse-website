@@ -3,14 +3,13 @@
 // (out/llms.txt, out/ai/index.html, out/api/metadata.json, out/.well-known/ai-plugin.json), then
 // runs the figure check and the banned-words check over out/. Run with tsx: it imports lib/*.ts.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { dirname, join, relative, resolve, sep } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { getAllPages, SECTIONS } from '../lib/content.ts';
 import { facts } from '../lib/facts.ts';
 import { CONTACT_EMAIL, SITE, SITE_DESCRIPTION } from '../lib/site.ts';
-import { findBanned } from './banned-words.mjs';
-import { checkFiguresInDir, htmlFiles } from './check-figures.mjs';
-import { htmlText } from './html-text.mjs';
+import { findBannedInDir } from './banned-words.mjs';
+import { checkFiguresInDir } from './check-figures.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'out');
@@ -199,26 +198,6 @@ function aiPluginJson() {
 
 // ---------- checks ----------
 
-function pagePathOf(file) {
-  const rel = relative(OUT, file).split(sep).join('/');
-  if (rel === 'index.html') return '/';
-  return `/${rel.replace(/(^|\/)index\.html$/, '').replace(/\.html$/, '')}/`;
-}
-
-function bannedProblems() {
-  const problems = [];
-  for (const file of htmlFiles(OUT)) {
-    for (const p of findBanned(htmlText(readFileSync(file, 'utf8')), pagePathOf(file))) {
-      problems.push({ file: relative(OUT, file), ...p });
-    }
-  }
-  for (const path of ['llms.txt', 'api/metadata.json', '.well-known/ai-plugin.json', 'robots.txt', 'sitemap.xml']) {
-    if (!existsSync(join(OUT, path))) continue;
-    for (const p of findBanned(readFileSync(join(OUT, path), 'utf8'), '/')) problems.push({ file: path, ...p });
-  }
-  return problems;
-}
-
 write('llms.txt', llmsTxt());
 write('ai/index.html', aiPage());
 write('api/metadata.json', `${JSON.stringify(metadataJson(), null, 2)}\n`);
@@ -227,7 +206,7 @@ console.log(`postbuild: wrote llms.txt, ai/index.html, api/metadata.json, .well-
 
 const figures = checkFiguresInDir(OUT);
 for (const p of figures) console.error(`${p.file}: ${p.figure} is not in app-facts.json ("${p.context}")`);
-const banned = bannedProblems();
+const banned = findBannedInDir(OUT);
 for (const p of banned) console.error(`${p.file}: banned "${p.word}" ("${p.context}")`);
 if (figures.length || banned.length) {
   console.error(`postbuild checks failed: ${figures.length} figure(s) not from app-facts.json, ${banned.length} banned word(s).`);

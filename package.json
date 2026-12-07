@@ -10,6 +10,11 @@
     "sync": "node scripts/sync-from-app.mjs",
     "sync:check": "node scripts/sync-from-app.mjs --check",
     "check:figures": "node scripts/check-figures.mjs",
+    "check:banned": "node scripts/banned-words.mjs",
+    "check:static": "tsx scripts/check-static-text.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "check:redirects": "node scripts/check-redirects.mjs",
+    "check": "npm run check:static && npm run check:links && npm run check:figures && npm run check:banned",
     "test": "vitest run"
   },
   "dependencies": {
@@ -31,6 +36,7 @@
     "@types/react-dom": "19.2.2",
     "autoprefixer": "10.4.21",
     "jsdom": "26.1.0",
+    "linkinator": "8.1.0",
     "postcss": "8.5.29",
     "tailwindcss": "3.4.19",
     "tsx": "4.20.6",
