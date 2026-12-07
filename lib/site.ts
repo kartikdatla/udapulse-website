@@ -6,6 +6,12 @@ export const SITE = {
   author: { name: 'Dr Kartik Datla', role: 'NHS dentist, GDC registered', url: '/about/' },
 };
 
+// The two sentences that say what UDA Pulse is and who made it, written to be quoted.
+export const SITE_DESCRIPTION =
+  'UDA Pulse is an iPhone app that tracks your NHS UDAs, private income, pay and tax against your target, day by day. It was made by Dr Kartik Datla, an NHS dentist, for dentists, therapists and hygienists in NHS, mixed and private work.';
+
+export const CONTACT_EMAIL = 'drkdatla@gmail.com';
+
 export const NAV_LINKS = [
   { href: '/features/', label: 'Features' },
   { href: '/guide/', label: 'Guide' },
