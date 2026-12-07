@@ -1,5 +1,5 @@
-import { existsSync, readFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { join, sep } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { getPage } from '../lib/content';
 import { htmlText } from '../scripts/html-text.mjs';
@@ -27,6 +27,18 @@ describe('built answer page', () => {
     expect(html).toContain('href="/about/"');
     expect(text).toContain('Last checked: 7 December 2026');
     expect(html.match(/<script type="application\/ld\+json">/g)).toHaveLength(3);
+  });
+});
+
+describe('sitemap', () => {
+  it('lists every built page except the 404', () => {
+    const sitemap = readFileSync(join(OUT, 'sitemap.xml'), 'utf8');
+    const listed = new Set([...sitemap.matchAll(/<loc>https:\/\/udapulse\.co\.uk([^<]*)<\/loc>/g)].map((m) => m[1]));
+    const built = readdirSync(OUT, { recursive: true, encoding: 'utf8' })
+      .filter((file) => file === 'index.html' || file.endsWith(`${sep}index.html`))
+      .map((file) => `/${file.slice(0, -'index.html'.length).split(sep).join('/')}`)
+      .filter((path) => path !== '/404/');
+    expect(built.filter((path) => !listed.has(path))).toEqual([]);
   });
 });
 
