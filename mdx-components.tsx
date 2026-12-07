@@ -11,7 +11,7 @@ export function Fact({ k, format }: { k: string; format?: FactFormat }) {
 // A worked example with made-up figures. The figure check skips anything inside it.
 export function Example({ children }: { children: React.ReactNode }) {
   return (
-    <div data-example className="my-6 rounded-2xl border border-edge bg-card p-5">
+    <div data-example className="my-6 rounded-2xl border border-edge bg-card p-5 [&>:first-child]:mt-0">
       {children}
     </div>
   );
