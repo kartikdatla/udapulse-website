@@ -25,6 +25,13 @@ const WEEKDAYS = [
   { day: 0, name: 'Sunday' },
 ];
 
+const INPUT =
+  'mt-2 h-12 w-full rounded-xl border border-edge bg-[#f6f8fb] px-4 text-[1.0625rem] tabular-nums text-ink transition-colors placeholder:text-ink2/60 hover:border-[#cfd5dc] focus:border-accent focus:bg-white';
+
+// The app's segmented pills ("Quick | Detailed"): the chosen one is white on the grey track.
+const SEGMENT =
+  'block rounded-full px-4 py-2 text-[0.9375rem] font-medium text-ink2 transition-colors hover:text-ink peer-checked:bg-white peer-checked:text-ink peer-checked:shadow-[0_1px_3px_rgba(20,22,26,0.12)] peer-focus-visible:outline peer-focus-visible:outline-[3px] peer-focus-visible:outline-offset-1 peer-focus-visible:outline-accent';
+
 // Wording from the app (src/utils/contractTerms.ts, CLAWBACK_FORECAST_NOTE).
 const FORECAST_NOTE =
   'Forecast if your current pace continues to the end of your contract year. Not a demand or advice. Your agreement and year-end figures decide.';
@@ -75,14 +82,9 @@ function Field({
 }) {
   return (
     <div>
-      <label htmlFor={id} className="block font-medium">
+      <label htmlFor={id} className="block text-[0.9375rem] font-medium text-ink">
         {label}
       </label>
-      {hint && (
-        <p id={`${id}-hint`} className="mt-0.5 text-sm text-ink2">
-          {hint}
-        </p>
-      )}
       <input
         id={id}
         type="number"
@@ -92,8 +94,13 @@ function Field({
         value={value}
         onChange={(e) => onChange(e.target.value)}
         aria-describedby={hint ? `${id}-hint` : undefined}
-        className="mt-1.5 w-full rounded-xl border border-edge bg-card px-3 py-2.5 text-ink"
+        className={INPUT}
       />
+      {hint && (
+        <p id={`${id}-hint`} className="mt-2 text-sm leading-snug text-ink2">
+          {hint}
+        </p>
+      )}
     </div>
   );
 }
@@ -166,40 +173,51 @@ export function Calculator({ compact = false }: { compact?: boolean }) {
   const outcome = complete ? calculate(input as CalcInput) : null;
 
   return (
-    <div className="rounded-3xl border border-edge bg-card p-5 sm:p-7">
+    <div className="rounded-panel border border-edge bg-card p-5 shadow-lift sm:p-8">
       {!compact && (
-        <p className="text-sm text-ink2">
+        <p className="mb-6 text-sm text-ink2">
           For England&apos;s 2026/27 NHS dental contract. Wales used UDAs until 31 March 2026; Scotland and Northern
           Ireland never did.
         </p>
       )}
-      <div className={`grid gap-5 sm:grid-cols-2 ${compact ? '' : 'mt-5'}`}>
+      <div className="grid grid-cols-2 gap-4 sm:gap-5">
         <Field id={`${id}-target`} label="Annual UDA target" value={fields.target} onChange={set('target')} />
         <Field id={`${id}-done`} label="UDAs done so far" value={fields.done} onChange={set('done')} />
       </div>
 
-      <div className="mt-6">
-        <input
-          id={`${id}-dates`}
-          type="checkbox"
-          checked={fromDates}
-          onChange={(e) => toggleDates(e.target.checked)}
-          className="mr-2 h-4 w-4 align-middle accent-accent"
-        />
-        <label htmlFor={`${id}-dates`} className="align-middle font-medium">
-          Work it out from dates
-        </label>
-      </div>
+      <fieldset className="mt-7">
+        <legend className="text-[0.9375rem] font-medium text-ink">Working days</legend>
+        <div className="mt-2 inline-flex rounded-full bg-bg1 p-1">
+          <label className="relative cursor-pointer">
+            <input
+              type="radio"
+              name={`${id}-mode`}
+              checked={!fromDates}
+              onChange={() => toggleDates(false)}
+              className="peer sr-only"
+            />
+            <span className={SEGMENT}>Type them in</span>
+          </label>
+          <label className="relative cursor-pointer">
+            <input
+              id={`${id}-dates`}
+              type="radio"
+              name={`${id}-mode`}
+              checked={fromDates}
+              onChange={() => toggleDates(true)}
+              className="peer sr-only"
+            />
+            <span className={SEGMENT}>Work it out from dates</span>
+          </label>
+        </div>
+      </fieldset>
 
       {fromDates && year ? (
-        <div className="mt-4 space-y-4">
+        <div className="mt-5 space-y-6">
           <div>
-            <label htmlFor={`${id}-start`} className="block font-medium">
+            <label htmlFor={`${id}-start`} className="block text-[0.9375rem] font-medium text-ink">
               Start date
             </label>
-            <p id={`${id}-start-hint`} className="mt-0.5 text-sm text-ink2">
-              1 April, or the day you started this contract year.
-            </p>
             <input
               id={`${id}-start`}
               type="date"
@@ -208,23 +226,32 @@ export function Calculator({ compact = false }: { compact?: boolean }) {
               max={year.end}
               onChange={(e) => setStart(e.target.value)}
               aria-describedby={`${id}-start-hint`}
-              className="mt-1.5 rounded-xl border border-edge bg-card px-3 py-2.5 text-ink"
+              className={`${INPUT} sm:max-w-[16rem]`}
             />
+            <p id={`${id}-start-hint`} className="mt-2 text-sm leading-snug text-ink2">
+              1 April, or the day you started this contract year.
+            </p>
           </div>
           <fieldset>
-            <legend className="font-medium">Days you work</legend>
-            <div className="mt-2 flex flex-wrap gap-x-4 gap-y-2">
+            <legend className="text-[0.9375rem] font-medium text-ink">Days you work</legend>
+            <div className="mt-2 flex flex-wrap gap-2">
               {WEEKDAYS.map(({ day, name }) => (
-                <label key={day} className="inline-flex items-center gap-1.5">
+                <label key={day} className="relative cursor-pointer">
                   <input
                     type="checkbox"
+                    aria-label={name}
                     checked={weekdays.includes(day)}
                     onChange={(e) =>
                       setWeekdays((days) => (e.target.checked ? [...days, day] : days.filter((d) => d !== day)))
                     }
-                    className="h-4 w-4 accent-accent"
+                    className="peer sr-only"
                   />
-                  {name}
+                  <span
+                    aria-hidden="true"
+                    className="flex h-11 w-12 items-center justify-center rounded-xl border border-edge bg-[#f6f8fb] text-[0.9375rem] font-medium text-ink2 transition-colors hover:border-[#cfd5dc] peer-checked:border-ink peer-checked:bg-ink peer-checked:text-white peer-focus-visible:outline peer-focus-visible:outline-[3px] peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent"
+                  >
+                    {name.slice(0, 3)}
+                  </span>
                 </label>
               ))}
             </div>
@@ -237,7 +264,7 @@ export function Calculator({ compact = false }: { compact?: boolean }) {
           </p>
         </div>
       ) : (
-        <div className="mt-4 grid gap-5 sm:grid-cols-2">
+        <div className="mt-5 grid gap-5 sm:grid-cols-2">
           <Field
             id={`${id}-days-done`}
             label="Working days done so far"
@@ -273,7 +300,7 @@ export function Calculator({ compact = false }: { compact?: boolean }) {
         </div>
       )}
 
-      <div role="status" data-example className="mt-7 rounded-2xl bg-bg1 p-5">
+      <div role="status" data-example className="mt-8 rounded-card border border-edge bg-[#f3f6fa] p-5 sm:p-6">
         <Result outcome={outcome} rate={input.ratePounds} />
       </div>
     </div>
@@ -282,7 +309,7 @@ export function Calculator({ compact = false }: { compact?: boolean }) {
 
 function Result({ outcome, rate }: { outcome: ReturnType<typeof calculate> | null; rate?: number }) {
   if (!outcome) {
-    return <p>Enter your target, the UDAs you have done and your working days to see your pace.</p>;
+    return <p className="text-ink2">Enter your target, the UDAs you have done and your working days to see your pace.</p>;
   }
   if (!outcome.ok) return <p className="font-medium text-behind">{outcome.message}</p>;
 
@@ -290,28 +317,34 @@ function Result({ outcome, rate }: { outcome: ReturnType<typeof calculate> | nul
   const early = r.status !== 'not_started' && r.lowConfidence;
   const atRisk = !early && r.status === 'clawback_risk' && rate !== undefined && rate > 0 && r.clawbackExposurePence > 0;
   const tone = early ? '' : r.status === 'on_track' ? 'text-ahead' : r.status === 'not_started' ? '' : 'text-behind';
+  const dot = early || r.status === 'not_started' ? 'bg-ink2' : r.status === 'on_track' ? 'bg-ahead' : 'bg-behind';
 
   return (
-    <div className="space-y-3">
-      <dl className="grid gap-4 sm:grid-cols-2">
+    <div className="space-y-4">
+      <dl className="grid grid-cols-2 gap-4">
         <div>
           <dt className="text-sm text-ink2">UDAs a day needed</dt>
-          <dd className="text-2xl font-semibold">
+          <dd className="mt-1 text-[2.25rem] font-light leading-none tracking-[-0.03em] tabular-nums">
             {r.requiredPerDay === null ? 'No working days left' : decimal(r.requiredPerDay)}
           </dd>
         </div>
         {!early && r.projectedYearEnd !== null && (
           <div>
             <dt className="text-sm text-ink2">Projected year end</dt>
-            <dd className="text-2xl font-semibold">
-              {decimal(Math.round(r.projectedYearEnd), 0)}{' '}
-              <span className="text-base font-normal text-ink2">of {decimal(r.effectiveTarget)} UDAs</span>
+            <dd className="mt-1 text-[2.25rem] font-light leading-none tracking-[-0.03em] tabular-nums">
+              {decimal(Math.round(r.projectedYearEnd), 0)}
+              <span className="mt-1.5 block text-sm font-normal tracking-normal text-ink2">
+                of {decimal(r.effectiveTarget)} UDAs
+              </span>
             </dd>
           </div>
         )}
       </dl>
-      <p className={`font-medium ${tone}`}>
-        {early ? `Too early to tell: fewer than ${LOW_CONFIDENCE_DAYS} working days so far.` : statusSentence(r)}
+      <p className={`flex gap-2.5 font-medium ${tone}`}>
+        <span aria-hidden="true" className={`mt-[0.55em] h-2 w-2 shrink-0 rounded-full ${dot}`} />
+        <span>
+          {early ? `Too early to tell: fewer than ${LOW_CONFIDENCE_DAYS} working days so far.` : statusSentence(r)}
+        </span>
       </p>
       {atRisk && (
         <>
@@ -322,8 +355,8 @@ function Result({ outcome, rate }: { outcome: ReturnType<typeof calculate> | nul
           <p className="text-sm text-ink2">{FORECAST_NOTE}</p>
         </>
       )}
-      <p className="text-sm">
-        <a href={SITE.appStoreUrl} rel="noopener noreferrer">
+      <p className="border-t border-edge pt-4 text-sm">
+        <a href={SITE.appStoreUrl} rel="noopener noreferrer" className="font-medium">
           UDA Pulse does this every day from what you log.
         </a>
       </p>

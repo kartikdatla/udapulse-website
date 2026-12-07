@@ -59,13 +59,27 @@ afterEach(() => {
 });
 
 describe('PhoneClip', () => {
-  it('shows only the poster under reduced motion', () => {
+  it('shows the poster and a Play button under reduced motion, and plays nothing by itself', () => {
     reducedMotion = true;
     const { container } = render(<PhoneClip name="01-log-band" label="Logging a band on Home" />);
     expect(container.querySelector('video')).toBeNull();
     const poster = screen.getByAltText('Logging a band on Home') as HTMLImageElement;
     expect(poster.tagName).toBe('IMG');
     expect(poster.getAttribute('src')).toBe('/media/clips/01-log-band.jpg');
+    expect(screen.getByRole('button', { name: 'Play: Logging a band on Home' })).toBeTruthy();
+    expect(HTMLMediaElement.prototype.play).not.toHaveBeenCalled();
+  });
+
+  it('plays under reduced motion only when the reader presses Play, and can then be paused', () => {
+    reducedMotion = true;
+    const { container } = render(<PhoneClip name="01-log-band" label="Logging a band on Home" />);
+    fireEvent.click(screen.getByRole('button', { name: /^play/i }));
+    const sources = [...container.querySelectorAll('video source')].map((s) => s.getAttribute('src'));
+    expect(sources).toEqual(['/media/clips/01-log-band.webm', '/media/clips/01-log-band.mp4']);
+    expect(HTMLMediaElement.prototype.play).toHaveBeenCalled();
+    fireEvent.click(screen.getByRole('button', { name: /^pause/i }));
+    expect(HTMLMediaElement.prototype.pause).toHaveBeenCalled();
+    expect(screen.getByRole('button', { name: /^play/i })).toBeTruthy();
   });
 
   it('loads nothing until the clip is on screen', () => {

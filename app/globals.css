@@ -5,19 +5,41 @@
 @layer base {
   html {
     -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
   }
   body {
-    @apply font-sans text-ink antialiased;
+    @apply font-sans text-body text-ink antialiased;
     min-height: 100vh;
-    background: linear-gradient(180deg, #e8eef5 0%, #dfe7f1 100%) fixed;
-    background-color: #e8eef5;
+    overflow-x: clip;
+    background: #e8eef5 linear-gradient(180deg, #e8eef5 0%, #dfe7f1 100%) no-repeat;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p,
+  li,
+  dd {
+    text-wrap: pretty;
   }
   a {
-    @apply text-accent underline-offset-2;
+    @apply text-accent underline-offset-[3px];
+    text-decoration-thickness: 1px;
+  }
+  a:hover {
+    text-decoration-thickness: 2px;
+  }
+  ::selection {
+    background: rgba(36, 71, 196, 0.16);
   }
   :focus-visible {
     outline: 3px solid #2447c4;
-    outline-offset: 2px;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  :target {
+    scroll-margin-top: 6rem;
   }
 }
 
@@ -26,7 +48,102 @@
     @apply sr-only;
   }
   .skip-link:focus {
-    @apply not-sr-only fixed left-4 top-4 z-50 rounded-lg bg-card px-4 py-2 font-semibold text-ink shadow;
+    @apply not-sr-only fixed left-4 top-4 z-50 rounded-full bg-ink px-5 py-2.5 font-semibold text-white shadow-lift;
+  }
+
+  /* The page width and side gutters used by every section. */
+  .wrap {
+    @apply mx-auto w-full max-w-page px-5 sm:px-8;
+  }
+
+  /* White surfaces, as the app's cards. A panel is the larger, quieter container; a card sits inside a section. */
+  .surface {
+    @apply border border-edge bg-card shadow-card;
+  }
+
+  /* Primary action: ink, as the app's own buttons. */
+  .btn-ink {
+    @apply inline-flex shrink-0 items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-ink font-semibold text-white no-underline shadow-button transition-[background-color,transform] duration-150;
+  }
+  .btn-ink:hover {
+    @apply bg-[#262a31] text-white no-underline;
+  }
+  .btn-ink:active {
+    transform: translateY(1px);
+  }
+
+  /* A link that reads as a quiet action: text, then a small chevron that moves on hover. */
+  .link-more {
+    @apply inline-flex items-center gap-1.5 font-semibold text-accent no-underline;
+  }
+  .link-more:hover {
+    @apply underline;
+  }
+  .link-more svg {
+    transition: transform 150ms ease;
+  }
+  .link-more:hover svg {
+    transform: translateX(2px);
+  }
+
+  /* Long-form text from MDX inside the feature and role pages. */
+  .prose-page > :first-child {
+    margin-top: 0;
+  }
+  .prose-page h2 {
+    @apply mt-14 text-heading font-medium text-ink;
+  }
+  .prose-page h3 {
+    @apply mt-9 text-[1.1875rem] font-semibold leading-snug text-ink;
+  }
+  .prose-page p,
+  .prose-page li {
+    @apply text-body text-ink;
+  }
+  .prose-page ul {
+    @apply mt-4 list-none space-y-2.5 pl-0;
+  }
+  .prose-page ul > li {
+    @apply relative pl-6;
+  }
+  .prose-page ul > li::before {
+    content: '';
+    @apply absolute left-1 top-[0.68em] h-1.5 w-1.5 rounded-full bg-accent;
+  }
+  .prose-page ol {
+    @apply mt-4 space-y-2.5 pl-6;
+  }
+  .prose-page ol > li::marker {
+    @apply font-semibold text-accent;
+  }
+  .prose-page strong {
+    @apply font-semibold;
+  }
+}
+
+/* The hero rings draw in once, on load. Under reduced motion they are simply there. */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-ring {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: ring-draw 1.5s cubic-bezier(0.22, 0.7, 0.2, 1) 0.2s forwards;
+  }
+  .hero-ring-inner {
+    animation-delay: 0.38s;
+  }
+  .hero-ring-dot {
+    opacity: 0;
+    animation: ring-dot 0.35s ease-out 1.6s forwards;
+  }
+}
+@keyframes ring-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes ring-dot {
+  to {
+    opacity: 1;
   }
 }
 
@@ -35,5 +152,6 @@
   *::before,
   *::after {
     scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
   }
 }
