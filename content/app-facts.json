@@ -1,0 +1,2399 @@
+{
+  "app": {
+    "build": "94",
+    "version": "9.0.0"
+  },
+  "bankHolidays": [
+    {
+      "date": "2019-01-01",
+      "name": "New Year’s Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2019-01-02",
+      "name": "2nd January",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2019-03-18",
+      "name": "St Patrick’s Day",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2019-04-19",
+      "name": "Good Friday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2019-04-22",
+      "name": "Easter Monday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2019-05-06",
+      "name": "Early May bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2019-05-27",
+      "name": "Spring bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2019-07-12",
+      "name": "Battle of the Boyne (Orangemen’s Day)",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2019-08-05",
+      "name": "Summer bank holiday",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2019-08-26",
+      "name": "Summer bank holiday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2019-12-02",
+      "name": "St Andrew’s Day",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2019-12-25",
+      "name": "Christmas Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2019-12-26",
+      "name": "Boxing Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2020-01-01",
+      "name": "New Year’s Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2020-01-02",
+      "name": "2nd January",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2020-03-17",
+      "name": "St Patrick’s Day",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2020-04-10",
+      "name": "Good Friday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2020-04-13",
+      "name": "Easter Monday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2020-05-08",
+      "name": "Early May bank holiday (VE day)",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2020-05-25",
+      "name": "Spring bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2020-07-13",
+      "name": "Battle of the Boyne (Orangemen’s Day)",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2020-08-03",
+      "name": "Summer bank holiday",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2020-08-31",
+      "name": "Summer bank holiday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2020-11-30",
+      "name": "St Andrew’s Day",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2020-12-25",
+      "name": "Christmas Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2020-12-28",
+      "name": "Boxing Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2021-01-01",
+      "name": "New Year’s Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2021-01-04",
+      "name": "2nd January",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2021-03-17",
+      "name": "St Patrick’s Day",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2021-04-02",
+      "name": "Good Friday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2021-04-05",
+      "name": "Easter Monday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2021-05-03",
+      "name": "Early May bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2021-05-31",
+      "name": "Spring bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2021-07-12",
+      "name": "Battle of the Boyne (Orangemen’s Day)",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2021-08-02",
+      "name": "Summer bank holiday",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2021-08-30",
+      "name": "Summer bank holiday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2021-11-30",
+      "name": "St Andrew’s Day",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2021-12-27",
+      "name": "Christmas Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2021-12-28",
+      "name": "Boxing Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2022-01-03",
+      "name": "New Year’s Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2022-01-04",
+      "name": "2nd January",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2022-03-17",
+      "name": "St Patrick’s Day",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2022-04-15",
+      "name": "Good Friday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2022-04-18",
+      "name": "Easter Monday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2022-05-02",
+      "name": "Early May bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2022-06-02",
+      "name": "Spring bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2022-06-03",
+      "name": "Platinum Jubilee bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2022-07-12",
+      "name": "Battle of the Boyne (Orangemen’s Day)",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2022-08-01",
+      "name": "Summer bank holiday",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2022-08-29",
+      "name": "Summer bank holiday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2022-09-19",
+      "name": "Bank Holiday for the State Funeral of Queen Elizabeth II",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2022-11-30",
+      "name": "St Andrew’s Day",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2022-12-26",
+      "name": "Boxing Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2022-12-27",
+      "name": "Christmas Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2023-01-02",
+      "name": "New Year’s Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2023-01-03",
+      "name": "2nd January",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2023-03-17",
+      "name": "St Patrick’s Day",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2023-04-07",
+      "name": "Good Friday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2023-04-10",
+      "name": "Easter Monday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2023-05-01",
+      "name": "Early May bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2023-05-08",
+      "name": "Bank holiday for the coronation of King Charles III",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2023-05-29",
+      "name": "Spring bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2023-07-12",
+      "name": "Battle of the Boyne (Orangemen’s Day)",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2023-08-07",
+      "name": "Summer bank holiday",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2023-08-28",
+      "name": "Summer bank holiday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2023-11-30",
+      "name": "St Andrew’s Day",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2023-12-25",
+      "name": "Christmas Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2023-12-26",
+      "name": "Boxing Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2024-01-01",
+      "name": "New Year’s Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2024-01-02",
+      "name": "2nd January",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2024-03-18",
+      "name": "St Patrick’s Day",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2024-03-29",
+      "name": "Good Friday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2024-04-01",
+      "name": "Easter Monday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2024-05-06",
+      "name": "Early May bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2024-05-27",
+      "name": "Spring bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2024-07-12",
+      "name": "Battle of the Boyne (Orangemen’s Day)",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2024-08-05",
+      "name": "Summer bank holiday",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2024-08-26",
+      "name": "Summer bank holiday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2024-12-02",
+      "name": "St Andrew’s Day",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2024-12-25",
+      "name": "Christmas Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2024-12-26",
+      "name": "Boxing Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2025-01-01",
+      "name": "New Year’s Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2025-01-02",
+      "name": "2nd January",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2025-03-17",
+      "name": "St Patrick’s Day",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2025-04-18",
+      "name": "Good Friday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2025-04-21",
+      "name": "Easter Monday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2025-05-05",
+      "name": "Early May bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2025-05-26",
+      "name": "Spring bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2025-07-14",
+      "name": "Battle of the Boyne (Orangemen’s Day)",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2025-08-04",
+      "name": "Summer bank holiday",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2025-08-25",
+      "name": "Summer bank holiday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2025-12-01",
+      "name": "St Andrew’s Day",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2025-12-25",
+      "name": "Christmas Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2025-12-26",
+      "name": "Boxing Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2026-01-01",
+      "name": "New Year’s Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2026-01-02",
+      "name": "2nd January",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2026-03-17",
+      "name": "St Patrick’s Day",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2026-04-03",
+      "name": "Good Friday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2026-04-06",
+      "name": "Easter Monday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2026-05-04",
+      "name": "Early May bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2026-05-25",
+      "name": "Spring bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2026-06-15",
+      "name": "World Cup bank holiday",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2026-07-13",
+      "name": "Battle of the Boyne (Orangemen’s Day)",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2026-08-03",
+      "name": "Summer bank holiday",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2026-08-31",
+      "name": "Summer bank holiday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "name": "St Andrew’s Day",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Christmas Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Boxing Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "name": "New Year’s Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "name": "2nd January",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2027-03-17",
+      "name": "St Patrick’s Day",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Good Friday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2027-03-29",
+      "name": "Easter Monday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2027-05-03",
+      "name": "Early May bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2027-05-31",
+      "name": "Spring bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2027-07-12",
+      "name": "Battle of the Boyne (Orangemen’s Day)",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2027-08-02",
+      "name": "Summer bank holiday",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2027-08-30",
+      "name": "Summer bank holiday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2027-11-30",
+      "name": "St Andrew’s Day",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2027-12-27",
+      "name": "Christmas Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2027-12-28",
+      "name": "Boxing Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2028-01-03",
+      "name": "New Year’s Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2028-01-04",
+      "name": "2nd January",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2028-03-17",
+      "name": "St Patrick’s Day",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2028-04-14",
+      "name": "Good Friday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Easter Monday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2028-05-01",
+      "name": "Early May bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2028-05-29",
+      "name": "Spring bank holiday",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2028-07-12",
+      "name": "Battle of the Boyne (Orangemen’s Day)",
+      "regions": [
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2028-08-07",
+      "name": "Summer bank holiday",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2028-08-28",
+      "name": "Summer bank holiday",
+      "regions": [
+        "england_wales",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2028-11-30",
+      "name": "St Andrew’s Day",
+      "regions": [
+        "scotland"
+      ]
+    },
+    {
+      "date": "2028-12-25",
+      "name": "Christmas Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    },
+    {
+      "date": "2028-12-26",
+      "name": "Boxing Day",
+      "regions": [
+        "england_wales",
+        "scotland",
+        "northern_ireland"
+      ]
+    }
+  ],
+  "contract": {
+    "bandUdas": {
+      "1": 1,
+      "3": 12,
+      "2a": 3,
+      "2b": 5,
+      "2c": 7
+    },
+    "dentureRepairStart": "2026-06-23",
+    "pathways": [
+      {
+        "fee": 293.4,
+        "id": "pathway_caries",
+        "name": "Caries Pathway (5+ teeth)",
+        "start": "2026-06-23"
+      },
+      {
+        "fee": 732.47,
+        "id": "pathway_caries_perio",
+        "name": "Caries + Perio Pathway",
+        "start": "2026-06-23"
+      },
+      {
+        "fee": 256.21,
+        "id": "pathway_perio",
+        "name": "Periodontitis Pathway",
+        "start": "2026-06-23"
+      }
+    ],
+    "udas2026": {
+      "denture_modification": 2,
+      "fissure_sealant_large": 5,
+      "fissure_sealant_small": 3,
+      "fluoride_varnish": 0.5
+    },
+    "urgentActivity": 62.49,
+    "urgentFixed": 15,
+    "urgentPer10k": 11,
+    "urgentRuleStart": "2026-04-01",
+    "urgentTotal": 77.49,
+    "urgentUdasBefore2026": 1.2
+  },
+  "pace": {
+    "lowConfidenceDays": 10,
+    "tolerancePct": 96
+  },
+  "privacy": {
+    "effectiveDate": "30 April 2026",
+    "intro": [
+      "UDA Pulse (\"the app\") is made and run by Dr Kartik Datla (\"we\", \"us\"). This policy says what the app stores, what leaves your phone and when. We follow the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018."
+    ],
+    "lastUpdated": "3 December 2026",
+    "sections": [
+      {
+        "heading": "1. Data controller",
+        "paragraphs": [
+          "The data controller for UDA Pulse is Dr Kartik Datla. For any privacy question, email drkdatla@gmail.com."
+        ]
+      },
+      {
+        "heading": "2. What stays on your phone",
+        "paragraphs": [
+          "Everything you enter is kept in the app's own storage on your phone:\n• NHS entries, Regulation 11 replacements, private treatments, missed appointments and hours\n• Practices, targets, pay rates, working days and holidays\n• Expenses, mileage, lab bills, invoices and the details you put on invoices\n• CPD records, and any certificate or receipt photos you attach\n• Patient initials and notes, if you choose to type them\n• Your settings and reminders",
+          "We do not run a server that holds these records, and we cannot see them. They leave your phone only in the cases listed in section 3.",
+          "The app does not add its own encryption to this storage. It is protected by your phone's passcode and the protection your phone gives every app's data."
+        ]
+      },
+      {
+        "heading": "3. What leaves your phone, and when",
+        "paragraphs": [
+          "**Subscriptions.**\nThe app checks and manages Premium through RevenueCat, using a random ID that RevenueCat creates for this installation. RevenueCat and Apple or Google hold your purchase history and subscription status. We never see your card or billing details.",
+          "**Voucher codes.**\nIf you redeem a voucher, the code and a random ID made by the app for this installation are sent to our voucher service, hosted by Supabase, so a code cannot be used twice.",
+          "**Voice entry.**\nOnly when you use the microphone. Your phone's own speech recognition turns what you say into text. Depending on your phone and its settings, the audio may be sent to Apple or Google to do this. UDA Pulse does not record, keep or upload the audio. The text and the entry stay on your phone.",
+          "**Joining a practice.**\nOnly if you choose \"Join a Practice\" in Settings and enter an invitation code. You create an account with an email address and password, held by Supabase. From then on the app sends that practice's dashboard, each time you open the app and about every 15 minutes while it is open, these details of the entries you log at that practice: the date; for NHS entries the band, UDA value, chair time and whether the patient was a child or an adult; for private entries the treatment category and type, and whether the entry was recorded as private or NHS work; for replacements the category; for missed appointments the appointment type, length and whether the slot was filled. Each entry also carries the app's own reference for it, so a later change or deletion reaches the same record. Fees, your income, patient initials and notes are not sent. Entries you log at other practices are not sent. People who manage that practice can see what is sent, and when this phone last sent it. You can stop with \"Leave this practice\" in Settings: this phone then stops sending entries and signs out of your practice account. That does not remove what was already sent or take you off the practice's member list; section 8 says how to have that done. If you never join a practice, none of this happens.",
+          "**Files you share.**\nA backup file, export, invoice or report goes only where you send it from your phone's share sheet. A bug report is an email you send yourself, and it shows you the app and phone details it includes before you send it.",
+          "**Your phone's own backup.**\nIf you have turned on iCloud Backup or Google's device backup, your phone may include the app's data in it. That is between you and Apple or Google. UDA Pulse does not copy anything to iCloud or Google Drive itself."
+        ]
+      },
+      {
+        "heading": "4. What we do not collect",
+        "paragraphs": [
+          "• No analytics, usage tracking or behavioural data\n• No crash reports\n• No advertising identifiers and no adverts\n• No location\n• No contacts. The camera and photo library are used only when you attach a certificate or receipt, and the photo stays on your phone\n• The app never asks for patient names, NHS numbers, dates of birth or addresses. Please do not type them into initials or notes"
+        ]
+      },
+      {
+        "heading": "5. Notifications",
+        "paragraphs": [
+          "Reminders are set on your phone by the app itself. Nothing is sent from a server and no notification token is collected. If you manage a practice you have joined, the app also checks that practice's account when it syncs and shows a notification on your phone when, for example, someone is waiting for approval. You can turn notifications off in Settings or in your phone's settings."
+        ]
+      },
+      {
+        "heading": "6. Backups",
+        "paragraphs": [
+          "\"Automatic backup on this phone\" keeps its copies in the app's own storage on this phone. A backup file you save goes wherever you choose from your phone's share sheet, such as Files or a cloud drive of your own. We have no access to either. A backup file is not encrypted, so keep it somewhere safe."
+        ]
+      },
+      {
+        "heading": "7. Legal basis",
+        "paragraphs": [
+          "• **Contract:** managing a subscription you have bought, and sharing entries with a practice you have joined\n• **Legitimate interest:** checking voucher codes to prevent misuse\n• **Consent:** voice entry, notifications, camera and photos, each of which your phone asks you about first"
+        ]
+      },
+      {
+        "heading": "8. How long data is kept",
+        "paragraphs": [
+          "Records on your phone stay until you delete them. You can delete single entries, use \"Reset all data\" in Settings under \"Your data\", or delete the app. Deleting the app also deletes the automatic backup copies. Backup files you saved elsewhere are yours to delete.",
+          "RevenueCat, Apple and Google keep subscription records under their own policies. Voucher redemption records are kept to prevent reuse. If you joined a practice, deleting an entry on your phone removes the shared copy the next time the app syncs. \"Leave this practice\" stops this phone sending anything more, but what was already sent stays with the practice and you stay on its member list until the practice removes you. To close your practice account or have everything shared deleted, email drkdatla@gmail.com."
+        ]
+      },
+      {
+        "heading": "9. Your rights",
+        "paragraphs": [
+          "• **Access:** all your records are in the app\n• **Correction:** edit any entry in the app\n• **Erasure:** delete entries or all data in Settings. For a practice account or voucher record, email us\n• **Portability:** save a backup file at any time, free, and save a CSV file of any month from Reports, free. Premium adds more CSV, spreadsheet and PDF exports\n• **Objection and restriction:** turn off notifications, do not use voice entry, do not join a practice",
+          "To use any of these rights or to complain, email drkdatla@gmail.com. You can also complain to the Information Commissioner's Office at ico.org.uk."
+        ]
+      },
+      {
+        "heading": "10. Other companies involved",
+        "paragraphs": [
+          "**RevenueCat:** subscriptions. Random installation ID, purchase history, subscription status. revenuecat.com/privacy",
+          "**Apple App Store and Google Play:** payment for subscriptions.",
+          "**Supabase:** voucher checks (code and random installation ID) and, only if you join a practice, your account email and the shared entry details in section 3. supabase.com/privacy",
+          "**Apple and Google speech recognition:** only when you use voice entry. apple.com/legal/privacy and policies.google.com/privacy",
+          "RevenueCat and Supabase may process data outside the UK, with safeguards such as Standard Contractual Clauses."
+        ]
+      },
+      {
+        "heading": "11. Children",
+        "paragraphs": [
+          "UDA Pulse is made for dental professionals and is not intended for anyone under 18."
+        ]
+      },
+      {
+        "heading": "12. Changes to this policy",
+        "paragraphs": [
+          "If this policy changes, the \"Last updated\" date at the top changes with it. If we ever want to collect anything new, such as analytics or crash reports, we will change this policy and tell you in the app first."
+        ]
+      },
+      {
+        "heading": "13. Contact",
+        "paragraphs": [
+          "For privacy questions, data requests or complaints:",
+          "drkdatla@gmail.com",
+          "Dr Kartik Datla\nUnited Kingdom"
+        ]
+      }
+    ]
+  },
+  "research": [
+    {
+      "item": "Band 1 (excl. urgent and standalone fluoride varnish)",
+      "section": "A1. England UDA values per course of treatment (GDS-Sch2 Table A)",
+      "source": "GDS-Sch2",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2005/3361/schedule/2",
+      "value": "1.0 UDA",
+      "year": "2024/25 to 2026/27"
+    },
+    {
+      "item": "Band 2a",
+      "section": "A1. England UDA values per course of treatment (GDS-Sch2 Table A)",
+      "source": "GDS-Sch2",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2005/3361/schedule/2",
+      "value": "3.0 UDA",
+      "year": "2024/25 to 2026/27"
+    },
+    {
+      "item": "Band 2b",
+      "section": "A1. England UDA values per course of treatment (GDS-Sch2 Table A)",
+      "source": "GDS-Sch2",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2005/3361/schedule/2",
+      "value": "5.0 UDA",
+      "year": "2024/25 to 2026/27"
+    },
+    {
+      "item": "Band 2c",
+      "section": "A1. England UDA values per course of treatment (GDS-Sch2 Table A)",
+      "source": "GDS-Sch2",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2005/3361/schedule/2",
+      "value": "7.0 UDA",
+      "year": "2024/25 to 2026/27"
+    },
+    {
+      "item": "Band 3",
+      "section": "A1. England UDA values per course of treatment (GDS-Sch2 Table A)",
+      "source": "GDS-Sch2",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2005/3361/schedule/2",
+      "value": "12.0 UDA",
+      "year": "2024/25 to 2026/27"
+    },
+    {
+      "item": "Urgent (Band 1 urgent)",
+      "section": "A1. England UDA values per course of treatment (GDS-Sch2 Table A)",
+      "source": "SI265 reg 6 (replaces 1.2)",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2026/265/made",
+      "value": "1.2 UDA",
+      "year": "up to 31 Mar 2026 (2024/25, 2025/26)"
+    },
+    {
+      "item": "Standalone fluoride varnish (child, by dental nurse under prescription)",
+      "section": "A1. England UDA values per course of treatment (GDS-Sch2 Table A)",
+      "source": "SI265 reg 6; GDS-Sch2",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2026/265/made",
+      "value": "0.5 UDA",
+      "year": "from 1 Apr 2026"
+    },
+    {
+      "item": "Date the 2a/2b/2c split took effect",
+      "section": "A2. Band 2 sub-bands",
+      "source": "GDS-Sch2 annotations; https://www.legislation.gov.uk/uksi/2022/1132",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2005/3361/schedule/2",
+      "value": "25 Nov 2022, by NHS (Primary Dental Services) (Amendment) Regs 2022, SI 2022/1132 (inserted Sch 2 Part 1A, substituted Table A)",
+      "year": "2022/23 onward"
+    },
+    {
+      "item": "2a (3.0)",
+      "section": "A2. Band 2 sub-bands",
+      "source": "GDS-Sch2 para 2A; SI265",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2005/3361/schedule/2",
+      "value": "Band 2 courses not in 2b/2c: e.g. non-surgical and surgical perio, sealant restorations, pulpotomy, apicectomy, oral surgery, frenectomy, denture reline/rebase, extraction of 1 or 2 teeth, permanent fillings on fewer than 3 teeth. From 1 Apr 2026 also fissure sealants on up to 2 teeth and conservation of up to 2 deciduous teeth (new paras 2A(s)-(t)).",
+      "year": "as stated"
+    },
+    {
+      "item": "2b (5.0)",
+      "section": "A2. Band 2 sub-bands",
+      "source": "GDS-Sch2 para 2B (substituted by SI265)",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2005/3361/schedule/2",
+      "value": "Permanent fillings, extractions (and from 1 Apr 2026 also fissure sealants and deciduous conservation) on 3 or more teeth in one course; non-molar permanent endodontics alone or with these.",
+      "year": "as stated"
+    },
+    {
+      "item": "2c (7.0)",
+      "section": "A2. Band 2 sub-bands",
+      "source": "GDS-Sch2 para 2C",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2005/3361/schedule/2",
+      "value": "Endodontic treatment of permanent molars",
+      "year": "from 25 Nov 2022"
+    },
+    {
+      "item": "URGENT_CARE_FIXED_FEE",
+      "section": "A3. \"April 2026\" values in `src/constants/nhsContract.ts` and `UDA_VALUES_2026`",
+      "source": "SFE2 10E.4.1(a), 10E.4.5(a)",
+      "sourceUrl": "https://assets.publishing.service.gov.uk/media/69cd0012eafd66b876458b76/primary-dental-services-statement-of-financial-entitlements-amendment-2-directions-2026.pdf",
+      "value": "£15 (unchanged by SFE3)",
+      "year": ""
+    },
+    {
+      "item": "URGENT_TREATMENTS_PER_10K",
+      "section": "A3. \"April 2026\" values in `src/constants/nhsContract.ts` and `UDA_VALUES_2026`",
+      "source": "SI265 new reg 17A; NHSE-CG 3.3-3.5",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2026/265/made",
+      "value": "11 per £10,000 of Relevant Contract Value, rounded up (8.2% of RCV). Applies only to contracts of 100 or more UDAs; RCV excludes ortho, sedation, domiciliary and public health; ICB may cut by up to 15% between 30 Oct and 31 Mar",
+      "year": ""
+    },
+    {
+      "item": "Rounding",
+      "section": "A3. \"April 2026\" values in `src/constants/nhsContract.ts` and `UDA_VALUES_2026`",
+      "source": "NHSE-CG 3.4",
+      "sourceUrl": "https://www.england.nhs.uk/long-read/nhs-dentistry-quality-payment-reforms-contractual-guidance/",
+      "value": "rounded up to whole course",
+      "year": ""
+    },
+    {
+      "item": "CCP1 description: 5+ dentine caries, 6 months",
+      "section": "A3. \"April 2026\" values in `src/constants/nhsContract.ts` and `UDA_VALUES_2026`",
+      "source": "SI554; NHSE-CG Annex B",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2026/554/made",
+      "value": "age 16+, 5+ teeth with caries into dentine, 6 months",
+      "year": ""
+    },
+    {
+      "item": "CCP2 description: caries + unstable perio, 12 months",
+      "section": "A3. \"April 2026\" values in `src/constants/nhsContract.ts` and `UDA_VALUES_2026`",
+      "source": "SI554; NHSE-CG",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2026/554/made",
+      "value": "age 16+, 5+ dentine caries plus generalised unstable perio (>30% of teeth; PPD 5mm+, or 4mm+ with BOP and Stage II Grade B or worse), 12 months",
+      "year": ""
+    },
+    {
+      "item": "Fluoride varnish 0.5",
+      "section": "A3. \"April 2026\" values in `src/constants/nhsContract.ts` and `UDA_VALUES_2026`",
+      "source": "SI265; GDS-Sch2",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2026/265/made",
+      "value": "0.5 UDA from 1 Apr 2026",
+      "year": ""
+    },
+    {
+      "item": "Fissure sealants 1-2 teeth = 2a (3.0)",
+      "section": "A3. \"April 2026\" values in `src/constants/nhsContract.ts` and `UDA_VALUES_2026`",
+      "source": "SI265; GDS-Sch2 2A",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2026/265/made",
+      "value": "sealants moved from Band 1 to Band 2; up to 2 teeth = 2a",
+      "year": ""
+    },
+    {
+      "item": "Fissure sealants 3+ teeth = 2b (5.0)",
+      "section": "A3. \"April 2026\" values in `src/constants/nhsContract.ts` and `UDA_VALUES_2026`",
+      "source": "SI265; GDS-Sch2 2B",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2026/265/made",
+      "value": "3 or more teeth = 2b",
+      "year": ""
+    },
+    {
+      "item": "England",
+      "section": "A4. Do the devolved nations use UDAs?",
+      "source": "GDS-Sch2",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2005/3361/schedule/2",
+      "value": "UDAs used (GDS/PDS contracts)",
+      "year": ""
+    },
+    {
+      "item": "Wales",
+      "section": "A4. Do the devolved nations use UDAs?",
+      "source": "Welsh Government Explanatory Memorandum, laid 11 Feb 2026 — https://laiddocuments.senedd.wales/sub-ld17851-em-en.pdf ; NHSBSA https://www.nhsbsa.nhs.uk/dental-reform/dental-contract-reform-wales",
+      "sourceUrl": "https://laiddocuments.senedd.wales/sub-ld17851-em-en.pdf",
+      "value": "UDAs abolished from 1 Apr 2026. New GDS contract (NHS (General Dental Services Contracts and Patient Charges) (Wales) Regs 2026; 2006 Regs revoked from 1 Apr 2026). Delivery is measured against segments of contract value: urgent access for new patients 7%, recall 3%, new patient assessments 10%, care packages 70%, prevention 5%, national priorities 5%, plus urgent care for active patients. Patient charges move from Bands 1-3 to care packages. Before Apr 2026 Wales was on its UDA-based contract with reform metrics; the detail for 2024/25 and 2025/26 was not checked",
+      "year": ""
+    },
+    {
+      "item": "Scotland",
+      "section": "A4. Do the devolved nations use UDAs?",
+      "source": "Scottish Government BRIA — https://gov.scot/publications/nhs-dental-payment-reform-bria/pages/2 ; PCA(D)(2023)5 https://www.publications.scot.nhs.uk/files/pca2023-d-05.pdf",
+      "sourceUrl": "https://gov.scot/publications/nhs-dental-payment-reform-bria/pages/2",
+      "value": "No UDAs. Fee-per-item and capitation under the Statement of Dental Remuneration, Determination I; simplified to about 45 item codes from 1 Nov 2023 (payment reform, SDR Amendment 161)",
+      "year": ""
+    },
+    {
+      "item": "Northern Ireland",
+      "section": "A4. Do the devolved nations use UDAs?",
+      "source": "BSO SDR https://bso.hscni.net/wp-content/uploads/2023/10/SDR_2023-Final.pdf",
+      "sourceUrl": "https://bso.hscni.net/wp-content/uploads/2023/10/SDR_2023-Final.pdf",
+      "value": "No UDAs. Item-of-service fees plus capitation and allowances under the Statement of Dental Remuneration issued by the Department of Health; claims to BSO on HS45",
+      "year": ""
+    },
+    {
+      "item": "England statutory tolerance",
+      "section": "B. Under-delivery and over-delivery (contract holder)",
+      "source": "GDS-r19(2)",
+      "sourceUrl": "https://www.legislation.gov.uk/uksi/2005/3361/regulation/19",
+      "value": "Shortfall of 4% or less (i.e. 96% or more delivered): no breach action if the contractor makes up the shortfall within a period NHSE sets (at least 60 days)",
+      "year": "all three years (reg 19 extended to urgent treatments from 1 Apr 2026)"
+    },
+    {
+      "item": "England 96-100%",
+      "section": "B. Under-delivery and over-delivery (contract holder)",
+      "source": "PB 8.4.5; NHSE-CG",
+      "sourceUrl": "https://www.england.nhs.uk/long-read/policy-book-for-primary-dental-services/",
+      "value": "Shortfall carried forward; must be delivered in the first 60 days of the next year; no financial action, no breach notice",
+      "year": "2024/25, 2025/26 (PB v5 May 2024); 2026/27 (NHSE-CG 3.9.1)"
+    },
+    {
+      "item": "England below 96%",
+      "section": "B. Under-delivery and over-delivery (contract holder)",
+      "source": "PB 8.4.3; NHSBSA FAQ KA-01672 (\"up to the value of 100% of the contract's activity target\") https://faq.nhsbsa.nhs.uk/knowledgebase/article/KA-01672/en-us ; NHSE-CG 3.9.1",
+      "sourceUrl": "https://www.england.nhs.uk/long-read/policy-book-for-primary-dental-services/",
+      "value": "Commissioner \"will recover the full amount of money... up to the full contract value\", i.e. the whole shortfall against 100%, not just the part below 96%; breach notice may follow; recovery usually in 3 instalments, Sep-Nov",
+      "year": "2024/25, 2025/26, 2026/27"
+    },
+    {
+      "item": "England 2026/27 urgent element",
+      "section": "B. Under-delivery and over-delivery (contract holder)",
+      "source": "SFE2 10E.7.2-10E.7.5; NHSE-CG 3.9.1",
+      "sourceUrl": "https://assets.publishing.service.gov.uk/media/69cd0012eafd66b876458b76/primary-dental-services-statement-of-financial-entitlements-amendment-2-directions-2026.pdf",
+      "value": "Urgent courses reconciled first, separately. Below 96% of required number: all activity payments (£60, now £62.49) for undelivered required courses recovered; fixed £15 payments never recovered. 96-100%: undelivered activity may carry forward",
+      "year": "2026/27"
+    },
+    {
+      "item": "England over-delivery",
+      "section": "B. Under-delivery and over-delivery (contract holder)",
+      "source": "PB 8.4.8; NHSE-CG 3.4 (\"will not be paid for unless an agreement is made in advance... (up to 110%)\")",
+      "sourceUrl": "https://www.england.nhs.uk/long-read/policy-book-for-primary-dental-services/",
+      "value": "No obligation to pay. Commissioner may allow up to 2% (max 102%), paid or credited to the next year. Up to 104% for pre-approved oral health programmes (SFE 2018 s10A). Up to 110% only by an in-year contract variation agreed in advance (EOI process; non-recurrent)",
+      "year": "2024/25 to 2026/27"
+    },
+    {
+      "item": "England 2025/26 year-specific guidance",
+      "section": "B. Under-delivery and over-delivery (contract holder)",
+      "source": "NHSBSA reconciliation page",
+      "sourceUrl": null,
+      "value": "none found; PB v5 is the standing policy and NHSBSA links it for 2025/26",
+      "year": "2025/26"
+    },
+    {
+      "item": "Wales 2026/27",
+      "section": "B. Under-delivery and over-delivery (contract holder)",
+      "source": "Welsh EM (above)",
+      "sourceUrl": null,
+      "value": "Annual delivery report by service category. Below 95%: LHB may cut next year's payments and/or recover up to 100% of the value of underperformance. 100-105%: LHB must either reduce next year's required services or pay for the extra. Over 105%: no payment unless prior written agreement at least 60 days before year end. Mid-year: below 40% may trigger an adjustment. 95-100% band not described in the memorandum",
+      "year": "2026/27"
+    },
+    {
+      "item": "First 10,000 business miles",
+      "section": "C. Mileage rates (cars and vans)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-travel-mileage-and-fuel-allowances/travel-mileage-and-fuel-rates-and-allowances",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-travel-mileage-and-fuel-allowances/travel-mileage-and-fuel-rates-and-allowances",
+      "value": "45p",
+      "year": "2024/25"
+    },
+    {
+      "item": "Over 10,000",
+      "section": "C. Mileage rates (cars and vans)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-travel-mileage-and-fuel-allowances/travel-mileage-and-fuel-rates-and-allowances",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-travel-mileage-and-fuel-allowances/travel-mileage-and-fuel-rates-and-allowances",
+      "value": "25p",
+      "year": "2024/25"
+    },
+    {
+      "item": "First 10,000",
+      "section": "C. Mileage rates (cars and vans)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-travel-mileage-and-fuel-allowances/travel-mileage-and-fuel-rates-and-allowances",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-travel-mileage-and-fuel-allowances/travel-mileage-and-fuel-rates-and-allowances",
+      "value": "45p",
+      "year": "2025/26"
+    },
+    {
+      "item": "Over 10,000",
+      "section": "C. Mileage rates (cars and vans)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-travel-mileage-and-fuel-allowances/travel-mileage-and-fuel-rates-and-allowances",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-travel-mileage-and-fuel-allowances/travel-mileage-and-fuel-rates-and-allowances",
+      "value": "25p",
+      "year": "2025/26"
+    },
+    {
+      "item": "Over 10,000",
+      "section": "C. Mileage rates (cars and vans)",
+      "source": "same page (updated 21 May 2026); policy paper \"Increasing mileage rates\" (announced 21 May 2026, published 17 Jun 2026, retrospective from 6 Apr 2026, covers AMAPs and self-employed simplified mileage) https://www.gov.uk/government/publications/increase-to-approved-mileage-allowance-payments-amaps-and-self-employed-simplified-mileage-rates/increasing-mileage-rates",
+      "sourceUrl": "https://www.gov.uk/government/publications/increase-to-approved-mileage-allowance-payments-amaps-and-self-employed-simplified-mileage-rates/increasing-mileage-rates",
+      "value": "25p",
+      "year": "2026/27"
+    },
+    {
+      "item": "Personal allowance",
+      "section": "D. Income tax / D1. England, Northern Ireland and Wales (same gov.uk table)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£12,570",
+      "year": "2024/25"
+    },
+    {
+      "item": "Personal allowance",
+      "section": "D. Income tax / D1. England, Northern Ireland and Wales (same gov.uk table)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£12,570",
+      "year": "2025/26"
+    },
+    {
+      "item": "Personal allowance",
+      "section": "D. Income tax / D1. England, Northern Ireland and Wales (same gov.uk table)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£12,570",
+      "year": "2026/27"
+    },
+    {
+      "item": "PA taper starts",
+      "section": "D. Income tax / D1. England, Northern Ireland and Wales (same gov.uk table)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£100,000",
+      "year": "2024/25"
+    },
+    {
+      "item": "PA taper starts",
+      "section": "D. Income tax / D1. England, Northern Ireland and Wales (same gov.uk table)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£100,000",
+      "year": "2025/26"
+    },
+    {
+      "item": "PA taper starts",
+      "section": "D. Income tax / D1. England, Northern Ireland and Wales (same gov.uk table)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£100,000",
+      "year": "2026/27"
+    },
+    {
+      "item": "Basic rate 20%",
+      "section": "D. Income tax / D1. England, Northern Ireland and Wales (same gov.uk table)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "taxable £0-37,700 (gross to £50,270)",
+      "year": "2024/25"
+    },
+    {
+      "item": "Basic rate 20%",
+      "section": "D. Income tax / D1. England, Northern Ireland and Wales (same gov.uk table)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "taxable £0-37,700 (gross to £50,270)",
+      "year": "2025/26"
+    },
+    {
+      "item": "Basic rate 20%",
+      "section": "D. Income tax / D1. England, Northern Ireland and Wales (same gov.uk table)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "taxable £0-37,700 (gross to £50,270)",
+      "year": "2026/27"
+    },
+    {
+      "item": "Higher rate 40%",
+      "section": "D. Income tax / D1. England, Northern Ireland and Wales (same gov.uk table)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "taxable £37,701-125,140",
+      "year": "2024/25"
+    },
+    {
+      "item": "Higher rate 40%",
+      "section": "D. Income tax / D1. England, Northern Ireland and Wales (same gov.uk table)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "taxable £37,701-125,140",
+      "year": "2025/26"
+    },
+    {
+      "item": "Higher rate 40%",
+      "section": "D. Income tax / D1. England, Northern Ireland and Wales (same gov.uk table)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "taxable £37,701-125,140",
+      "year": "2026/27"
+    },
+    {
+      "item": "Additional rate 45%",
+      "section": "D. Income tax / D1. England, Northern Ireland and Wales (same gov.uk table)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "over £125,140",
+      "year": "2024/25"
+    },
+    {
+      "item": "Additional rate 45%",
+      "section": "D. Income tax / D1. England, Northern Ireland and Wales (same gov.uk table)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "over £125,140",
+      "year": "2025/26"
+    },
+    {
+      "item": "Additional rate 45%",
+      "section": "D. Income tax / D1. England, Northern Ireland and Wales (same gov.uk table)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "over £125,140",
+      "year": "2026/27"
+    },
+    {
+      "item": "Wales",
+      "section": "D. Income tax / D1. England, Northern Ireland and Wales (same gov.uk table)",
+      "source": "https://www.gov.uk/welsh-income-tax",
+      "sourceUrl": "https://www.gov.uk/welsh-income-tax",
+      "value": "the table is headed \"England, Northern Ireland and Wales\". gov.uk Welsh income tax page gives 20% £12,571-50,270, 40% £50,271-125,140, 45% over £125,140 for 2026/27",
+      "year": ""
+    },
+    {
+      "item": "Personal allowance (0%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "to £12,570",
+      "year": "2024/25"
+    },
+    {
+      "item": "Personal allowance (0%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "to £12,570",
+      "year": "2025/26"
+    },
+    {
+      "item": "Personal allowance (0%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "to £12,570",
+      "year": "2026/27"
+    },
+    {
+      "item": "Starter (19%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "£12,571-14,876 (taxable to £2,306)",
+      "year": "2024/25"
+    },
+    {
+      "item": "Starter (19%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "£12,571-15,397 (to £2,827)",
+      "year": "2025/26"
+    },
+    {
+      "item": "Starter (19%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "£12,571-16,537 (to £3,967)",
+      "year": "2026/27"
+    },
+    {
+      "item": "Basic (20%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "£14,877-26,561 (to £13,991)",
+      "year": "2024/25"
+    },
+    {
+      "item": "Basic (20%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "£15,398-27,491 (to £14,921)",
+      "year": "2025/26"
+    },
+    {
+      "item": "Basic (20%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "£16,538-29,526 (to £16,956)",
+      "year": "2026/27"
+    },
+    {
+      "item": "Intermediate (21%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "£26,562-43,662 (to £31,092)",
+      "year": "2024/25"
+    },
+    {
+      "item": "Intermediate (21%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "£27,492-43,662",
+      "year": "2025/26"
+    },
+    {
+      "item": "Intermediate (21%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "£29,527-43,662",
+      "year": "2026/27"
+    },
+    {
+      "item": "Higher (42%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "£43,663-75,000 (to £62,430)",
+      "year": "2024/25"
+    },
+    {
+      "item": "Higher (42%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "£43,663-75,000 (to £62,430)",
+      "year": "2025/26"
+    },
+    {
+      "item": "Higher (42%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "£43,663-75,000 (to £62,430)",
+      "year": "2026/27"
+    },
+    {
+      "item": "Advanced (45%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "£75,001-125,140",
+      "year": "2024/25"
+    },
+    {
+      "item": "Advanced (45%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "£75,001-125,140",
+      "year": "2025/26"
+    },
+    {
+      "item": "Advanced (45%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "£75,001-125,140",
+      "year": "2026/27"
+    },
+    {
+      "item": "Top (48%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "over £125,140",
+      "year": "2024/25"
+    },
+    {
+      "item": "Top (48%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "over £125,140",
+      "year": "2025/26"
+    },
+    {
+      "item": "Top (48%)",
+      "section": "D. Income tax / D2. Scotland (non-savings, non-dividend). gov.uk shows taxable income; gross figures assume the £12,570 PA",
+      "source": "gov.uk table above (Scotland section); gov.scot 2026/27 bands https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "over £125,140",
+      "year": "2026/27"
+    },
+    {
+      "item": "VAT registration threshold",
+      "section": "E. Other rates (UK-wide)",
+      "source": "VAT Notice 700/1 supplement https://www.gov.uk/government/publications/vat-notice-7001-should-i-be-registered-for-vat/vat-notice-7001-supplement--2",
+      "sourceUrl": "https://www.gov.uk/government/publications/vat-notice-7001-should-i-be-registered-for-vat/vat-notice-7001-supplement--2",
+      "value": "£90,000 (from 1 Apr 2024; £85,000 before)",
+      "year": "2024/25"
+    },
+    {
+      "item": "VAT registration threshold",
+      "section": "E. Other rates (UK-wide)",
+      "source": "VAT Notice 700/1 supplement https://www.gov.uk/government/publications/vat-notice-7001-should-i-be-registered-for-vat/vat-notice-7001-supplement--2",
+      "sourceUrl": "https://www.gov.uk/government/publications/vat-notice-7001-should-i-be-registered-for-vat/vat-notice-7001-supplement--2",
+      "value": "£90,000",
+      "year": "2025/26"
+    },
+    {
+      "item": "VAT registration threshold",
+      "section": "E. Other rates (UK-wide)",
+      "source": "VAT Notice 700/1 supplement https://www.gov.uk/government/publications/vat-notice-7001-should-i-be-registered-for-vat/vat-notice-7001-supplement--2",
+      "sourceUrl": "https://www.gov.uk/government/publications/vat-notice-7001-should-i-be-registered-for-vat/vat-notice-7001-supplement--2",
+      "value": "£90,000 (current, notice updated 5 Aug 2026)",
+      "year": "2026/27"
+    },
+    {
+      "item": "VAT standard rate",
+      "section": "E. Other rates (UK-wide)",
+      "source": "https://www.gov.uk/vat-rates",
+      "sourceUrl": "https://www.gov.uk/vat-rates",
+      "value": "20%",
+      "year": "2024/25"
+    },
+    {
+      "item": "VAT standard rate",
+      "section": "E. Other rates (UK-wide)",
+      "source": "https://www.gov.uk/vat-rates",
+      "sourceUrl": "https://www.gov.uk/vat-rates",
+      "value": "20%",
+      "year": "2025/26"
+    },
+    {
+      "item": "VAT standard rate",
+      "section": "E. Other rates (UK-wide)",
+      "source": "https://www.gov.uk/vat-rates",
+      "sourceUrl": "https://www.gov.uk/vat-rates",
+      "value": "20%",
+      "year": "2026/27"
+    },
+    {
+      "item": "Class 2 weekly rate",
+      "section": "E. Other rates (UK-wide)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-national-insurance-contributions/rates-and-allowances-national-insurance-contributions",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-national-insurance-contributions/rates-and-allowances-national-insurance-contributions",
+      "value": "£3.45",
+      "year": "2024/25"
+    },
+    {
+      "item": "Class 2 weekly rate",
+      "section": "E. Other rates (UK-wide)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-national-insurance-contributions/rates-and-allowances-national-insurance-contributions",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-national-insurance-contributions/rates-and-allowances-national-insurance-contributions",
+      "value": "£3.50",
+      "year": "2025/26"
+    },
+    {
+      "item": "Class 2 weekly rate",
+      "section": "E. Other rates (UK-wide)",
+      "source": "https://www.gov.uk/government/publications/rates-and-allowances-national-insurance-contributions/rates-and-allowances-national-insurance-contributions",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-national-insurance-contributions/rates-and-allowances-national-insurance-contributions",
+      "value": "£3.65",
+      "year": "2026/27"
+    },
+    {
+      "item": "Class 2 mandatory?",
+      "section": "E. Other rates (UK-wide)",
+      "source": "https://www.gov.uk/self-employed-national-insurance-rates ; policy paper https://www.gov.uk/government/publications/changes-to-national-insurance-contributions-from-6-january-2024/a-reduction-in-the-main-rates-of-primary-class-1-and-class-4-national-insurance-contributions-and-the-removal-of-the-requirement-to-pay-class-2-nation",
+      "sourceUrl": "https://www.gov.uk/self-employed-national-insurance-rates",
+      "value": "No. Liability removed from 6 Apr 2024; above the SPT contributions are treated as paid; below it they are voluntary",
+      "year": ""
+    },
+    {
+      "item": "Class 4 lower profits limit",
+      "section": "E. Other rates (UK-wide)",
+      "source": "NI rates page",
+      "sourceUrl": null,
+      "value": "£12,570",
+      "year": "2024/25"
+    },
+    {
+      "item": "Class 4 lower profits limit",
+      "section": "E. Other rates (UK-wide)",
+      "source": "NI rates page",
+      "sourceUrl": null,
+      "value": "£12,570",
+      "year": "2025/26"
+    },
+    {
+      "item": "Class 4 lower profits limit",
+      "section": "E. Other rates (UK-wide)",
+      "source": "NI rates page",
+      "sourceUrl": null,
+      "value": "£12,570",
+      "year": "2026/27"
+    },
+    {
+      "item": "Class 4 upper profits limit",
+      "section": "E. Other rates (UK-wide)",
+      "source": "NI rates page",
+      "sourceUrl": null,
+      "value": "£50,270",
+      "year": "2024/25"
+    },
+    {
+      "item": "Class 4 upper profits limit",
+      "section": "E. Other rates (UK-wide)",
+      "source": "NI rates page",
+      "sourceUrl": null,
+      "value": "£50,270",
+      "year": "2025/26"
+    },
+    {
+      "item": "Class 4 upper profits limit",
+      "section": "E. Other rates (UK-wide)",
+      "source": "NI rates page",
+      "sourceUrl": null,
+      "value": "£50,270",
+      "year": "2026/27"
+    },
+    {
+      "item": "Class 4 main rate",
+      "section": "E. Other rates (UK-wide)",
+      "source": "NI rates page",
+      "sourceUrl": null,
+      "value": "6%",
+      "year": "2024/25"
+    },
+    {
+      "item": "Class 4 main rate",
+      "section": "E. Other rates (UK-wide)",
+      "source": "NI rates page",
+      "sourceUrl": null,
+      "value": "6%",
+      "year": "2025/26"
+    },
+    {
+      "item": "Class 4 main rate",
+      "section": "E. Other rates (UK-wide)",
+      "source": "NI rates page",
+      "sourceUrl": null,
+      "value": "6%",
+      "year": "2026/27"
+    },
+    {
+      "item": "Class 4 above UPL",
+      "section": "E. Other rates (UK-wide)",
+      "source": "NI rates page",
+      "sourceUrl": null,
+      "value": "2%",
+      "year": "2024/25"
+    },
+    {
+      "item": "Class 4 above UPL",
+      "section": "E. Other rates (UK-wide)",
+      "source": "NI rates page",
+      "sourceUrl": null,
+      "value": "2%",
+      "year": "2025/26"
+    },
+    {
+      "item": "Class 4 above UPL",
+      "section": "E. Other rates (UK-wide)",
+      "source": "NI rates page",
+      "sourceUrl": null,
+      "value": "2%",
+      "year": "2026/27"
+    },
+    {
+      "item": "Student loan Plan 1",
+      "section": "E. Other rates (UK-wide)",
+      "source": "gov.uk employer rates pages 2024-25 / 2025-26 / 2026-27",
+      "sourceUrl": null,
+      "value": "£24,990",
+      "year": "2024/25"
+    },
+    {
+      "item": "Student loan Plan 1",
+      "section": "E. Other rates (UK-wide)",
+      "source": "gov.uk employer rates pages 2024-25 / 2025-26 / 2026-27",
+      "sourceUrl": null,
+      "value": "£26,065",
+      "year": "2025/26"
+    },
+    {
+      "item": "Student loan Plan 1",
+      "section": "E. Other rates (UK-wide)",
+      "source": "gov.uk employer rates pages 2024-25 / 2025-26 / 2026-27",
+      "sourceUrl": null,
+      "value": "£26,900",
+      "year": "2026/27"
+    },
+    {
+      "item": "Plan 2",
+      "section": "E. Other rates (UK-wide)",
+      "source": "gov.uk employer rates pages 2024-25 / 2025-26 / 2026-27",
+      "sourceUrl": null,
+      "value": "£27,295",
+      "year": "2024/25"
+    },
+    {
+      "item": "Plan 2",
+      "section": "E. Other rates (UK-wide)",
+      "source": "gov.uk employer rates pages 2024-25 / 2025-26 / 2026-27",
+      "sourceUrl": null,
+      "value": "£28,470",
+      "year": "2025/26"
+    },
+    {
+      "item": "Plan 2",
+      "section": "E. Other rates (UK-wide)",
+      "source": "gov.uk employer rates pages 2024-25 / 2025-26 / 2026-27",
+      "sourceUrl": null,
+      "value": "£29,385",
+      "year": "2026/27"
+    },
+    {
+      "item": "Plan 4",
+      "section": "E. Other rates (UK-wide)",
+      "source": "gov.uk employer rates pages 2024-25 / 2025-26 / 2026-27",
+      "sourceUrl": null,
+      "value": "£31,395",
+      "year": "2024/25"
+    },
+    {
+      "item": "Plan 4",
+      "section": "E. Other rates (UK-wide)",
+      "source": "gov.uk employer rates pages 2024-25 / 2025-26 / 2026-27",
+      "sourceUrl": null,
+      "value": "£32,745",
+      "year": "2025/26"
+    },
+    {
+      "item": "Plan 4",
+      "section": "E. Other rates (UK-wide)",
+      "source": "gov.uk employer rates pages 2024-25 / 2025-26 / 2026-27",
+      "sourceUrl": null,
+      "value": "£33,795",
+      "year": "2026/27"
+    },
+    {
+      "item": "Plan 5",
+      "section": "E. Other rates (UK-wide)",
+      "source": "2026-27 employer page; https://www.gov.uk/repaying-your-student-loan/when-you-start-repaying",
+      "sourceUrl": "https://www.gov.uk/repaying-your-student-loan/when-you-start-repaying",
+      "value": "none",
+      "year": "2024/25"
+    },
+    {
+      "item": "Plan 5",
+      "section": "E. Other rates (UK-wide)",
+      "source": "2026-27 employer page; https://www.gov.uk/repaying-your-student-loan/when-you-start-repaying",
+      "sourceUrl": "https://www.gov.uk/repaying-your-student-loan/when-you-start-repaying",
+      "value": "none",
+      "year": "2025/26"
+    },
+    {
+      "item": "Plan 5",
+      "section": "E. Other rates (UK-wide)",
+      "source": "2026-27 employer page; https://www.gov.uk/repaying-your-student-loan/when-you-start-repaying",
+      "sourceUrl": "https://www.gov.uk/repaying-your-student-loan/when-you-start-repaying",
+      "value": "£25,000",
+      "year": "2026/27"
+    },
+    {
+      "item": "Postgraduate",
+      "section": "E. Other rates (UK-wide)",
+      "source": "employer pages",
+      "sourceUrl": null,
+      "value": "£21,000 (6%)",
+      "year": "2024/25"
+    },
+    {
+      "item": "Postgraduate",
+      "section": "E. Other rates (UK-wide)",
+      "source": "employer pages",
+      "sourceUrl": null,
+      "value": "£21,000 (6%)",
+      "year": "2025/26"
+    },
+    {
+      "item": "Postgraduate",
+      "section": "E. Other rates (UK-wide)",
+      "source": "employer pages",
+      "sourceUrl": null,
+      "value": "£21,000 (6%)",
+      "year": "2026/27"
+    },
+    {
+      "item": "Plan 1/2/4/5 rate",
+      "section": "E. Other rates (UK-wide)",
+      "source": "employer pages",
+      "sourceUrl": null,
+      "value": "9%",
+      "year": "2024/25"
+    },
+    {
+      "item": "Plan 1/2/4/5 rate",
+      "section": "E. Other rates (UK-wide)",
+      "source": "employer pages",
+      "sourceUrl": null,
+      "value": "9%",
+      "year": "2025/26"
+    },
+    {
+      "item": "Plan 1/2/4/5 rate",
+      "section": "E. Other rates (UK-wide)",
+      "source": "employer pages",
+      "sourceUrl": null,
+      "value": "9%",
+      "year": "2026/27"
+    },
+    {
+      "item": "Personal Allowance is UK-wide and the same in Scotland",
+      "section": "D2b. Scotland: allowance, taper and band basis / Allowance, taper and scope",
+      "source": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/ ; https://www.gov.scot/publications/scottish-income-tax-technical-factsheet/ ; https://www.legislation.gov.uk/ukpga/2007/3/section/35 ; same £12,570 for all years: https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-rates-and-bands/pages/2026-to-2027/",
+      "value": "£12,570. gov.scot: bands \"based on the UK Personal Allowance, which is £12,570, as confirmed by the UK Government\". Technical factsheet: \"the UK-wide Personal Allowance will remain frozen at £12,570\". ITA 2007 s35(1): \"An individual who makes a claim is entitled to a personal allowance of £12,570\" (no Scottish exclusion)",
+      "year": "2024/25, 2025/26, 2026/27"
+    },
+    {
+      "item": "Taper applies to Scottish taxpayers the same way",
+      "section": "D2b. Scotland: allowance, taper and band basis / Allowance, taper and scope",
+      "source": "gov.scot rates-and-bands 2026-27 (above); https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/3/ ; ITA s35 (above); https://www.gov.uk/scottish-income-tax",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/3/",
+      "value": "gov.scot: \"Those earning more than £100,000 will see their Personal Allowance reduced by £1 for every £2 earned over £100,000\". ITA s35(2): allowance cut by half the excess of adjusted net income over £100,000 (s35(3) rounds up; nil at £125,140). gov.uk Scotland page: \"You do not get a Personal Allowance if you earn over £125,140\"",
+      "year": "all three years (s35 is UK-wide; the gov.scot sentence is on the 2026/27 pages)"
+    },
+    {
+      "item": "Band limits are set on income above the allowance",
+      "section": "D2b. Scotland: allowance, taper and band basis / Allowance, taper and scope",
+      "source": "SRR 2026-27 notes pages/2 and pages/3",
+      "sourceUrl": null,
+      "value": "Rate Resolution explanatory note: \"The band thresholds are made up of an individual's tax-free Personal Allowance plus the relevant rate limit\"; the Scottish Rate Resolution (SRR) sets limits net of the allowance",
+      "year": "2026/27 (gov.uk lists the same taxable-income form for all years)"
+    },
+    {
+      "item": "Scottish rates apply only to non-savings, non-dividend income",
+      "section": "D2b. Scotland: allowance, taper and band basis / Allowance, taper and scope",
+      "source": "https://www.legislation.gov.uk/ukpga/2007/3/section/11A ; SRR note pages/3",
+      "sourceUrl": "https://www.legislation.gov.uk/ukpga/2007/3/section/11A",
+      "value": "ITA 2007 s11A(1A): \"Income tax is charged at Scottish rates on the non-savings income of a Scottish taxpayer\". SRR note: rates \"payable by Scottish taxpayers on their non-savings and non-dividend income\"",
+      "year": "2017/18 onward (covers all three years)"
+    },
+    {
+      "item": "Savings and dividends use UK rates and UK bands",
+      "section": "D2b. Scotland: allowance, taper and band basis / Allowance, taper and scope",
+      "source": "https://www.gov.uk/hmrc-internal-manuals/paye-manual/paye100035 ; https://www.gov.uk/scottish-income-tax",
+      "sourceUrl": "https://www.gov.uk/hmrc-internal-manuals/paye-manual/paye100035",
+      "value": "HMRC PAYE manual: \"The England and Northern Ireland rates and rate band still apply to savings and dividend income.\" gov.uk: \"You'll pay the same tax as the rest of the UK on dividends and savings interest.\"",
+      "year": "all three years"
+    },
+    {
+      "item": "Starter (19%)",
+      "section": "D2b. Scotland: allowance, taper and band basis / Scottish bands as taxable income (income after Personal Allowance)",
+      "source": "All three years: gov.uk, Scotland table, \"Income after allowances\" columns — https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past; 2026/27 wording of the draft Scottish Rate Resolution, e.g. \"(f) a top rate of 48%, charged on income above £125,140\" — https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/2/",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£0 – £2,306",
+      "year": "2024/25"
+    },
+    {
+      "item": "Starter (19%)",
+      "section": "D2b. Scotland: allowance, taper and band basis / Scottish bands as taxable income (income after Personal Allowance)",
+      "source": "All three years: gov.uk, Scotland table, \"Income after allowances\" columns — https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past; 2026/27 wording of the draft Scottish Rate Resolution, e.g. \"(f) a top rate of 48%, charged on income above £125,140\" — https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/2/",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£0 – £2,827",
+      "year": "2025/26"
+    },
+    {
+      "item": "Starter (19%)",
+      "section": "D2b. Scotland: allowance, taper and band basis / Scottish bands as taxable income (income after Personal Allowance)",
+      "source": "All three years: gov.uk, Scotland table, \"Income after allowances\" columns — https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past; 2026/27 wording of the draft Scottish Rate Resolution, e.g. \"(f) a top rate of 48%, charged on income above £125,140\" — https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/2/",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£0 – £3,967",
+      "year": "2026/27"
+    },
+    {
+      "item": "Basic (20%)",
+      "section": "D2b. Scotland: allowance, taper and band basis / Scottish bands as taxable income (income after Personal Allowance)",
+      "source": "All three years: gov.uk, Scotland table, \"Income after allowances\" columns — https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past; 2026/27 wording of the draft Scottish Rate Resolution, e.g. \"(f) a top rate of 48%, charged on income above £125,140\" — https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/2/",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£2,307 – £13,991",
+      "year": "2024/25"
+    },
+    {
+      "item": "Basic (20%)",
+      "section": "D2b. Scotland: allowance, taper and band basis / Scottish bands as taxable income (income after Personal Allowance)",
+      "source": "All three years: gov.uk, Scotland table, \"Income after allowances\" columns — https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past; 2026/27 wording of the draft Scottish Rate Resolution, e.g. \"(f) a top rate of 48%, charged on income above £125,140\" — https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/2/",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£2,828 – £14,921",
+      "year": "2025/26"
+    },
+    {
+      "item": "Basic (20%)",
+      "section": "D2b. Scotland: allowance, taper and band basis / Scottish bands as taxable income (income after Personal Allowance)",
+      "source": "All three years: gov.uk, Scotland table, \"Income after allowances\" columns — https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past; 2026/27 wording of the draft Scottish Rate Resolution, e.g. \"(f) a top rate of 48%, charged on income above £125,140\" — https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/2/",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£3,968 – £16,956",
+      "year": "2026/27"
+    },
+    {
+      "item": "Intermediate (21%)",
+      "section": "D2b. Scotland: allowance, taper and band basis / Scottish bands as taxable income (income after Personal Allowance)",
+      "source": "All three years: gov.uk, Scotland table, \"Income after allowances\" columns — https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past; 2026/27 wording of the draft Scottish Rate Resolution, e.g. \"(f) a top rate of 48%, charged on income above £125,140\" — https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/2/",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£13,992 – £31,092",
+      "year": "2024/25"
+    },
+    {
+      "item": "Intermediate (21%)",
+      "section": "D2b. Scotland: allowance, taper and band basis / Scottish bands as taxable income (income after Personal Allowance)",
+      "source": "All three years: gov.uk, Scotland table, \"Income after allowances\" columns — https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past; 2026/27 wording of the draft Scottish Rate Resolution, e.g. \"(f) a top rate of 48%, charged on income above £125,140\" — https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/2/",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£14,922 – £31,092",
+      "year": "2025/26"
+    },
+    {
+      "item": "Intermediate (21%)",
+      "section": "D2b. Scotland: allowance, taper and band basis / Scottish bands as taxable income (income after Personal Allowance)",
+      "source": "All three years: gov.uk, Scotland table, \"Income after allowances\" columns — https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past; 2026/27 wording of the draft Scottish Rate Resolution, e.g. \"(f) a top rate of 48%, charged on income above £125,140\" — https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/2/",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£16,957 – £31,092",
+      "year": "2026/27"
+    },
+    {
+      "item": "Higher (42%)",
+      "section": "D2b. Scotland: allowance, taper and band basis / Scottish bands as taxable income (income after Personal Allowance)",
+      "source": "All three years: gov.uk, Scotland table, \"Income after allowances\" columns — https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past; 2026/27 wording of the draft Scottish Rate Resolution, e.g. \"(f) a top rate of 48%, charged on income above £125,140\" — https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/2/",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£31,093 – £62,430",
+      "year": "2024/25"
+    },
+    {
+      "item": "Higher (42%)",
+      "section": "D2b. Scotland: allowance, taper and band basis / Scottish bands as taxable income (income after Personal Allowance)",
+      "source": "All three years: gov.uk, Scotland table, \"Income after allowances\" columns — https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past; 2026/27 wording of the draft Scottish Rate Resolution, e.g. \"(f) a top rate of 48%, charged on income above £125,140\" — https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/2/",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£31,093 – £62,430",
+      "year": "2025/26"
+    },
+    {
+      "item": "Higher (42%)",
+      "section": "D2b. Scotland: allowance, taper and band basis / Scottish bands as taxable income (income after Personal Allowance)",
+      "source": "All three years: gov.uk, Scotland table, \"Income after allowances\" columns — https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past; 2026/27 wording of the draft Scottish Rate Resolution, e.g. \"(f) a top rate of 48%, charged on income above £125,140\" — https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/2/",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£31,093 – £62,430",
+      "year": "2026/27"
+    },
+    {
+      "item": "Advanced (45%)",
+      "section": "D2b. Scotland: allowance, taper and band basis / Scottish bands as taxable income (income after Personal Allowance)",
+      "source": "All three years: gov.uk, Scotland table, \"Income after allowances\" columns — https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past; 2026/27 wording of the draft Scottish Rate Resolution, e.g. \"(f) a top rate of 48%, charged on income above £125,140\" — https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/2/",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£62,431 – £125,140",
+      "year": "2024/25"
+    },
+    {
+      "item": "Advanced (45%)",
+      "section": "D2b. Scotland: allowance, taper and band basis / Scottish bands as taxable income (income after Personal Allowance)",
+      "source": "All three years: gov.uk, Scotland table, \"Income after allowances\" columns — https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past; 2026/27 wording of the draft Scottish Rate Resolution, e.g. \"(f) a top rate of 48%, charged on income above £125,140\" — https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/2/",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£62,431 – £125,140",
+      "year": "2025/26"
+    },
+    {
+      "item": "Advanced (45%)",
+      "section": "D2b. Scotland: allowance, taper and band basis / Scottish bands as taxable income (income after Personal Allowance)",
+      "source": "All three years: gov.uk, Scotland table, \"Income after allowances\" columns — https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past; 2026/27 wording of the draft Scottish Rate Resolution, e.g. \"(f) a top rate of 48%, charged on income above £125,140\" — https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/2/",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "£62,431 – £125,140",
+      "year": "2026/27"
+    },
+    {
+      "item": "Top (48%)",
+      "section": "D2b. Scotland: allowance, taper and band basis / Scottish bands as taxable income (income after Personal Allowance)",
+      "source": "All three years: gov.uk, Scotland table, \"Income after allowances\" columns — https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past; 2026/27 wording of the draft Scottish Rate Resolution, e.g. \"(f) a top rate of 48%, charged on income above £125,140\" — https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/2/",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "over £125,140",
+      "year": "2024/25"
+    },
+    {
+      "item": "Top (48%)",
+      "section": "D2b. Scotland: allowance, taper and band basis / Scottish bands as taxable income (income after Personal Allowance)",
+      "source": "All three years: gov.uk, Scotland table, \"Income after allowances\" columns — https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past; 2026/27 wording of the draft Scottish Rate Resolution, e.g. \"(f) a top rate of 48%, charged on income above £125,140\" — https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/2/",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "over £125,140",
+      "year": "2025/26"
+    },
+    {
+      "item": "Top (48%)",
+      "section": "D2b. Scotland: allowance, taper and band basis / Scottish bands as taxable income (income after Personal Allowance)",
+      "source": "All three years: gov.uk, Scotland table, \"Income after allowances\" columns — https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past; 2026/27 wording of the draft Scottish Rate Resolution, e.g. \"(f) a top rate of 48%, charged on income above £125,140\" — https://www.gov.scot/publications/scottish-rate-resolution-2026-2027-draft-motion-explanatory-note/pages/2/",
+      "sourceUrl": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+      "value": "over £125,140",
+      "year": "2026/27"
+    },
+    {
+      "item": "Scottish v rest-of-UK take-home pay, gov.scot Table 2",
+      "section": "D2b. Scotland: allowance, taper and band basis / Worked check from an official source",
+      "source": "https://www.gov.scot/publications/scottish-income-tax-technical-factsheet/",
+      "sourceUrl": "https://www.gov.scot/publications/scottish-income-tax-technical-factsheet/",
+      "value": "£31,136 (median income): Scotland +£24; £50,000: −£1,496; £100,000: −£3,300; £130,000: −£5,331; also £15,000 +£24, £35,000 −£15, £40,000 −£65, £800,000 −£25,431",
+      "year": "2026/27"
+    }
+  ],
+  "syncedAt": "2026-12-07",
+  "tiers": {
+    "free": [
+      "Logging NHS bands, private treatments, Regulation 11 replacements and hours",
+      "Voice entry",
+      "End-of-day batch entry",
+      "One practice",
+      "UDA and private income targets",
+      "Home, with a choice of colour themes",
+      "Reports, with a CSV file of the month",
+      "Monthly pay check",
+      "Morning target and daily reminder",
+      "Backup files, and automatic backup on this phone"
+    ],
+    "premium": [
+      {
+        "description": "Each practice with its own targets, pay and working days",
+        "title": "More than one practice"
+      },
+      {
+        "description": "Log missed appointments in the Add screen or in batch entry",
+        "title": "Missed appointments"
+      },
+      {
+        "description": "Start a course and complete it at a later visit",
+        "title": "Open courses, for treatment over several visits"
+      },
+      {
+        "description": "Keep lab bills and see your share of them",
+        "title": "Lab bills"
+      },
+      {
+        "description": "Log expenses and mileage and see how much to set aside",
+        "title": "Expenses, mileage and a tax estimate"
+      },
+      {
+        "description": "Invoice your practice from what you logged",
+        "title": "Invoices and credit notes"
+      },
+      {
+        "description": "Verifiable and non-verifiable hours for your GDC cycle",
+        "title": "CPD records"
+      },
+      {
+        "description": "Compare your Compass reports with what you logged",
+        "title": "Compass report import"
+      },
+      {
+        "description": "Track claims against the 62-day FP17 deadline",
+        "title": "Claims calendar for FP17 deadlines"
+      },
+      {
+        "description": "See where your income comes from",
+        "title": "Business Insights"
+      },
+      {
+        "description": "Files for your records or your accountant",
+        "title": "Exports: CSV, spreadsheet, accountant PDF and a monthly summary to share"
+      },
+      {
+        "description": "Bring in a CSV from Dentally, EXACT or SFD",
+        "title": "Import from your practice system"
+      },
+      {
+        "description": "Up to two insights a week, on Monday and Wednesday mornings, and a 6pm reminder to log when your daily reminder is off",
+        "title": "Smart notifications"
+      }
+    ]
+  }
+}

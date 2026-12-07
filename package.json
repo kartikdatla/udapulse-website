@@ -5,7 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "npm run sync:check && next build",
+    "sync": "node scripts/sync-from-app.mjs",
+    "sync:check": "node scripts/sync-from-app.mjs --check",
+    "check:figures": "node scripts/check-figures.mjs",
     "test": "vitest run"
   },
   "dependencies": {
