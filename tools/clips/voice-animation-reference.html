@@ -1,0 +1,88 @@
+<style>
+  .clipgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:22px; align-items:start; }
+  .phone { border-radius:34px; padding:7px; background:#05070d; box-shadow:0 18px 40px rgba(8,20,54,.35); position:relative; }
+  .phone video, .phone .scr { width:100%; display:block; border-radius:28px; aspect-ratio:600/1304; object-fit:cover; background:#e6edf5; }
+  .cap { margin-top:10px; font-size:13px; } .cap b { display:block; font-size:14px; }
+
+  /* Voice animation: about 10 s, loops. All timing on one timeline. */
+  .vo { position:relative; overflow:hidden; border-radius:28px; aspect-ratio:600/1304; background:url(/files/voice-bg.jpg) center/cover; font-family:Outfit,system-ui,sans-serif; }
+  .vo * { box-sizing:border-box; }
+  .vo .dim { position:absolute; inset:0; background:rgba(15,26,46,.18); opacity:0; animation:vo-dim 10s infinite; }
+  .vo .tap { position:absolute; right:5.5%; top:77.5%; width:16%; aspect-ratio:1; border-radius:50%; background:rgba(36,71,196,.3); border:2px solid #fff; opacity:0; animation:vo-tap 10s infinite; }
+  .vo .mic { position:absolute; right:7.6%; top:79.2%; width:12%; aspect-ratio:1; border-radius:50%; box-shadow:0 0 0 0 rgba(36,71,196,.5); animation:vo-mic 10s infinite; }
+  .vo .bubble { position:absolute; left:6%; right:18%; top:47%; background:#fff; border-radius:16px 16px 16px 4px; padding:9px 11px; font-size:12.5px; line-height:1.3; color:#0f1a2e; box-shadow:0 6px 16px rgba(0,0,0,.15); opacity:0; animation:vo-bubble 10s infinite; }
+  .vo .bubble .who { display:flex; align-items:center; gap:6px; font-size:10px; color:#5b6b85; margin-bottom:4px; }
+  .vo .wave { display:inline-flex; gap:2px; align-items:center; height:12px; }
+  .vo .wave i { width:2.5px; background:#2447C4; border-radius:2px; animation:vo-wave .5s ease-in-out infinite alternate; }
+  .vo .wave i:nth-child(2){animation-delay:.1s}.vo .wave i:nth-child(3){animation-delay:.2s}.vo .wave i:nth-child(4){animation-delay:.3s}.vo .wave i:nth-child(5){animation-delay:.15s}
+  .vo .w { opacity:0; }
+  .vo .w1{animation:vo-w1 10s infinite}.vo .w2{animation:vo-w2 10s infinite}.vo .w3{animation:vo-w3 10s infinite}.vo .w4{animation:vo-w4 10s infinite}.vo .w5{animation:vo-w5 10s infinite}.vo .w6{animation:vo-w6 10s infinite}.vo .w7{animation:vo-w7 10s infinite}
+  .vo .card { position:absolute; left:4%; right:4%; bottom:15%; background:#fff; border-radius:18px; padding:11px 12px; color:#0f1a2e; box-shadow:0 10px 28px rgba(8,20,54,.28); transform:translateY(130%); animation:vo-card 10s infinite; }
+  .vo .card h5 { margin:0 0 4px; font-size:14px; } .vo .card p { margin:2px 0; font-size:11.5px; } .vo .card .heard { color:#5b6b85; font-size:10.5px; margin-top:5px; }
+  .vo .st { position:absolute; inset:11px 12px; transition:none; }
+  .vo .s1 { animation:vo-s1 10s infinite; } .vo .s2 { opacity:0; animation:vo-s2 10s infinite; } .vo .s3 { opacity:0; animation:vo-s3 10s infinite; }
+  .vo .btns { display:flex; gap:6px; margin-top:7px; } .vo .btns span { flex:1; text-align:center; padding:6px 0; border-radius:10px; font-size:11px; font-weight:600; background:#eef2f7; }
+  .vo .btns .save { background:#0f1a2e; color:#fff; position:relative; }
+  .vo .btns .save::after { content:''; position:absolute; inset:-6px; border-radius:14px; border:2px solid #fff; background:rgba(36,71,196,.3); opacity:0; animation:vo-savetap 10s infinite; }
+  .vo .ok { color:#1a8a4a; }
+
+  @keyframes vo-tap { 0%,6%{opacity:0;transform:scale(.6)} 8%{opacity:1;transform:scale(1)} 12%,100%{opacity:0;transform:scale(1.3)} }
+  @keyframes vo-mic { 0%,10%{box-shadow:0 0 0 0 rgba(36,71,196,.0)} 14%,44%{box-shadow:0 0 0 8px rgba(36,71,196,.35)} 20%,38%{box-shadow:0 0 0 14px rgba(36,71,196,.15)} 48%,100%{box-shadow:0 0 0 0 rgba(36,71,196,0)} }
+  @keyframes vo-dim { 0%,9%{opacity:0} 12%,88%{opacity:1} 92%,100%{opacity:0} }
+  @keyframes vo-bubble { 0%,13%{opacity:0;transform:translateY(8px)} 16%,46%{opacity:1;transform:none} 50%,100%{opacity:0} }
+  @keyframes vo-w1 { 0%,17%{opacity:0} 19%,46%{opacity:1} 50%,100%{opacity:0} }
+  @keyframes vo-w2 { 0%,21%{opacity:0} 23%,46%{opacity:1} 50%,100%{opacity:0} }
+  @keyframes vo-w3 { 0%,25%{opacity:0} 27%,46%{opacity:1} 50%,100%{opacity:0} }
+  @keyframes vo-w4 { 0%,29%{opacity:0} 31%,46%{opacity:1} 50%,100%{opacity:0} }
+  @keyframes vo-w5 { 0%,33%{opacity:0} 35%,46%{opacity:1} 50%,100%{opacity:0} }
+  @keyframes vo-w6 { 0%,37%{opacity:0} 39%,46%{opacity:1} 50%,100%{opacity:0} }
+  @keyframes vo-w7 { 0%,41%{opacity:0} 43%,46%{opacity:1} 50%,100%{opacity:0} }
+  @keyframes vo-wave { from{height:3px} to{height:12px} }
+  @keyframes vo-card { 0%,11%{transform:translateY(130%)} 14%,88%{transform:none} 92%,100%{transform:translateY(130%)} }
+  @keyframes vo-s1 { 0%,46%{opacity:1} 49%,100%{opacity:0} }
+  @keyframes vo-s2 { 0%,47%{opacity:0} 50%,70%{opacity:1} 73%,100%{opacity:0} }
+  @keyframes vo-s3 { 0%,71%{opacity:0} 74%,90%{opacity:1} 93%,100%{opacity:0} }
+  @keyframes vo-savetap { 0%,64%{opacity:0} 66%,69%{opacity:1} 71%,100%{opacity:0} }
+  @media (prefers-reduced-motion: reduce) { .vo * { animation:none !important; } .vo .card { transform:none; } .vo .s1,.vo .s3 { opacity:0; } .vo .s2 { opacity:1; } }
+</style>
+
+<h2>The clips, recorded from the app</h2>
+<p class="subtitle">Board 4. Real simulator recordings of the sample dentist, with a touch ring where each tap lands. They loop silently. The private-treatment clip is waiting on a fix (below). Tell me in the terminal what to keep, cut or redo.</p>
+
+<div class="clipgrid">
+  <div><div class="phone"><video src="/files/01-log-band.mp4" autoplay muted loop playsinline poster="/files/01-log-band.jpg"></video></div>
+    <div class="cap"><b>Log a band in one tap</b>Home: 2a, 1, 2b. The ring goes 0 &rarr; 9 and the pace moves from 193 to 202 ahead. 10 s, 120 KB</div></div>
+
+  <div><div class="phone"><div class="vo">
+      <div class="dim"></div>
+      <div class="mic"></div><div class="tap"></div>
+      <div class="bubble"><div class="who"><span class="wave"><i></i><i></i><i></i><i></i><i></i></span> You, out loud</div>
+        <span class="w w1">"two</span> <span class="w w2">band</span> <span class="w w3">1s</span> <span class="w w4">and</span> <span class="w w5">a</span> <span class="w w6">crown</span> <span class="w w7">at 650"</span></div>
+      <div class="card"><div style="position:relative;height:96px">
+        <div class="st s1"><h5>Listening&hellip;</h5><p style="color:#5b6b85">Say a band, or a treatment and its price</p></div>
+        <div class="st s2"><h5>Save this?</h5><p>2 &times; Band 1</p><p>Crown &middot; &pound;650 &middot; paid in full</p><div class="btns"><span>Cancel</span><span class="save">Save</span></div></div>
+        <div class="st s3"><h5 class="ok">Saved</h5><p>2 &times; Band 1</p><p>Crown &middot; &pound;650 &middot; paid in full</p></div>
+      </div></div>
+    </div></div>
+    <div class="cap"><b>Say it instead (animated)</b>Not a recording: drawn to look like someone speaking and the app picking it up. Wording and review lines match the app's own tests for this phrase. 10 s, no file (built in the page).</div></div>
+
+  <div><div class="phone"><video src="/files/02-earlier-shared.mp4" autoplay muted loop playsinline poster="/files/02-earlier-shared.jpg"></video></div>
+    <div class="cap"><b>An earlier day, shared course</b>Back to Fri 4 Dec, Band 2a, shared, 2 UDAs received &rarr; "Shared course added: 2 of 3 UDAs. Saved to Fri 4 Dec". 16 s, 435 KB</div></div>
+
+  <div><div class="phone"><video src="/files/03-paycheck.mp4" autoplay muted loop playsinline poster="/files/03-paycheck.jpg"></video></div>
+    <div class="cap"><b>Pay check</b>October, September, back, then down to "From your statement". 8.5 s, 200 KB</div></div>
+
+  <div><div class="phone"><video src="/files/04-tax.mp4" autoplay muted loop playsinline poster="/files/04-tax.jpg"></video></div>
+    <div class="cap"><b>Tax to set aside</b>Income so far &rarr; tax so far &rarr; set aside &pound;33,959.94 &rarr; VAT check &rarr; accountant PDF. 12 s, 555 KB</div></div>
+
+  <div><div class="phone"><video src="/files/06-reports.mp4" autoplay muted loop playsinline poster="/files/06-reports.jpg"></video></div>
+    <div class="cap"><b>Reports (bonus)</b>December &rarr; November &rarr; October &rarr; whole NHS year, then bands and six months. 10.5 s, 229 KB</div></div>
+
+  <div><div class="phone"><video src="/files/05-private.mp4" autoplay muted loop playsinline poster="/files/05-private.jpg"></video></div>
+    <div class="cap"><b>Private treatment with your fee</b>Crown &rarr; eMax &rarr; &pound;650 &rarr; your 50% shows as &pound;325 &rarr; Save &rarr; "&pound;325.00 income added". Recorded on the fixed build. 14 s, 247 KB</div></div>
+</div>
+
+<div class="section" style="margin-top:26px">
+  <div class="label">Found while recording: a bug in build 94</div>
+  <p>On a detailed private entry, <strong>Save stays greyed out after you type the price</strong> until something else on the screen is tapped (for example a chair time). Fixed in the code and pushed, and checked on a simulator build: Save turns on as soon as the price is typed (the private clip above is that build). Build 94 (in review) has the bug: it needs a 9.0.1.</p>
+</div>
