@@ -1,0 +1,70 @@
+---
+kind: guide
+title: How to log a shared course of treatment
+description: >-
+  When another clinician does part of a course of treatment, log the band for the whole course and
+  the UDAs you receive, so only your part counts. For dentists, therapists and hygienists.
+h1: Shared courses
+answer: >-
+  When another clinician does part of a course of treatment and the UDAs are shared, tick "Shared
+  with another clinician" on the Add screen and type the UDAs you receive. Only your part counts
+  towards your target, your reports, your invoice and your pay check.
+lastChecked: "2026-12-07"
+howTo:
+  name: Log a shared course of treatment
+  steps:
+    - On the Add screen, choose the band for the whole course.
+    - Tick "Shared with another clinician".
+    - Type the UDAs you receive.
+    - Save the entry.
+faq:
+  - q: What if I receive all of the UDAs?
+    a: Leave "Shared with another clinician" unticked and log the band as normal.
+  - q: The dentist claims the whole course. What do I type?
+    a: >-
+      Type 0. The entry is kept as a record of the work you did and adds no UDAs to your totals. Home
+      shows it as shared, activity only.
+  - q: Is logging a shared course free?
+    a: Yes. Shared courses are free for everyone.
+related:
+  - guide/logging
+  - role/dental-therapists
+  - role/dental-hygienists
+---
+
+import { facts } from '@/lib/facts';
+
+## When a course is shared
+
+Sometimes one clinician does the check-up and another does the rest of the treatment, and the UDAs
+for the course are shared between them. UDA Pulse counts only your part.
+
+<Example>
+  On a Band 2b course (<Fact k="contract.bandUdas.2b" /> UDAs) where the other clinician keeps 1 UDA
+  for the check-up, choose Band 2b, tick "Shared with another clinician" and type{' '}
+  {facts.contract.bandUdas['2b'] - 1}.
+</Example>
+
+Your part must be less than the whole band. If you receive the whole band, leave the box unticked.
+
+Home marks the entry as shared and shows the full band alongside it, so you can see both.
+
+## Activity only
+
+Type 0 if the other clinician claims all of the UDAs, for example a therapist whose dentist claims the
+whole course. The entry is kept as a record of the work you did and adds no UDAs to your totals.
+
+## For therapists and hygienists
+
+UDA Pulse works for dental therapists and dental hygienists as well as dentists.
+
+- **Your role.** Set-up asks whether you are a dentist, a dental therapist or a dental hygienist. It
+  sets the CPD requirement, the order of the private treatment list and the wording the app uses.
+- **No personal UDA target.** If you do NHS work but have no UDA target of your own, choose "I do not
+  have a personal UDA target" in set-up. The app counts what you have done without measuring it
+  against a target.
+- **Private treatments.** You see Hygiene, Periodontal, Examination and X-ray first. Every other
+  treatment is under "Other treatments", so you can log anything you are trained to do.
+- **Paid by the hour.** Give your practice an hourly rate and log your hours. You keep logging bands
+  and treatments for your activity, and the hours give your pay. See
+  [practices and working days](/guide/practices-and-working-days/).

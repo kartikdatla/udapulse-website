@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "next dev",
+    "prebuild": "tsx scripts/build-search-index.mjs",
     "build": "npm run sync:check && next build && tsx scripts/postbuild.mjs",
     "sync": "node scripts/sync-from-app.mjs",
     "sync:check": "node scripts/sync-from-app.mjs --check",
