@@ -1,0 +1,53 @@
+---
+kind: answer
+title: What is a Regulation 11 replacement?
+description: "How UDA Pulse records Regulation 11 replacements and repairs, and what England's 2026/27 contract changed for denture repairs, relines and rebases."
+h1: What is a Regulation 11 replacement?
+answer: "A Regulation 11 entry records the replacement or repair of a dental appliance, such as a denture or a bridge, outside a full course of treatment. UDA Pulse keeps these entries separate from your UDAs, so they do not add to your UDA total."
+lastChecked: "2026-12-07"
+faq:
+  - q: Does a denture repair earn UDAs?
+    a: "From {{contract.dentureRepairStart}}, a denture repair earns {{contract.udas2026.denture_modification}} UDAs in England."
+  - q: Are relines and rebases worth the same?
+    a: "Not on their own. From {{contract.dentureRepairStart}}, relines, rebases and additions are an add-on to a Band 2 course or a complex care pathway, not a standalone course of {{contract.udas2026.denture_modification}} UDAs."
+  - q: Which Regulation 11 entries can I log in UDA Pulse?
+    a: Denture repair, bridge repair, replacement and other, each with optional details and patient initials. Logging them is free.
+related:
+  - answer/how-many-udas-is-a-denture
+  - answer/uda-bands
+  - feature/logging
+---
+
+import { Table } from '@/components/guide/Table';
+
+This page is about England's 2026/27 contract. Wales used UDAs until 31 March 2026; Scotland and Northern Ireland never used them.
+
+## Regulation 11 entries in UDA Pulse
+
+On the Add screen, a Regulation 11 entry has one of four categories:
+
+- denture repair;
+- bridge repair;
+- replacement;
+- other.
+
+You can add details and patient initials. The entries show in the list on Home and count as a day worked,
+but UDA Pulse keeps them apart from your UDA total and your pace. Logging them is free.
+
+## Denture repairs, relines and rebases from <Fact k="contract.dentureRepairStart" />
+
+<Table
+  head={["Treatment", <>From <Fact k="contract.dentureRepairStart" /></>]}
+  rows={[
+    ["Denture repair", <><Fact k="contract.udas2026.denture_modification" /> UDAs</>],
+    ["Reline, rebase or addition", "An add-on to a Band 2 course or a complex care pathway, not a standalone course"],
+  ]}
+/>
+
+If a denture repair is claimed for its UDAs, check with your practice how it is claimed, so what you log
+matches the claim.
+
+## Sources
+
+- [NHS (Primary Dental Services and Dental Charges) (Amendment) (No. 2) Regulations 2026, SI 2026/554](https://www.legislation.gov.uk/uksi/2026/554/made): denture repairs from 23 June 2026.
+- [General Dental Services Contracts Regulations 2005, Schedule 2](https://www.legislation.gov.uk/uksi/2005/3361/schedule/2): UDA values.

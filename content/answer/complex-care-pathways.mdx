@@ -1,0 +1,54 @@
+---
+kind: answer
+title: "Complex care pathways 2026/27: fees and who qualifies"
+description: "From {{contract.pathways.pathway_caries.start}}, three NHS complex care pathways in England pay fixed fees: {{contract.pathways.pathway_caries.fee}} for caries, {{contract.pathways.pathway_caries_perio.fee}} for caries with unstable perio and {{contract.pathways.pathway_perio.fee}} for periodontitis."
+h1: What are complex care pathways?
+answer: "Complex care pathways are three NHS courses in England for patients aged 16 or over with high needs, each with a fixed fee: {{contract.pathways.pathway_caries.fee}} for caries, {{contract.pathways.pathway_caries_perio.fee}} for caries with unstable periodontal disease, and {{contract.pathways.pathway_perio.fee}} for periodontitis. They began on {{contract.pathways.pathway_caries.start}}."
+lastChecked: "2026-12-07"
+faq:
+  - q: When did complex care pathways start?
+    a: "On {{contract.pathways.pathway_caries.start}}. Only pathways started on or after that date count."
+  - q: How long does each pathway last?
+    a: The caries pathway and the periodontitis pathway last 6 months. The caries and periodontal pathway lasts 12 months.
+  - q: Can I log pathways in UDA Pulse?
+    a: Yes. UDA Pulse lets you log a complex care pathway as its own kind of entry, for your own records.
+related:
+  - answer/nhs-dental-contract-2026-27
+  - answer/uda-bands
+  - answer/urgent-care-fee
+---
+
+import { Table } from '@/components/guide/Table';
+
+This page is about England's 2026/27 contract. Wales used UDAs until 31 March 2026; Scotland and Northern Ireland never used them.
+
+## The three pathways
+
+<Table
+  head={["Pathway", "Who it is for", "Length", "Fee"]}
+  rows={[
+    ["Caries", "Aged 16 or over, with 5 or more teeth with caries into dentine", "6 months", <><Fact k="contract.pathways.pathway_caries.fee" /></>],
+    ["Caries and periodontal disease", "Aged 16 or over, with 5 or more teeth with caries into dentine and generalised unstable periodontal disease: more than 30% of teeth with pocketing of 5mm or more, or 4mm or more with bleeding on probing, and Stage II Grade B or worse", "12 months", <><Fact k="contract.pathways.pathway_caries_perio.fee" /></>],
+    ["Periodontitis", "A first diagnosis of Stage III periodontitis (any grade), or unstable Grade C periodontitis", "6 months", <><Fact k="contract.pathways.pathway_perio.fee" /></>],
+  ]}
+/>
+
+The pathways began on <Fact k="contract.pathways.pathway_caries.start" />, and only pathways started on
+or after that date count.
+
+## How a pathway is paid
+
+Each pathway has a fixed national fee rather than a band. How the fee is credited to the contract over
+the pathway is set out in the Statement of Financial Entitlements (Amendment) (No. 3) Directions 2026,
+listed under Sources.
+
+## Logging pathways
+
+UDA Pulse lets you log a complex care pathway as its own kind of entry, so your records show it. See
+[logging treatments](/guide/logging/).
+
+## Sources
+
+- [NHS (Primary Dental Services and Dental Charges) (Amendment) (No. 2) Regulations 2026, SI 2026/554](https://www.legislation.gov.uk/uksi/2026/554/made): the pathways and who qualifies, from 23 June 2026.
+- [Primary Dental Services Statement of Financial Entitlements (Amendment) (No. 3) Directions 2026](https://assets.publishing.service.gov.uk/media/6a33b5f66422bec01b117749/the-primary-dental-services-statement-of-financial-entitlements-amendment-3-directions-2026.pdf): the pathway fees.
+- [NHS England, NHS dentistry: quality and payment reforms contractual guidance](https://www.england.nhs.uk/long-read/nhs-dentistry-quality-payment-reforms-contractual-guidance/): Annex B, who each pathway is for.

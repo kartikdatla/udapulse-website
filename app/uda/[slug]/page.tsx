@@ -7,10 +7,11 @@ type Props = { params: Promise<{ slug: string }> };
 
 export const dynamicParams = false;
 
-// Answers served under /uda/ (the pillar contract guide keeps its own URL).
+// Answers served at /uda/<slug>/. The pillar contract guide (/nhs-contract-guide/) and the calculator
+// (/uda/calculator/) have their own routes.
 export function generateStaticParams() {
   return getPages('answer')
-    .filter((page) => page.path.startsWith('/uda/'))
+    .filter((page) => page.path === `/uda/${page.slug}/`)
     .map((page) => ({ slug: page.slug }));
 }
 

@@ -1,0 +1,71 @@
+---
+kind: answer
+title: "UDA calculator: UDAs a day to reach your target"
+description: "Free UDA calculator for England's 2026/27 NHS contract: the UDAs a day you need, your projected year end, and whether you are on track, within the {{pace.tolerancePct}}% tolerance or at risk of clawback."
+h1: UDA calculator
+answer: "Enter your annual UDA target, the UDAs you have done and your working days to see how many UDAs a day you need for the rest of the contract year. It uses the same pace rules as the UDA Pulse app, including the {{pace.tolerancePct}}% tolerance."
+lastChecked: "2026-12-07"
+faq:
+  - q: How is the projected year end worked out?
+    a: It assumes you carry on at your pace so far. It takes the UDAs you have done and adds the same again for each working day left, in proportion to the working days done.
+  - q: Why does it say it is too early to tell?
+    a: "In the first {{pace.lowConfidenceDays}} working days a projection is mostly noise, so the calculator does not say whether you are on track."
+  - q: Is anything I type saved or sent?
+    a: No. It runs in your browser, and the numbers you enter are kept only in the page's address, so you can share or bookmark the result. Nothing is sent to a server.
+  - q: Does it work for Wales, Scotland or Northern Ireland?
+    a: It is for England's 2026/27 contract. Wales used UDAs until 31 March 2026, and Scotland and Northern Ireland never did.
+related:
+  - answer/missing-your-uda-target
+  - feature/pace-and-targets
+  - answer/what-is-a-uda
+---
+
+import { Table } from '@/components/guide/Table';
+
+## How it works
+
+The calculator uses the pace rules from the UDA Pulse app, tested against the app's own test cases.
+
+- **Your target for the year** is your annual UDA target plus any UDAs carried forward.
+- **UDAs a day needed** is what is left of your target, divided by the working days left.
+- **Projected year end** assumes you carry on at your pace so far: the UDAs you have done, plus the
+  UDAs you have done times the working days left divided by the working days done.
+
+The result is one of these:
+
+<Table
+  head={["Result", "When"]}
+  rows={[
+    ["On track", "The projected year end reaches your target"],
+    ["Within tolerance", <>The projection is from <Fact k="pace.tolerancePct" />% up to 100% of your target. For a contract holder, a shortfall in this band is carried into the first 60 days of the next year; for an associate, it depends on the agreement</>],
+    ["Clawback risk", <>The projection is below <Fact k="pace.tolerancePct" />% of your target</>],
+    ["Too early to tell", <>Fewer than <Fact k="pace.lowConfidenceDays" /> working days are done, so the projection is not reliable yet</>],
+  ]}
+/>
+
+With a clawback risk and your UDA rate filled in, the calculator shows the money at risk: the whole
+shortfall against your target, not just the part below <Fact k="pace.tolerancePct" />%, times your rate.
+Below <Fact k="pace.tolerancePct" />%, commissioners recover the money for the whole shortfall: see
+[what happens if you miss your UDA target](/uda/missing-your-uda-target/).
+
+## Working days
+
+The contract year runs from 1 April to 31 March. Type your working days, or tick "Work it out from dates"
+and choose the day you started and the days of the week you work: the calculator counts the days to
+today and to 31 March, with England and Wales bank holidays taken off. Take off your own holidays too, for
+a truer figure.
+
+## Sharing the result
+
+The numbers you enter go into the page's address, and nothing else does, so you can copy the link to
+share or keep the result, or print the page.
+
+## Every day, not just today
+
+[UDA Pulse](/download/) works this out every day from what you log, allowing for your working days and
+holidays, and shows on Home whether you are ahead or behind.
+
+## Sources
+
+- [General Dental Services Contracts Regulations 2005, regulation 19](https://www.legislation.gov.uk/uksi/2005/3361/regulation/19): the statutory tolerance.
+- [NHS England, Policy book for primary dental services](https://www.england.nhs.uk/long-read/policy-book-for-primary-dental-services/): carrying forward a shortfall and recovering the whole shortfall below the tolerance.

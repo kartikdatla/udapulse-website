@@ -10,9 +10,59 @@ faq:
     a: "Band 1 is {{contract.bandUdas.1}} UDA, Band 2a is {{contract.bandUdas.2a}}, Band 2b is {{contract.bandUdas.2b}}, Band 2c is {{contract.bandUdas.2c}} and Band 3 is {{contract.bandUdas.3}}."
   - q: Do Wales, Scotland and Northern Ireland use UDAs?
     a: Wales used UDAs until 31 March 2026. Scotland and Northern Ireland never did.
-related: []
+  - q: Is a UDA worth a set amount of money?
+    a: >-
+      No. There is no national figure: a contract's value per UDA is its contract value divided by its
+      UDA target, and an associate's pay per UDA is set in their agreement with the practice.
+related:
+  - answer/uda-bands
+  - answer/how-much-is-a-uda-worth
+  - answer/uda-calculator
 ---
+
+import { Table } from '@/components/guide/Table';
 
 This page is about England's 2026/27 contract. Wales used UDAs until 31 March 2026; Scotland and Northern Ireland never used them.
 
+## How UDAs are counted
+
+Each NHS course of treatment is claimed once, at the highest band it reached, and earns that band's
+UDAs however many visits it took.
+
+<Table
+  head={["Band", "UDAs", "Covers, in short"]}
+  rows={[
+    ["Band 1", <><Fact k="contract.bandUdas.1" /></>, "Examination, diagnosis and prevention"],
+    ["Band 2a", <><Fact k="contract.bandUdas.2a" /></>, "Band 2 treatment not in 2b or 2c, such as fillings or extractions on fewer than 3 teeth"],
+    ["Band 2b", <><Fact k="contract.bandUdas.2b" /></>, "Fillings or extractions on 3 or more teeth, and non-molar root canal treatment"],
+    ["Band 2c", <><Fact k="contract.bandUdas.2c" /></>, "Root canal treatment of permanent molars"],
+    ["Band 3", <><Fact k="contract.bandUdas.3" /></>, "Courses with lab work: crowns, bridges and dentures"],
+  ]}
+/>
+
+[How many UDAs is each band](/uda/uda-bands/) gives the full detail of each band.
+
+## A contract's UDA target
+
+An NHS contract in England sets the number of UDAs to be delivered in the contract year, 1 April to
+31 March. If the contract delivers less than <Fact k="pace.tolerancePct" />% of its target, the
+commissioner recovers money for the shortfall: see
+[what happens if you miss your UDA target](/uda/missing-your-uda-target/).
+
+## Since 1 April 2026
+
+- A standalone fluoride varnish course for a child, by a dental nurse under prescription, is
+  <Fact k="contract.udas2026.fluoride_varnish" /> UDA.
+- Fissure sealants moved from Band 1 to Band 2: Band 2a for up to 2 teeth, Band 2b for 3 or more.
+- An urgent course is no longer a set <Fact k="contract.urgentUdasBefore2026" /> UDAs: see
+  [the urgent care fee](/uda/urgent-care-fee/).
+
+## Tracking your UDAs
+
 UDA Pulse adds up your UDAs as you log each band, and shows whether you are on pace for your target.
+To check your pace now, use the [UDA calculator](/uda/calculator/).
+
+## Sources
+
+- [General Dental Services Contracts Regulations 2005, Schedule 2](https://www.legislation.gov.uk/uksi/2005/3361/schedule/2): UDA values for each band.
+- [NHS (Primary Dental Services and Dental Charges) (Amendment) Regulations 2026, SI 2026/265](https://www.legislation.gov.uk/uksi/2026/265/made): changes from 1 April 2026.

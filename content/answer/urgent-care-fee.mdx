@@ -1,0 +1,91 @@
+---
+kind: answer
+title: "Urgent care fee 2026/27: {{contract.urgentTotal}} an urgent course"
+description: "From {{contract.urgentRuleStart}}, an NHS urgent course of treatment in England is worth {{contract.urgentTotal}}: {{contract.urgentFixed}} fixed and {{contract.urgentActivity}} for the activity, with {{contract.urgentPer10k}} urgent courses required for every £10,000 of contract value."
+h1: What is the NHS urgent care fee for 2026/27?
+answer: "From {{contract.urgentRuleStart}}, each NHS urgent course of treatment in England is worth {{contract.urgentTotal}}, made up of a fixed {{contract.urgentFixed}} and {{contract.urgentActivity}} for the activity. Contracts of 100 UDAs or more must deliver {{contract.urgentPer10k}} urgent courses for every £10,000 of Relevant Contract Value, rounded up."
+lastChecked: "2026-12-07"
+faq:
+  - q: How many UDAs is an urgent course?
+    a: "Up to 31 March 2026 it was {{contract.urgentUdasBefore2026}} UDAs. From {{contract.urgentRuleStart}} it is {{contract.urgentTotal}} divided by the monetary value of a UDA in the contract, rounded up to 2 decimal places."
+  - q: What happens if a practice delivers fewer urgent courses than required?
+    a: "Urgent courses are reconciled first, separately from other activity. Below {{pace.tolerancePct}}% of the required number, the {{contract.urgentActivity}} activity payments for undelivered required courses are recovered, but the fixed {{contract.urgentFixed}} payments never are."
+  - q: Does every contract have a required number of urgent courses?
+    a: No. The requirement applies only to contracts of 100 UDAs or more, and commissioners may reduce it by up to 15% between 30 October and 31 March.
+related:
+  - answer/nhs-dental-contract-2026-27
+  - answer/how-much-is-a-uda-worth
+  - answer/missing-your-uda-target
+---
+
+import { Table } from '@/components/guide/Table';
+import { facts } from '@/lib/facts';
+
+export const requiredFor = (rcv) => Math.ceil((rcv / 10000) * facts.contract.urgentPer10k);
+export const urgentUdas = (udaValuePounds) =>
+  (Math.ceil((Math.round(facts.contract.urgentTotal * 100) * 100) / Math.round(udaValuePounds * 100)) / 100).toFixed(2);
+
+This page is about England's 2026/27 contract. Wales used UDAs until 31 March 2026; Scotland and Northern Ireland never used them.
+
+## How the fee is made up
+
+<Table
+  head={["Part", "Amount"]}
+  rows={[
+    ["Fixed payment", <><Fact k="contract.urgentFixed" /></>],
+    ["Activity payment", <><Fact k="contract.urgentActivity" /></>],
+    ["Total for an urgent course", <><Fact k="contract.urgentTotal" /></>],
+  ]}
+/>
+
+The <Fact k="contract.urgentTotal" /> applies from <Fact k="contract.urgentRuleStart" />, for the whole of
+2026/27.
+
+## How many urgent courses a contract needs
+
+A contract's required number of urgent courses is <Fact k="contract.urgentPer10k" /> for every £10,000 of
+its Relevant Contract Value, rounded up to a whole course.
+
+- The Relevant Contract Value leaves out orthodontics, sedation, domiciliary and public health services.
+- The requirement applies only to contracts of 100 UDAs or more.
+- Between 30 October and 31 March, the commissioner may reduce it by up to 15%.
+
+<Example>
+  A contract with a Relevant Contract Value of £300,000 needs 300,000 ÷ 10,000 ×{' '}
+  <Fact k="contract.urgentPer10k" /> = {requiredFor(300000)} urgent courses in the year.
+</Example>
+
+## How an urgent course counts in UDAs
+
+Up to 31 March 2026, an urgent course was <Fact k="contract.urgentUdasBefore2026" /> UDAs. From
+<Fact k="contract.urgentRuleStart" />, it has no fixed number of UDAs: the urgent payment is divided by
+the monetary value of a UDA in the contract, rounded up to 2 decimal places.
+
+<Example>
+  In a contract where a UDA is worth £30, an urgent course counts as <Fact k="contract.urgentTotal" /> ÷
+  £30 = {urgentUdas(30)} UDAs.
+</Example>
+
+## If the practice falls short
+
+Urgent courses are reconciled first, separately from other activity.
+
+- Below <Fact k="pace.tolerancePct" />% of the required number, the activity payments of
+  <Fact k="contract.urgentActivity" /> for undelivered required courses are recovered. The fixed
+  <Fact k="contract.urgentFixed" /> payments are never recovered.
+- Between <Fact k="pace.tolerancePct" />% and 100%, undelivered activity may be carried forward.
+
+These rules apply to the contract holder. What they mean for an associate depends on the agreement with
+the practice.
+
+## Logging urgent care
+
+In UDA Pulse, log an urgent course by choosing Urgent on the Add screen, or count it in end-of-day batch
+entry. See [logging treatments](/guide/logging/).
+
+## Sources
+
+- [NHS (Primary Dental Services and Dental Charges) (Amendment) Regulations 2026, SI 2026/265](https://www.legislation.gov.uk/uksi/2026/265/made): the required number of urgent courses (new regulation 17A) and the end of the {facts.contract.urgentUdasBefore2026}-UDA urgent value.
+- [Primary Dental Services Statement of Financial Entitlements (Amendment) (No. 2) Directions 2026](https://assets.publishing.service.gov.uk/media/69cd0012eafd66b876458b76/primary-dental-services-statement-of-financial-entitlements-amendment-2-directions-2026.pdf): the fixed payment and how urgent courses are reconciled.
+- [Primary Dental Services Statement of Financial Entitlements (Amendment) (No. 3) Directions 2026](https://assets.publishing.service.gov.uk/media/6a33b5f66422bec01b117749/the-primary-dental-services-statement-of-financial-entitlements-amendment-3-directions-2026.pdf): the urgent payment of <Fact k="contract.urgentTotal" /> and the activity payment of <Fact k="contract.urgentActivity" />, with effect from 1 April 2026.
+- [NHS England, NHS dentistry: quality and payment reforms contractual guidance](https://www.england.nhs.uk/long-read/nhs-dentistry-quality-payment-reforms-contractual-guidance/): rounding, and who the requirement applies to.

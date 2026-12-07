@@ -43,6 +43,7 @@ const BASE_PATHS: Record<PageKind, string> = {
 // Pages kept at an older URL.
 export const PATH_OVERRIDES: Record<string, string> = {
   'answer/nhs-dental-contract-2026-27': '/nhs-contract-guide/',
+  'answer/uda-calculator': '/uda/calculator/',
 };
 
 const CONTENT_DIR = join(process.cwd(), 'content');

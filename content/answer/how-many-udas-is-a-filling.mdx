@@ -1,0 +1,58 @@
+---
+kind: answer
+title: How many UDAs is a filling?
+description: "An NHS filling course in England is Band 2a, {{contract.bandUdas.2a}} UDAs, for fillings on fewer than 3 teeth, or Band 2b, {{contract.bandUdas.2b}} UDAs, for fillings on 3 or more teeth."
+h1: How many UDAs is a filling?
+answer: "A course of treatment with permanent fillings on fewer than 3 teeth is Band 2a, {{contract.bandUdas.2a}} UDAs, in England. Fillings on 3 or more teeth in one course make it Band 2b, {{contract.bandUdas.2b}} UDAs."
+lastChecked: "2026-12-07"
+faq:
+  - q: Do extractions count the same way?
+    a: Yes. Extractions on 1 or 2 teeth are Band 2a, and extractions on 3 or more teeth in one course are Band 2b.
+  - q: How many UDAs is a filling on a baby tooth?
+    a: "From 1 April 2026, conservation of up to 2 deciduous teeth is Band 2a, {{contract.bandUdas.2a}} UDAs, and of 3 or more is Band 2b, {{contract.bandUdas.2b}} UDAs."
+  - q: What if the course also needs a crown?
+    a: "Then the whole course is Band 3, {{contract.bandUdas.3}} UDAs, because a course is claimed once at its highest band."
+related:
+  - answer/uda-bands
+  - answer/how-many-udas-is-a-root-canal
+  - feature/logging
+---
+
+import { Table } from '@/components/guide/Table';
+
+This page is about England's 2026/27 contract. Wales used UDAs until 31 March 2026; Scotland and Northern Ireland never used them.
+
+## Fillings and the Band 2 split
+
+<Table
+  head={["Fillings in one course", "Band", "UDAs"]}
+  rows={[
+    ["Permanent fillings on 1 or 2 teeth", "Band 2a", <><Fact k="contract.bandUdas.2a" /></>],
+    ["Permanent fillings on 3 or more teeth", "Band 2b", <><Fact k="contract.bandUdas.2b" /></>],
+    ["Conservation of up to 2 deciduous teeth, from 1 April 2026", "Band 2a", <><Fact k="contract.bandUdas.2a" /></>],
+    ["Conservation of 3 or more deciduous teeth, from 1 April 2026", "Band 2b", <><Fact k="contract.bandUdas.2b" /></>],
+  ]}
+/>
+
+The count is of teeth, not of fillings, and it is for the whole course of treatment, however many visits
+it takes.
+
+## When other treatment is in the same course
+
+A course is claimed once, at the highest band it reached:
+
+- with root canal treatment of a permanent molar, the course is Band 2c,
+  <Fact k="contract.bandUdas.2c" /> UDAs;
+- with root canal treatment of another permanent tooth, it is Band 2b,
+  <Fact k="contract.bandUdas.2b" /> UDAs;
+- with a crown, bridge or denture, it is Band 3, <Fact k="contract.bandUdas.3" /> UDAs.
+
+## Logging fillings
+
+In UDA Pulse, log the course once, at its band, when it is complete. See
+[logging treatments](/guide/logging/).
+
+## Sources
+
+- [General Dental Services Contracts Regulations 2005, Schedule 2](https://www.legislation.gov.uk/uksi/2005/3361/schedule/2): Table A UDA values and the Band 2a and 2b lists.
+- [NHS (Primary Dental Services and Dental Charges) (Amendment) Regulations 2026, SI 2026/265](https://www.legislation.gov.uk/uksi/2026/265/made): deciduous teeth and fissure sealants from 1 April 2026.

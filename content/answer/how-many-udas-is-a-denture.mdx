@@ -1,0 +1,50 @@
+---
+kind: answer
+title: How many UDAs is a denture?
+description: "A course with a new NHS denture is Band 3 in England, {{contract.bandUdas.3}} UDAs. From {{contract.dentureRepairStart}} a denture repair earns {{contract.udas2026.denture_modification}} UDAs; relines and rebases are an add-on."
+h1: How many UDAs is a denture?
+answer: "A course of treatment that includes a new denture is Band 3, {{contract.bandUdas.3}} UDAs, in England. From {{contract.dentureRepairStart}}, a denture repair earns {{contract.udas2026.denture_modification}} UDAs."
+lastChecked: "2026-12-07"
+faq:
+  - q: How many UDAs is a denture reline?
+    a: "Relines and rebases are Band 2 treatment. From {{contract.dentureRepairStart}}, relines, rebases and additions are an add-on to a Band 2 course or a complex care pathway, not a standalone course of {{contract.udas2026.denture_modification}} UDAs."
+  - q: Does a denture earn the same UDAs as a crown?
+    a: "Yes. Dentures and crowns are both Band 3 treatment, so each course earns {{contract.bandUdas.3}} UDAs."
+  - q: Does a full upper and lower denture earn more?
+    a: "No. UDAs are counted per course of treatment, so a course with an upper and a lower denture is one Band 3 course of {{contract.bandUdas.3}} UDAs."
+related:
+  - answer/regulation-11
+  - answer/how-many-udas-is-a-crown
+  - answer/uda-bands
+---
+
+import { Table } from '@/components/guide/Table';
+
+This page is about England's 2026/27 contract. Wales used UDAs until 31 March 2026; Scotland and Northern Ireland never used them.
+
+## New dentures
+
+Band 3 covers courses of treatment that include lab work, such as crowns, bridges and dentures. A course
+with a new denture earns <Fact k="contract.bandUdas.3" /> UDAs, and everything else in the same course
+is included in that claim.
+
+## Repairs, relines and rebases
+
+<Table
+  head={["Treatment", "UDAs"]}
+  rows={[
+    [<>Denture repair, from <Fact k="contract.dentureRepairStart" /></>, <><Fact k="contract.udas2026.denture_modification" /></>],
+    [<>Reline, rebase or addition, from <Fact k="contract.dentureRepairStart" /></>, "An add-on to a Band 2 course or a complex care pathway, not a standalone course"],
+  ]}
+/>
+
+## Logging dentures
+
+In UDA Pulse, log a course with a new denture as Band 3 when it is complete. Repairs and replacements
+outside a course of treatment can be kept as Regulation 11 entries, which UDA Pulse records separately
+from your UDA total: see [what a Regulation 11 replacement is](/uda/regulation-11/).
+
+## Sources
+
+- [General Dental Services Contracts Regulations 2005, Schedule 2](https://www.legislation.gov.uk/uksi/2005/3361/schedule/2): Table A UDA values and the Band 2a list.
+- [NHS (Primary Dental Services and Dental Charges) (Amendment) (No. 2) Regulations 2026, SI 2026/554](https://www.legislation.gov.uk/uksi/2026/554/made): denture repairs from 23 June 2026.

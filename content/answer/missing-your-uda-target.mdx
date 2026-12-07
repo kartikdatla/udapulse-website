@@ -1,0 +1,69 @@
+---
+kind: answer
+title: What happens if you miss your UDA target?
+description: "In England, a contract that delivers {{pace.tolerancePct}}% or more of its UDA target carries the shortfall into the next year; below {{pace.tolerancePct}}%, the commissioner recovers the money for the whole shortfall."
+h1: What happens if I miss my UDA target?
+answer: "In England, if a contract delivers at least {{pace.tolerancePct}}% of its UDA target, the shortfall is carried into the first 60 days of the next year, with no financial action. Below {{pace.tolerancePct}}%, the commissioner recovers the money for the whole shortfall against 100%, not just the part below {{pace.tolerancePct}}%."
+lastChecked: "2026-12-07"
+faq:
+  - q: Do these rules apply to associates?
+    a: They apply to the contract holder. What an associate owes for a shortfall depends on their agreement with the practice.
+  - q: When is the money recovered?
+    a: Usually in three instalments, from September to November.
+  - q: Is over-delivery paid?
+    a: There is no obligation to pay for it. The commissioner may allow up to 2% more, paid or credited to the next year, and up to 110% only by a contract variation agreed in advance.
+related:
+  - answer/uda-calculator
+  - feature/pace-and-targets
+  - role/associate-dentists
+---
+
+import { Table } from '@/components/guide/Table';
+
+This page is about England's 2026/27 contract. Wales used UDAs until 31 March 2026; Scotland and Northern Ireland never used them.
+
+## The <Fact k="pace.tolerancePct" />% tolerance
+
+<Table
+  head={["Delivered by year end", "What happens"]}
+  rows={[
+    ["100% or more", "Target met"],
+    [<><Fact k="pace.tolerancePct" />% to 100%</>, "The shortfall is carried forward and must be delivered in the first 60 days of the next year. No financial action and no breach notice"],
+    [<>Below <Fact k="pace.tolerancePct" />%</>, "The commissioner recovers the money for the whole shortfall against 100%, up to the full contract value. A breach notice may follow"],
+  ]}
+/>
+
+The money is usually recovered in three instalments, from September to November. These rules have applied
+in each of 2024/25, 2025/26 and 2026/27.
+
+## Who the rules apply to
+
+The regulations and NHS England's policy are about the contract holder. An associate's position depends
+on the agreement with the practice.
+
+## Urgent courses are reconciled first
+
+From 2026/27, urgent courses are reconciled first, separately from other activity. Below
+<Fact k="pace.tolerancePct" />% of the required number of urgent courses, the activity payments for the
+undelivered required courses are recovered. See [the urgent care fee](/uda/urgent-care-fee/).
+
+## Delivering more than the target
+
+There is no obligation to pay for over-delivery.
+
+- The commissioner may allow up to 2% more (102%), paid or credited to the next year.
+- Up to 104% for oral health programmes approved in advance.
+- Up to 110% only by a contract variation agreed in advance.
+
+## Check your pace before the year ends
+
+The [UDA calculator](/uda/calculator/) shows whether you are on track, within the
+<Fact k="pace.tolerancePct" />% tolerance or at risk of clawback, from your target, your UDAs so far and
+your working days. UDA Pulse works this out every day from what you log.
+
+## Sources
+
+- [General Dental Services Contracts Regulations 2005, regulation 19](https://www.legislation.gov.uk/uksi/2005/3361/regulation/19): the statutory tolerance.
+- [NHS England, Policy book for primary dental services](https://www.england.nhs.uk/long-read/policy-book-for-primary-dental-services/): carrying forward, recovery and over-delivery.
+- [NHSBSA, Knowledge base article KA-01672](https://faq.nhsbsa.nhs.uk/knowledgebase/article/KA-01672/en-us): recovery up to 100% of the activity target.
+- [NHS England, NHS dentistry: quality and payment reforms contractual guidance](https://www.england.nhs.uk/long-read/nhs-dentistry-quality-payment-reforms-contractual-guidance/): reconciliation for 2026/27.

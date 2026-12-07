@@ -1,0 +1,80 @@
+---
+kind: answer
+title: "How many UDAs is each band? Band 1 to Band 3"
+description: "Band 1 is {{contract.bandUdas.1}} UDA, Band 2a {{contract.bandUdas.2a}}, Band 2b {{contract.bandUdas.2b}}, Band 2c {{contract.bandUdas.2c}} and Band 3 {{contract.bandUdas.3}} in England's 2026/27 NHS dental contract, with what each band covers."
+h1: How many UDAs is each band?
+answer: "In England, Band 1 is {{contract.bandUdas.1}} UDA, Band 2a is {{contract.bandUdas.2a}} UDAs, Band 2b is {{contract.bandUdas.2b}}, Band 2c is {{contract.bandUdas.2c}} and Band 3 is {{contract.bandUdas.3}}. Each course of treatment earns the UDAs of the highest band it reaches."
+lastChecked: "2026-12-07"
+faq:
+  - q: What is the difference between Band 2a, 2b and 2c?
+    a: >-
+      Band 2c is root canal treatment of permanent molars. Band 2b covers fillings or extractions on 3
+      or more teeth in one course, and root canal treatment of other permanent teeth. Band 2a is the
+      rest of Band 2, such as fillings or extractions on fewer than 3 teeth.
+  - q: How many UDAs is fluoride varnish?
+    a: "From 1 April 2026, a standalone fluoride varnish course for a child, given by a dental nurse under prescription, is {{contract.udas2026.fluoride_varnish}} UDA."
+  - q: How many UDAs is an urgent course?
+    a: "Up to 31 March 2026 it was {{contract.urgentUdasBefore2026}} UDAs. From {{contract.urgentRuleStart}} it is the urgent payment of {{contract.urgentTotal}} divided by the monetary value of a UDA in the contract, rounded up to 2 decimal places."
+related:
+  - answer/how-many-udas-is-a-crown
+  - answer/how-many-udas-is-a-filling
+  - feature/logging
+---
+
+import { Table } from '@/components/guide/Table';
+
+This page is about England's 2026/27 contract. Wales used UDAs until 31 March 2026; Scotland and Northern Ireland never used them.
+
+## The bands
+
+<Table
+  head={["Band", "UDAs", "What it covers"]}
+  rows={[
+    ["Band 1", <><Fact k="contract.bandUdas.1" /></>, "Examination, diagnosis and preventive care"],
+    ["Band 2a", <><Fact k="contract.bandUdas.2a" /></>, "Band 2 courses not in 2b or 2c: for example non-surgical and surgical periodontal treatment, sealant restorations, pulpotomy, apicectomy, oral surgery, frenectomy, denture relines and rebases, extraction of 1 or 2 teeth, and permanent fillings on fewer than 3 teeth"],
+    ["Band 2b", <><Fact k="contract.bandUdas.2b" /></>, "Permanent fillings or extractions on 3 or more teeth in one course; root canal treatment of permanent teeth other than molars, alone or with these"],
+    ["Band 2c", <><Fact k="contract.bandUdas.2c" /></>, "Root canal treatment of permanent molars"],
+    ["Band 3", <><Fact k="contract.bandUdas.3" /></>, "Courses that include lab work, such as crowns, bridges and dentures"],
+  ]}
+/>
+
+## One band for each course of treatment
+
+A course of treatment is claimed once, at the highest band it reached, however many visits it took. A
+course with a scale and polish and two fillings is Band 2a, not Band 1 and Band 2a. A course that also
+needs a crown is Band 3.
+
+## Changes from 1 April 2026
+
+- **Fissure sealants** moved from Band 1 to Band 2: sealants on up to 2 teeth are Band 2a
+  (<Fact k="contract.udas2026.fissure_sealant_small" /> UDAs) and on 3 or more teeth Band 2b
+  (<Fact k="contract.udas2026.fissure_sealant_large" /> UDAs).
+- **Deciduous teeth:** conservation of up to 2 deciduous teeth is Band 2a, and of 3 or more is Band 2b.
+- **Fluoride varnish:** a standalone course for a child, given by a dental nurse under prescription, is
+  <Fact k="contract.udas2026.fluoride_varnish" /> UDA.
+- **Urgent courses:** up to 31 March 2026 an urgent course was <Fact k="contract.urgentUdasBefore2026" />
+  UDAs. Now it is the urgent payment divided by the monetary value of a UDA, rounded up to 2 decimal
+  places. See [the urgent care fee](/uda/urgent-care-fee/).
+
+## Changes from 23 June 2026
+
+- A denture repair earns <Fact k="contract.udas2026.denture_modification" /> UDAs from
+  <Fact k="contract.dentureRepairStart" />. Relines, rebases and additions are an add-on to a Band 2
+  course or a complex care pathway, not a standalone course.
+- Three [complex care pathways](/uda/complex-care-pathways/) began, each with a fixed fee rather than
+  a band.
+
+## When Band 2 was split
+
+Band 2 was split into 2a, 2b and 2c on 25 November 2022.
+
+## Logging bands
+
+In UDA Pulse you choose the band for each course and the UDAs are worked out for you. See
+[logging treatments](/guide/logging/).
+
+## Sources
+
+- [General Dental Services Contracts Regulations 2005, Schedule 2](https://www.legislation.gov.uk/uksi/2005/3361/schedule/2): Table A UDA values and the Band 2a, 2b and 2c lists.
+- [NHS (Primary Dental Services and Dental Charges) (Amendment) Regulations 2026, SI 2026/265](https://www.legislation.gov.uk/uksi/2026/265/made): changes from 1 April 2026.
+- [NHS (Primary Dental Services and Dental Charges) (Amendment) (No. 2) Regulations 2026, SI 2026/554](https://www.legislation.gov.uk/uksi/2026/554/made): denture repairs and complex care pathways from 23 June 2026.

@@ -1,0 +1,227 @@
+---
+kind: answer
+title: "NHS dental contract 2026/27: a guide for England"
+description: "A plain guide to England's 2026/27 NHS dental contract: UDA bands, the {{contract.urgentTotal}} urgent care fee, complex care pathways, denture repairs, the {{pace.tolerancePct}}% tolerance, FP17 claims and Compass reports, with sources."
+h1: NHS dental contract 2026/27 guide
+answer: "England's 2026/27 NHS dental contract still counts treatment in UDAs, from {{contract.bandUdas.1}} for Band 1 to {{contract.bandUdas.3}} for Band 3, and pays a fixed {{contract.urgentTotal}} for each urgent course from {{contract.urgentRuleStart}}. From {{contract.pathways.pathway_caries.start}} it added three complex care pathways with fixed fees, and {{contract.udas2026.denture_modification}} UDAs for a denture repair."
+lastChecked: "2026-12-07"
+faq:
+  - q: Are UDAs being abolished in England?
+    a: Not in 2026/27. England's contract still counts most treatment in UDAs, with fixed fees for urgent care and complex care pathways alongside them.
+  - q: What is the urgent care fee for 2026/27?
+    a: "{{contract.urgentTotal}} for each urgent course from {{contract.urgentRuleStart}}: a fixed {{contract.urgentFixed}} and {{contract.urgentActivity}} for the activity."
+  - q: How many UDAs is each band?
+    a: "Band 1 is {{contract.bandUdas.1}} UDA, Band 2a is {{contract.bandUdas.2a}}, Band 2b is {{contract.bandUdas.2b}}, Band 2c is {{contract.bandUdas.2c}} and Band 3 is {{contract.bandUdas.3}}."
+  - q: What happens if a contract delivers less than its target?
+    a: "At {{pace.tolerancePct}}% or more, the shortfall is carried into the first 60 days of the next year. Below {{pace.tolerancePct}}%, the commissioner recovers the money for the whole shortfall against 100%."
+  - q: Is there a national value for a UDA?
+    a: No. Each contract has its own value per UDA, its contract value divided by its UDA target.
+related:
+  - answer/urgent-care-fee
+  - answer/complex-care-pathways
+  - answer/uda-calculator
+---
+
+import { Table } from '@/components/guide/Table';
+import { facts } from '@/lib/facts';
+
+export const H2 = ({ id, children }) => (
+  <h2 id={id} className="mt-12 scroll-mt-6 text-2xl font-semibold">
+    {children}
+  </h2>
+);
+export const requiredFor = (rcv) => Math.ceil((rcv / 10000) * facts.contract.urgentPer10k);
+
+This guide is about England. Wales used UDAs until 31 March 2026; Scotland and Northern Ireland never used them (see [the other nations](#other-nations)). It is for information only: your contract, your commissioner and NHS England's guidance decide.
+
+## Contents
+
+1. [What changed in 2026/27](#what-changed)
+2. [UDA bands](#bands)
+3. [Urgent care](#urgent-care)
+4. [Complex care pathways](#pathways)
+5. [Prevention: sealants, varnish and baby teeth](#prevention)
+6. [Denture repairs and Regulation 11](#dentures)
+7. [Delivering the contract: tolerance and over-delivery](#delivery)
+8. [FP17 claims](#fp17)
+9. [Your pay per UDA](#pay)
+10. [Compass reports](#compass)
+11. [Wales, Scotland and Northern Ireland](#other-nations)
+
+<H2 id="what-changed">What changed in 2026/27</H2>
+
+UDAs remain the way most NHS dental treatment in England is counted. Alongside them:
+
+<Table
+  head={["Change", "From"]}
+  rows={[
+    [<>Urgent courses paid a fixed <Fact k="contract.urgentTotal" />, with a required number for contracts of 100 UDAs or more</>, <><Fact k="contract.urgentRuleStart" /></>],
+    ["Fissure sealants moved from Band 1 to Band 2", "1 April 2026"],
+    [<>Standalone fluoride varnish for children by a dental nurse, <Fact k="contract.udas2026.fluoride_varnish" /> UDA</>, "1 April 2026"],
+    ["Three complex care pathways with fixed fees", <><Fact k="contract.pathways.pathway_caries.start" /></>],
+    [<>Denture repair <Fact k="contract.udas2026.denture_modification" /> UDAs; relines, rebases and additions an add-on</>, <><Fact k="contract.dentureRepairStart" /></>],
+  ]}
+/>
+
+<H2 id="bands">UDA bands</H2>
+
+Each course of treatment is claimed once, at the highest band it reached, however many visits it took.
+
+<Table
+  head={["Band", "UDAs", "What it covers"]}
+  rows={[
+    ["Band 1", <><Fact k="contract.bandUdas.1" /></>, "Examination, diagnosis and preventive care"],
+    ["Band 2a", <><Fact k="contract.bandUdas.2a" /></>, "Band 2 courses not in 2b or 2c: for example periodontal treatment, sealant restorations, pulpotomy, apicectomy, oral surgery, frenectomy, denture relines and rebases, extraction of 1 or 2 teeth, and permanent fillings on fewer than 3 teeth"],
+    ["Band 2b", <><Fact k="contract.bandUdas.2b" /></>, "Permanent fillings or extractions on 3 or more teeth in one course; root canal treatment of permanent teeth other than molars"],
+    ["Band 2c", <><Fact k="contract.bandUdas.2c" /></>, "Root canal treatment of permanent molars"],
+    ["Band 3", <><Fact k="contract.bandUdas.3" /></>, "Courses that include lab work, such as crowns, bridges and dentures"],
+  ]}
+/>
+
+Band 2 was split into 2a, 2b and 2c on 25 November 2022. For worked answers, see
+[crowns](/uda/how-many-udas-is-a-crown/), [fillings](/uda/how-many-udas-is-a-filling/),
+[root canals](/uda/how-many-udas-is-a-root-canal/) and [dentures](/uda/how-many-udas-is-a-denture/).
+
+<H2 id="urgent-care">Urgent care</H2>
+
+From <Fact k="contract.urgentRuleStart" />, an urgent course of treatment is worth
+<Fact k="contract.urgentTotal" />: a fixed <Fact k="contract.urgentFixed" /> and
+<Fact k="contract.urgentActivity" /> for the activity. Up to 31 March 2026 it was
+<Fact k="contract.urgentUdasBefore2026" /> UDAs; now it counts as the urgent payment divided by the
+monetary value of a UDA in the contract, rounded up to 2 decimal places.
+
+**The required number.** Contracts of 100 UDAs or more must deliver <Fact k="contract.urgentPer10k" />
+urgent courses for every £10,000 of Relevant Contract Value, rounded up to a whole course. The Relevant
+Contract Value leaves out orthodontics, sedation, domiciliary and public health services. Between 30
+October and 31 March the commissioner may reduce the number by up to 15%.
+
+<Example>
+  A Relevant Contract Value of £300,000 needs 300,000 ÷ 10,000 × <Fact k="contract.urgentPer10k" /> ={' '}
+  {requiredFor(300000)} urgent courses in the year.
+</Example>
+
+**Reconciliation.** Urgent courses are reconciled first, separately from other activity. Below
+<Fact k="pace.tolerancePct" />% of the required number, the <Fact k="contract.urgentActivity" /> activity
+payments for undelivered required courses are recovered; the fixed <Fact k="contract.urgentFixed" />
+payments are never recovered. Between <Fact k="pace.tolerancePct" />% and 100%, undelivered activity may be
+carried forward. More in [the urgent care fee](/uda/urgent-care-fee/).
+
+<H2 id="pathways">Complex care pathways</H2>
+
+From <Fact k="contract.pathways.pathway_caries.start" />, three pathways for patients aged 16 or over
+with high needs each have a fixed fee. Only pathways started on or after that date count.
+
+<Table
+  head={["Pathway", "Who it is for", "Length", "Fee"]}
+  rows={[
+    ["Caries", "5 or more teeth with caries into dentine", "6 months", <><Fact k="contract.pathways.pathway_caries.fee" /></>],
+    ["Caries and periodontal disease", "5 or more teeth with caries into dentine, and generalised unstable periodontal disease", "12 months", <><Fact k="contract.pathways.pathway_caries_perio.fee" /></>],
+    ["Periodontitis", "A first diagnosis of Stage III periodontitis (any grade), or unstable Grade C periodontitis", "6 months", <><Fact k="contract.pathways.pathway_perio.fee" /></>],
+  ]}
+/>
+
+More in [complex care pathways](/uda/complex-care-pathways/).
+
+<H2 id="prevention">Prevention: sealants, varnish and baby teeth</H2>
+
+From 1 April 2026:
+
+- **Fissure sealants** moved from Band 1 to Band 2: on up to 2 teeth they are Band 2a
+  (<Fact k="contract.udas2026.fissure_sealant_small" /> UDAs), and on 3 or more teeth Band 2b
+  (<Fact k="contract.udas2026.fissure_sealant_large" /> UDAs).
+- **Fluoride varnish:** a standalone course for a child, given by a dental nurse under prescription, is
+  <Fact k="contract.udas2026.fluoride_varnish" /> UDA.
+- **Deciduous teeth:** conservation of up to 2 deciduous teeth is Band 2a, and of 3 or more is Band 2b.
+
+<H2 id="dentures">Denture repairs and Regulation 11</H2>
+
+From <Fact k="contract.dentureRepairStart" />, a denture repair earns
+<Fact k="contract.udas2026.denture_modification" /> UDAs. Relines, rebases and additions are not a
+standalone course of <Fact k="contract.udas2026.denture_modification" /> UDAs: they are an add-on to a Band
+2 course or a complex care pathway.
+
+UDA Pulse records Regulation 11 replacements and repairs (denture repair, bridge repair, replacement or
+other) separately from your UDA total. See [what a Regulation 11 replacement is](/uda/regulation-11/).
+
+<H2 id="delivery">Delivering the contract: tolerance and over-delivery</H2>
+
+These rules are about the contract holder. What they mean for an associate depends on the agreement with
+the practice.
+
+<Table
+  head={["Delivered by 31 March", "What happens"]}
+  rows={[
+    ["100% or more", "Target met"],
+    [<><Fact k="pace.tolerancePct" />% to 100%</>, "The shortfall is carried forward and must be delivered in the first 60 days of the next year, with no financial action and no breach notice"],
+    [<>Below <Fact k="pace.tolerancePct" />%</>, "The commissioner recovers the money for the whole shortfall against 100%, usually in three instalments from September to November. A breach notice may follow"],
+  ]}
+/>
+
+**Over-delivery** need not be paid. The commissioner may allow up to 2% more (102%), paid or credited to
+the next year; up to 104% for oral health programmes approved in advance; and up to 110% only by a
+contract variation agreed in advance.
+
+To see where you stand, use the [UDA calculator](/uda/calculator/), or read
+[what happens if you miss your UDA target](/uda/missing-your-uda-target/).
+
+<H2 id="fp17">FP17 claims</H2>
+
+Each course of treatment has one FP17 claim, sent once the course is complete, at the highest band it
+reached. Send it within 62 days of the completion date. See [the FP17 deadline](/uda/fp17-deadline/).
+
+<H2 id="pay">Your pay per UDA</H2>
+
+There is no national value for a UDA. A contract's value per UDA is its contract value divided by its UDA
+target. An associate's pay per UDA is set separately, in the agreement with the practice. To work out what
+a course pays, multiply the band's UDAs by your rate.
+
+<Example>
+  At a made-up rate of £15 a UDA, a Band 2a course of <Fact k="contract.bandUdas.2a" /> UDAs pays{' '}
+  £{15 * facts.contract.bandUdas['2a']} before deductions.
+</Example>
+
+More in [how much a UDA is worth](/uda/how-much-is-a-uda-worth/).
+
+<H2 id="compass">Compass reports</H2>
+
+NHSBSA Compass holds the reports for each contract. The ones dentists use most:
+
+- **DCS129, UDA summary:** total UDAs and patient charges for each contract. Use it to check your total
+  matches your own records.
+- **DCS127, patient-level activity:** every claim, with treatment dates, UDAs and processing status. Use
+  it to find a course you treated but cannot see on Compass.
+- **SD86c, annual pension certificate:** pensionable earnings and contributions for each contract.
+- **Monthly superannuation notification:** the monthly statement, with UDAs by band for children and
+  adults.
+
+DCS127 uses a 6-digit period code: the first four digits are the financial year (2627 is April 2026 to
+March 2027) and the last two the month (01 is April, 12 is March).
+
+With Premium, UDA Pulse imports these reports and compares them with what you logged. See
+[reports and exports](/guide/reports-and-exports/).
+
+<H2 id="other-nations">Wales, Scotland and Northern Ireland</H2>
+
+- **Wales** stopped using UDAs on 1 April 2026. Its new contract measures delivery against parts of the
+  contract value, such as urgent access, new patient assessments and care packages.
+- **Scotland** has never used UDAs: dentists are paid item-of-service fees and capitation under the
+  Statement of Dental Remuneration.
+- **Northern Ireland** has never used UDAs either: item-of-service fees, capitation and allowances under
+  its own Statement of Dental Remuneration.
+
+UDA Pulse's UDA tracking is for England. Its private income, pay check and tax estimate work in all four
+nations.
+
+## Sources
+
+- [General Dental Services Contracts Regulations 2005, Schedule 2](https://www.legislation.gov.uk/uksi/2005/3361/schedule/2): UDA values and the Band 2 lists.
+- [General Dental Services Contracts Regulations 2005, regulation 19](https://www.legislation.gov.uk/uksi/2005/3361/regulation/19): the statutory tolerance.
+- [NHS (Primary Dental Services and Dental Charges) (Amendment) Regulations 2026, SI 2026/265](https://www.legislation.gov.uk/uksi/2026/265/made): changes from 1 April 2026.
+- [NHS (Primary Dental Services and Dental Charges) (Amendment) (No. 2) Regulations 2026, SI 2026/554](https://www.legislation.gov.uk/uksi/2026/554/made): pathways and denture repairs from 23 June 2026.
+- [Primary Dental Services Statement of Financial Entitlements (Amendment) (No. 2) Directions 2026](https://assets.publishing.service.gov.uk/media/69cd0012eafd66b876458b76/primary-dental-services-statement-of-financial-entitlements-amendment-2-directions-2026.pdf): urgent care payments and reconciliation.
+- [Primary Dental Services Statement of Financial Entitlements (Amendment) (No. 3) Directions 2026](https://assets.publishing.service.gov.uk/media/6a33b5f66422bec01b117749/the-primary-dental-services-statement-of-financial-entitlements-amendment-3-directions-2026.pdf): the urgent payment and pathway fees.
+- [NHS England, NHS dentistry: quality and payment reforms contractual guidance](https://www.england.nhs.uk/long-read/nhs-dentistry-quality-payment-reforms-contractual-guidance/): the required number of urgent courses and 2026/27 reconciliation.
+- [NHS England, Policy book for primary dental services](https://www.england.nhs.uk/long-read/policy-book-for-primary-dental-services/): under- and over-delivery.
+- [Welsh Government, explanatory memorandum to the 2026 GDS contract regulations](https://laiddocuments.senedd.wales/sub-ld17851-em-en.pdf): Wales from 1 April 2026.
+- [Scottish Government, NHS dental payment reform](https://gov.scot/publications/nhs-dental-payment-reform-bria/pages/2): Scotland.
+- [Business Services Organisation, Statement of Dental Remuneration](https://bso.hscni.net/wp-content/uploads/2023/10/SDR_2023-Final.pdf): Northern Ireland.

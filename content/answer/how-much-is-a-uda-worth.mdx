@@ -1,0 +1,65 @@
+---
+kind: answer
+title: How much is a UDA worth?
+description: "There is no national value for a UDA in England. A contract's value per UDA is its contract value divided by its UDA target, and an associate's pay per UDA is set in their agreement."
+h1: How much is a UDA worth?
+answer: "There is no national figure for a UDA in England: each contract has its own value, found by dividing the contract value by the contract's UDA target. An associate's pay per UDA is a separate figure, set in their agreement with the practice."
+lastChecked: "2026-12-07"
+faq:
+  - q: Where do I find my contract's value per UDA?
+    a: Divide the contract's annual value by its annual UDA target. The contract holder or the practice can give you both figures.
+  - q: Is my pay per UDA the same as the contract's value per UDA?
+    a: Not necessarily. Your pay per UDA is set in your agreement with the practice, separately from the contract's value per UDA.
+  - q: How do I work out my pay for a course of treatment?
+    a: "Multiply the band's UDAs by your pay per UDA. A Band 2a course is {{contract.bandUdas.2a}} UDAs, so it pays {{contract.bandUdas.2a}} times your rate."
+related:
+  - answer/uda-calculator
+  - feature/pay-check
+  - role/associate-dentists
+---
+
+import { Table } from '@/components/guide/Table';
+
+This page is about England's 2026/27 contract. Wales used UDAs until 31 March 2026; Scotland and Northern Ireland never used them.
+
+## A contract's value per UDA
+
+Each NHS contract sets its own annual value and its own UDA target, so the value of a UDA differs from
+contract to contract. To find it, divide the contract value by the UDA target.
+
+<Example>
+  A contract with an annual value of £250,000 and a target of 8,000 UDAs has a value of
+  £250,000 ÷ 8,000 = £31.25 per UDA. These figures are made up: use your own contract's.
+</Example>
+
+The urgent care payment is turned into UDAs using the contract's monetary value of a UDA: see
+[the urgent care fee](/uda/urgent-care-fee/).
+
+## Your pay per UDA
+
+If you are an associate, your pay per UDA is in your agreement with the practice. To work out what a
+course of treatment pays, multiply the band's UDAs by your rate.
+
+<Table
+  head={["Band", "UDAs", "Pays"]}
+  rows={[
+    ["Band 1", <><Fact k="contract.bandUdas.1" /></>, <><Fact k="contract.bandUdas.1" /> × your rate</>],
+    ["Band 2a", <><Fact k="contract.bandUdas.2a" /></>, <><Fact k="contract.bandUdas.2a" /> × your rate</>],
+    ["Band 2b", <><Fact k="contract.bandUdas.2b" /></>, <><Fact k="contract.bandUdas.2b" /> × your rate</>],
+    ["Band 2c", <><Fact k="contract.bandUdas.2c" /></>, <><Fact k="contract.bandUdas.2c" /> × your rate</>],
+    ["Band 3", <><Fact k="contract.bandUdas.3" /></>, <><Fact k="contract.bandUdas.3" /> × your rate</>],
+  ]}
+/>
+
+Your agreement may also set a share of lab bills, and NHS deductions such as superannuation come off
+your pay.
+
+## In UDA Pulse
+
+Set-up asks how you are paid, and for your pay per UDA if you are paid that way. UDA Pulse uses it for
+the [monthly pay check](/guide/pay-check/) and invoices, and leaves NHS work off an invoice until you
+confirm your rate. If you are not paid per UDA, your UDAs are still counted, with no pounds figure.
+
+## Sources
+
+- [General Dental Services Contracts Regulations 2005, Schedule 2](https://www.legislation.gov.uk/uksi/2005/3361/schedule/2): Table A UDA values.

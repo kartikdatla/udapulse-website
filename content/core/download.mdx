@@ -1,0 +1,65 @@
+---
+kind: core
+title: Download UDA Pulse for iPhone
+description: >-
+  Download UDA Pulse free from the App Store. What the free version includes, what Premium adds, and
+  how the monthly Premium subscription works.
+h1: Download UDA Pulse
+answer: >-
+  UDA Pulse is free to download from the App Store for iPhone, with no account needed. Premium is an
+  optional monthly subscription, at the price shown in the App Store, that adds more practices,
+  invoices, the tax estimate and more.
+lastChecked: "2026-12-07"
+faq:
+  - q: Is UDA Pulse free?
+    a: >-
+      Yes. It is free to download, and the free version covers logging, voice entry, one practice,
+      targets, Home, reports with a CSV file of the month, the pay check, reminders and backups.
+  - q: How much is Premium?
+    a: Premium is a monthly subscription. The price is shown in the App Store and in the app before you buy.
+  - q: What happens if I cancel Premium?
+    a: >-
+      You keep Premium until the end of the billing period. Nothing you logged is removed, and saving
+      and restoring a backup file stays free.
+  - q: Do I need an account?
+    a: No. UDA Pulse needs no account, and your records are kept on your phone.
+related:
+  - guide/getting-started
+  - core/about
+  - answer/uda-calculator
+---
+
+import { facts } from '@/lib/facts';
+import { AppStoreButton } from '@/components/site/AppStoreButton';
+
+<div className="mt-2">
+  <AppStoreButton />
+</div>
+
+## Free for everyone
+
+<ul className="mt-4 list-disc space-y-2 pl-6">
+  {facts.tiers.free.map((item) => (
+    <li key={item}>{item}</li>
+  ))}
+</ul>
+
+## Premium, a monthly subscription
+
+<ul className="mt-4 list-disc space-y-2 pl-6">
+  {facts.tiers.premium.map((item) => (
+    <li key={item.title}>
+      <strong>{item.title}:</strong> {item.description}
+    </li>
+  ))}
+</ul>
+
+Premium is bought in the app through the App Store, and the price is shown before you buy. You can cancel
+at any time in your App Store subscription settings, and you keep Premium until the end of the billing
+period. Nothing you logged is removed when Premium ends.
+
+## What you need
+
+An iPhone. There is no account to create: your records are kept on your phone, and the
+[privacy policy](/privacy-policy/) sets out the few cases where anything leaves it. To get started, see
+the [guide](/guide/getting-started/).
