@@ -1,5 +1,11 @@
-import { facts } from '@/lib/facts';
+// Reads app-facts.json directly (not lib/facts) and touches only the keys it needs, so the
+// calculator's client bundle does not carry the research rows and the privacy policy.
+import data from '@/content/app-facts.json';
 import { computePace, type PaceResult } from '@/lib/pace';
+
+const BANK_HOLIDAYS: { date: string; regions: string[] }[] = data.bankHolidays;
+export const TOLERANCE_PCT: number = data.pace.tolerancePct;
+export const LOW_CONFIDENCE_DAYS: number = data.pace.lowConfidenceDays;
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -13,7 +19,7 @@ export function workingDaysBetween(startISO: string, endISO: string, weekdays: n
   const endMs = toUtcMs(endISO);
   if (!Number.isFinite(startMs) || !Number.isFinite(endMs) || endMs < startMs) return 0;
   const days = new Set(weekdays);
-  const holidays = new Set(facts.bankHolidays.filter((h) => h.regions.includes(region)).map((h) => h.date));
+  const holidays = new Set(BANK_HOLIDAYS.filter((h) => h.regions.includes(region)).map((h) => h.date));
   let count = 0;
   for (let ms = startMs; ms <= endMs; ms += DAY_MS) {
     if (days.has(new Date(ms).getUTCDay()) && !holidays.has(isoOf(ms))) count++;
@@ -66,7 +72,7 @@ export function calculate(input: CalcInput): CalcOutcome {
     workingDaysTotal: daysTotal,
     workingDaysElapsed: daysDone,
     udaRatePence: Math.round((ratePounds ?? 0) * 100),
-    tolerancePct: facts.pace.tolerancePct,
+    tolerancePct: TOLERANCE_PCT,
     isFoundation: false,
   });
   return { ok: true, result };
@@ -76,7 +82,7 @@ const QUERY_KEYS = ['target', 'done', 'daysDone', 'daysTotal', 'carried', 'rateP
 const NUMBER_TEXT = /^-?(\d+\.?\d*|\.\d+)(e[+-]?\d+)?$/i;
 
 // Only the numbers entered, in a fixed order.
-export function toQuery(input: CalcInput): string {
+export function toQuery(input: Partial<CalcInput>): string {
   const params = new URLSearchParams();
   for (const key of QUERY_KEYS) {
     const value = input[key];
