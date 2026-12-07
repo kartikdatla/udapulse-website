@@ -53,6 +53,7 @@ This guide is about England. Wales used UDAs until 31 March 2026; Scotland and N
 UDAs remain the way most NHS dental treatment in England is counted. Alongside them:
 
 <Table
+  nowrap={[1]}
   head={["Change", "From"]}
   rows={[
     [<>Urgent courses paid a fixed <Fact k="contract.urgentTotal" />, with a required number for contracts of 100 UDAs or more</>, <><Fact k="contract.urgentRuleStart" /></>],
@@ -68,6 +69,7 @@ UDAs remain the way most NHS dental treatment in England is counted. Alongside t
 Each course of treatment is claimed once, at the highest band it reached, however many visits it took.
 
 <Table
+  nowrap={[0, 1]}
   head={["Band", "UDAs", "What it covers"]}
   rows={[
     ["Band 1", <><Fact k="contract.bandUdas.1" /></>, "Examination, diagnosis and preventive care"],
@@ -112,15 +114,16 @@ From <Fact k="contract.pathways.pathway_caries.start" />, three pathways for pat
 with high needs each have a fixed fee. Only pathways started on or after that date count.
 
 <Table
-  head={["Pathway", "Who it is for", "Length", "Fee"]}
+  nowrap={[1, 2]}
+  head={["Pathway", "Length", "Fee"]}
   rows={[
-    ["Caries", "5 or more teeth with caries into dentine", "6 months", <><Fact k="contract.pathways.pathway_caries.fee" /></>],
-    ["Caries and periodontal disease", "5 or more teeth with caries into dentine, and generalised unstable periodontal disease", "12 months", <><Fact k="contract.pathways.pathway_caries_perio.fee" /></>],
-    ["Periodontitis", "A first diagnosis of Stage III periodontitis (any grade), or unstable Grade C periodontitis", "6 months", <><Fact k="contract.pathways.pathway_perio.fee" /></>],
+    ["Caries: 5 or more teeth with caries into dentine", "6 months", <><Fact k="contract.pathways.pathway_caries.fee" /></>],
+    ["Caries and periodontal disease: 5 or more teeth with caries into dentine, and generalised unstable periodontal disease", "12 months", <><Fact k="contract.pathways.pathway_caries_perio.fee" /></>],
+    ["Periodontitis: a first diagnosis of Stage III periodontitis (any grade), or unstable Grade C periodontitis", "6 months", <><Fact k="contract.pathways.pathway_perio.fee" /></>],
   ]}
 />
 
-More in [complex care pathways](/uda/complex-care-pathways/).
+More, with who qualifies in full, in [complex care pathways](/uda/complex-care-pathways/).
 
 <H2 id="prevention">Prevention: sealants, varnish and baby teeth</H2>
 
@@ -149,7 +152,8 @@ These rules are about the contract holder. What they mean for an associate depen
 the practice.
 
 <Table
-  head={["Delivered by 31 March", "What happens"]}
+  nowrap={[0]}
+  head={["Delivered", "What happens at the year end"]}
   rows={[
     ["100% or more", "Target met"],
     [<><Fact k="pace.tolerancePct" />% to 100%</>, "The shortfall is carried forward and must be delivered in the first 60 days of the next year, with no financial action and no breach notice"],
