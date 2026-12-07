@@ -8,7 +8,7 @@ export const SITE = {
 
 // The two sentences that say what UDA Pulse is and who made it, written to be quoted.
 export const SITE_DESCRIPTION =
-  'UDA Pulse is an iPhone app that tracks your NHS UDAs, private income, pay and tax against your target, day by day. It was made by Dr Kartik Datla, an NHS dentist, for dentists, therapists and hygienists in NHS, mixed and private work.';
+  'UDA Pulse is an iPhone app that tracks your NHS UDAs against your target and your private income and pay, day by day, with an estimate of the tax to set aside. It was made by Dr Kartik Datla, an NHS dentist, for dentists, therapists and hygienists in NHS, mixed and private work.';
 
 export const CONTACT_EMAIL = 'drkdatla@gmail.com';
 

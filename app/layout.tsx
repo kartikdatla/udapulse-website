@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: { default: 'UDA Pulse: track your UDAs, pay and tax', template: '%s | UDA Pulse' },
   description:
-    'UDA Pulse is an iPhone app that tracks your NHS UDAs, private income, pay and tax against your target, day by day.',
+    'UDA Pulse is an iPhone app that tracks your NHS UDAs against your target and your private income and pay, day by day, with an estimate of the tax to set aside.',
   applicationName: SITE.name,
   authors: [{ name: SITE.author.name, url: SITE.author.url }],
 };

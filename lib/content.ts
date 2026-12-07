@@ -151,6 +151,8 @@ export function pageMetadata(page: Page): Metadata {
       siteName: SITE.name,
       type: meta.kind === 'answer' ? 'article' : 'website',
       locale: 'en_GB',
+      images: [{ url: '/images/og-image.jpg', width: 1200, height: 630 }],
     },
+    twitter: { card: 'summary_large_image', title: meta.title, description: meta.description, images: ['/images/og-image.jpg'] },
   };
 }
