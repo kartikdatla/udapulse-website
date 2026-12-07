@@ -90,6 +90,9 @@
   .prose-page > :first-child {
     margin-top: 0;
   }
+  .prose-page > :where(p, ul, ol, h2, h3) {
+    max-width: 42rem;
+  }
   .prose-page h2 {
     @apply mt-14 text-heading font-medium text-ink;
   }
@@ -100,13 +103,13 @@
   .prose-page li {
     @apply text-body text-ink;
   }
-  .prose-page ul {
+  .prose-page ul:not(.feature-links) {
     @apply mt-4 list-none space-y-2.5 pl-0;
   }
-  .prose-page ul > li {
+  .prose-page ul:not(.feature-links) > li {
     @apply relative pl-6;
   }
-  .prose-page ul > li::before {
+  .prose-page ul:not(.feature-links) > li::before {
     content: '';
     @apply absolute left-1 top-[0.68em] h-1.5 w-1.5 rounded-full bg-accent;
   }

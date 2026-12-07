@@ -1,14 +1,14 @@
 // Short names for the feature and role pages, for navigation and lists. Each slug is a file in
-// content/feature or content/role.
+// content/feature or content/role. `plan` follows the app's tiers (facts.tiers).
 
 export const FEATURES = [
-  { slug: 'logging', name: 'Logging' },
-  { slug: 'pace-and-targets', name: 'Pace and targets' },
-  { slug: 'pay-check', name: 'Pay check' },
-  { slug: 'tax-estimate', name: 'Tax estimate' },
-  { slug: 'private-work', name: 'Private work' },
-  { slug: 'more-than-one-practice', name: 'More than one practice' },
-  { slug: 'reports-and-records', name: 'Reports and records' },
+  { slug: 'logging', name: 'Logging', plan: 'Free' },
+  { slug: 'pace-and-targets', name: 'Pace and targets', plan: 'Free' },
+  { slug: 'pay-check', name: 'Pay check', plan: 'Free' },
+  { slug: 'tax-estimate', name: 'Tax estimate', plan: 'Premium' },
+  { slug: 'private-work', name: 'Private work', plan: 'Free, more with Premium' },
+  { slug: 'more-than-one-practice', name: 'More than one practice', plan: 'Premium' },
+  { slug: 'reports-and-records', name: 'Reports and records', plan: 'Free, more with Premium' },
 ] as const;
 
 export const ROLES = [
